@@ -1,0 +1,27 @@
+.claude-plugin/plugin.json
+  s_e8f1b081c36e6b::t_97abae63c0008f 3
+README.md
+  s_e8f1b081c36e6b::t_1ebf4abf4ad6de 1,3,5-7,55,57-61,63,65,69-70,73,77
+package.json
+  s_e8f1b081c36e6b::t_4a616480feb9d0 3
+skills/humanize-lift-and-trim/SKILL.md
+  s_e8f1b081c36e6b::t_0c0421669d5f47 8
+skills/humanize-lift-and-trim/references/lift-and-trim-methodology.md
+  s_e8f1b081c36e6b::t_b67a6ddcdcac29 34,36,41-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2aad77323b8b816b2475f29abb6dfea9b30de9d6",
+  "prompts": {},
+  "sessions": {
+    "s_e8f1b081c36e6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c1d-215f-7571-9f77-04cec7b3c06c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
