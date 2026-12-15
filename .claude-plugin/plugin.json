@@ -1,6 +1,6 @@
 {
   "name": "humanize-lift-and-trim",
-  "version": "1.4.0",
+  "version": "1.0.0",
   "description": "Keep the point of an AI draft and write fresh sentences in your voice. Lift-and-Trim learns from your examples and flags changed numbers for review.",
   "author": {
     "name": "Emiel Heinsbroek, Onesec PMM",

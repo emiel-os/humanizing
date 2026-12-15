@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: emiel-os
   organization: Onesec PMM (fngood Labs)
-  version: "1.4.0"
+  version: "1.0.0"
   methodology: lift-and-trim
 ---
 

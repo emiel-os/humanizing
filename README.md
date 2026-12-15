@@ -1,8 +1,10 @@
-# Let AI write like you.
+# Can one email teach AI to write like you?
 
-Already happy with what your AI draft says? Give it to Lift-and-Trim with one email you wrote. It keeps the argument, facts and order, then uses your examples to write new sentences. The email can be about something else entirely.
+**Lift-and-Trim · Free skill · v1**
 
-**Try it.** “Humanize this draft. Keep the example, the caveat and the last line. Here’s how I explained something else to a customer.”
+Give your AI a draft and one email you wrote. **Lift** borrows your phrasing and rhythm. **Trim** cuts the filler. Your AI writes fresh sentences in your voice and keeps the facts from the draft, even when the topic is new.
+
+We tried it on three LinkedIn drafts. [Pangram 4.1 labelled 0% of each original and 100% of each edit Human Written](#pangram-results).
 
 <p align="left">
   <a href="https://github.com/emiel-os/humanizing/releases/latest/download/humanize-lift-and-trim.zip">
@@ -50,28 +52,29 @@ Both examples are fictional. You can reuse the same voice for a new subject, or 
 
 ## Pangram results
 
-These are earlier tests of edits made by selecting and trimming sentences. They predate the new voice editing workflow in 1.4. A detector label describes a particular text. It cannot tell you if the text sounds like you.
+Three models wrote a LinkedIn launch post from the same brief. GPT 6.3 Astra edited each draft with Lift-and-Trim, using the same examples of Emiel’s writing and speech. The percentages show how much of each post Pangram 4.1 labelled **Human Written**.
 
+| Draft by | Before | After |
+| --- | ---: | ---: |
+| Claude Fable 5.2 | 0% | **100%** |
+| Claude Opus 5.5 | 0% | **100%** |
+| GPT 6.3 Astra | 0% | **100%** |
 
-| Source | AI rewrite | Lift-and-Trim |
-| --- | --- | --- |
-| Dutch B2B copy | 100% AI | **100% Human Written** |
-| English founder interview | 100% AI | **100% Human Written** |
-| Dutch website, six pages¹ | 99.2% AI | 96.2% Human Written |
+We saved the three edits before scanning them and checked each once. These scores apply to these texts. A detector can’t tell you who wrote a post or how much it sounds like you.
 
-¹ A separate field test. These are averages across six pages, with 27% fewer words overall after editing. The first two comparisons use individual samples. Results vary. A detector label cannot establish who wrote a text.
-
-[All 16 examples, the site test and the short emails](skills/humanize-lift-and-trim/references/lift-and-trim-methodology.md) · Pangram 4.1, December 2026.
+[What changed in each post](https://www.onesecpmm.com/fngood-labs#results) · [Method and 16 earlier samples](skills/humanize-lift-and-trim/references/lift-and-trim-methodology.md)
 
 ## Installation
 
+[Choose Claude, ChatGPT, Claude Code, Gemini or Microsoft Copilot](https://www.onesecpmm.com/fngood-labs#install). You can also copy the instructions into a chat.
+
 ### Claude
 
-[Download the ZIP](https://github.com/emiel-os/humanizing/releases/latest/download/humanize-lift-and-trim.zip). In Claude, open **Customize → Skills → + → Create skill → Upload a skill**. Choose the ZIP and enable it. [Claude instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+[Download the ZIP](https://github.com/emiel-os/humanizing/releases/latest/download/humanize-lift-and-trim.zip). In Claude, open **Plugins → Add → Upload plugin**. Choose the ZIP and enable it. [Claude instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
 ### ChatGPT
 
-If your workspace supports [ChatGPT Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), open **Skills → Add → Upload from your computer**. Otherwise, add [SKILL.md](skills/humanize-lift-and-trim/SKILL.md) as a file in a private Project. In Project instructions, write “Use the attached SKILL.md when editing my copy. Compare the edits manually if you cannot run the checker.” Keep approved examples in the same project.
+If your workspace supports [ChatGPT Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), open **Plugins → Skills → Add → Upload from your computer**. Otherwise, add [SKILL.md](skills/humanize-lift-and-trim/SKILL.md) as a file in a private Project. In Project instructions, write “Use the attached SKILL.md when editing my copy. Compare the edits manually if you cannot run the checker.” Keep approved examples in the same project.
 
 ### Claude Code
 
