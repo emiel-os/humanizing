@@ -1,0 +1,21 @@
+FIELD-NOTES.md
+  s_e8f1b081c36e6b::t_667f834c6fcd56 1-98
+README.md
+  s_e8f1b081c36e6b::t_0fb8a03a299770 1,3,5,7,29,31,33,35,37,39,41,43,45,47,49-61,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "41e38d2aa1137789885c1c6f6ccdd1a2406fe1ba",
+  "prompts": {},
+  "sessions": {
+    "s_e8f1b081c36e6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c1d-215f-7571-9f77-04cec7b3c06c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
