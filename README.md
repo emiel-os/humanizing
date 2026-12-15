@@ -1,10 +1,10 @@
-# Can one email teach AI to write like you?
+# Brand-new copy. Still you?
 
-**Lift-and-Trim · Free skill · v1**
+**Lift-and-Trim · Free AI writing skill · v1**
 
-Give your AI a draft and one email you wrote. **Lift** borrows your phrasing and rhythm. **Trim** cuts the filler. Your AI writes fresh sentences in your voice and keeps the facts from the draft, even when the topic is new.
+Give your AI a folder of your own or your company’s writing. Lift-and-Trim mixes and matches the way you tell a story, explain a problem and turn a phrase. You can write about something you’ve never covered and still sound like you.
 
-We tried it on three LinkedIn drafts. [Pangram 4.1 labelled 0% of each original and 100% of each edit Human Written](#pangram-results).
+I tried it on three drafts of my own launch post. Pangram 4.1 marked **0% of each draft and 100% of each final edit as Human Written**. [Read the experiment, including the line I’d still cut](FIELD-NOTES.md).
 
 <p align="left">
   <a href="https://github.com/emiel-os/humanizing/releases/latest/download/humanize-lift-and-trim.zip">
@@ -26,29 +26,39 @@ We tried it on three LinkedIn drafts. [Pangram 4.1 labelled 0% of each original 
 
 **[Download the free skill ZIP](https://github.com/emiel-os/humanizing/releases/latest/download/humanize-lift-and-trim.zip)** · [Installation](#installation) · [Pangram results](#pangram-results)
 
-## What if you’ve never written about this before?
+## What can you make with a folder of old writing?
 
-Suppose you’re announcing a feature. Here’s the **AI draft**.
+Say you’re launching an undo button for email. You’ve never written about it. Somewhere in your company’s archive are these two lines.
 
-> Starting Monday, reviewers will have the ability to reopen resolved comments for up to seven days. This functionality is initially available exclusively on the web.
+**A newsletter**
 
-Here’s a **sent email** about a completely different subject.
+> Ever shared your screen and immediately wished you hadn’t?
 
-> You know that slightly awkward moment when you send someone a calendar invite and then realise you’re the one who can’t make it? That was me this morning. Tuesday any good?
+**A support reply**
 
-**The edited post**
+> You’ve got 14 days to change your mind.
 
-> You know that comment you marked as resolved a bit too early? As of Monday, if you’re the reviewer, you’ve got seven days to reopen it. Just on the web for now.
+**A new brief**
 
-The model borrowed the way the writer starts with a familiar mistake. The date, time limit and web restriction came from the draft. The calendar story stayed in the email.
+> Announce that people can undo a sent email for 30 seconds.
 
-**Now ask for homepage copy** using the same inputs.
+**The launch email**
 
-> **Marked a comment as resolved too soon?**
->
-> Starting Monday, reviewers have seven days to reopen it. Web only for now.
+> Ever hit send and then spotted the missing attachment? You’ve got 30 seconds to take that email back.
 
-Both examples are fictional. You can reuse the same voice for a new subject, or ask for an edit using only your original words. Lift-and-Trim keeps AI drafts and summaries out of the voice examples. Tell it which material is yours when the source is mixed.
+**The same feature on your homepage**
+
+> Forgot the attachment? Undo a sent email within 30 seconds.
+
+This example is fictional. The question comes from the way the newsletter opens. The time limit comes from the brief. The way the writer explains the deadline comes from the support reply.
+
+That’s how **Lift** works. Your AI borrows patterns across the writing you give it and uses them in fresh sentences. **Trim** cuts the extra explanation. You can keep using the same collection for new topics, new formats and new audiences.
+
+### Try it on your next text
+
+> Use Lift-and-Trim. I’ve shared our newsletters, support replies and website copy. Use them to learn how we write. Draft a launch email in our voice, then give me a homepage headline for the same feature. Here’s the brief…
+
+Only share writing you have permission to use. Remove private details. Tell your AI which examples represent the person or company you want to sound like. Keep AI drafts and summaries separate from your voice examples.
 
 ## Pangram results
 
@@ -62,7 +72,7 @@ Three models wrote a LinkedIn launch post from the same brief. GPT 6.3 Astra edi
 
 We saved the three edits before scanning them and checked each once. These scores apply to these texts. A detector can’t tell you who wrote a post or how much it sounds like you.
 
-[What changed in each post](https://www.onesecpmm.com/fngood-labs#results) · [Method and 16 earlier samples](skills/humanize-lift-and-trim/references/lift-and-trim-methodology.md)
+[Read the original lines, the edits and the first round of results](FIELD-NOTES.md) · [Earlier test log](skills/humanize-lift-and-trim/references/lift-and-trim-methodology.md)
 
 ## Installation
 
