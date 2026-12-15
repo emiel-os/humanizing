@@ -1,0 +1,24 @@
+{
+  "name": "emiel-os",
+  "owner": {
+    "name": "Emiel Heinsbroek",
+    "url": "https://www.onesecpmm.com"
+  },
+  "description": "Open-source GTM and copywriting agent skills by Emiel Heinsbroek (Onesec PMM and fngood Labs).",
+  "plugins": [
+    {
+      "name": "humanize-lift-and-trim",
+      "source": "./",
+      "description": "Keep the point of an AI draft and write fresh sentences in your voice. Lift-and-Trim learns from your examples and flags changed numbers for review.",
+      "category": "writing",
+      "keywords": [
+        "humanize",
+        "lift-and-trim",
+        "copywriting",
+        "human-voice",
+        "b2b",
+        "gtm"
+      ]
+    }
+  ]
+}

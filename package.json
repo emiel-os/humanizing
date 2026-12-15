@@ -1,0 +1,40 @@
+{
+  "name": "@emiel-os/humanize-lift-and-trim",
+  "version": "1.4.0",
+  "description": "Keep the point of an AI draft and write fresh sentences in your voice. Lift-and-Trim learns from your examples and flags changed numbers for review.",
+  "license": "MIT",
+  "author": {
+    "name": "Emiel Heinsbroek",
+    "url": "https://www.onesecpmm.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/emiel-os/humanizing.git"
+  },
+  "homepage": "https://github.com/emiel-os/humanizing#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "human-span-check": "./skills/humanize-lift-and-trim/bin/human-span-check.cjs"
+  },
+  "scripts": {
+    "test": "node --test skills/humanize-lift-and-trim/bin/human-span-check.test.cjs",
+    "bundle": "node scripts/bundle.cjs"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "claude-code-skills",
+    "codex",
+    "codex-skills",
+    "copywriting",
+    "humanize",
+    "lift-and-trim",
+    "human-voice",
+    "b2b-marketing",
+    "product-marketing",
+    "onesec",
+    "fngood-labs"
+  ]
+}

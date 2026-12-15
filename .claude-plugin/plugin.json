@@ -1,0 +1,23 @@
+{
+  "name": "humanize-lift-and-trim",
+  "version": "1.4.0",
+  "description": "Keep the point of an AI draft and write fresh sentences in your voice. Lift-and-Trim learns from your examples and flags changed numbers for review.",
+  "author": {
+    "name": "Emiel Heinsbroek, Onesec PMM",
+    "url": "https://www.onesecpmm.com"
+  },
+  "homepage": "https://www.onesecpmm.com",
+  "repository": "https://github.com/emiel-os/humanizing",
+  "license": "MIT",
+  "keywords": [
+    "humanize",
+    "lift-and-trim",
+    "copywriting",
+    "human-voice",
+    "b2b",
+    "gtm"
+  ],
+  "skills": [
+    "./skills/humanize-lift-and-trim"
+  ]
+}
