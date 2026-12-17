@@ -74,7 +74,9 @@ All 24 texts were written by AI. The scores cover one person's examples and one 
 
 ### Claude
 
-[Download the ZIP](https://github.com/emiel-os/humanizing/releases/latest/download/humanize-lift-and-trim.zip). In Claude, open **Plugins**, then **Add** and **Upload plugin**. Choose the ZIP and turn the skill on. [Claude instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+[Download the skill ZIP](https://github.com/emiel-os/humanizing/releases/latest/download/humanize-lift-and-trim.zip). In Claude, open **Customize**, then **Skills**, choose **Add** and select **Upload skill**. Upload the ZIP and turn the skill on.
+
+If your sidebar shows **Plugins** without **Upload skill**, open **Plugins**, choose **Add** and select **Add marketplace**. Enter `emiel-os/humanizing` and add `humanize-lift-and-trim`. [Claude custom skill guide](https://claude.com/docs/skills/how-to#upload-the-skill) · [Claude plugins guide](https://claude.com/docs/plugins#find-and-add-a-plugin)
 
 ### ChatGPT
 
