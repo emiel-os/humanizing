@@ -1,0 +1,14 @@
+README.md
+  h_40d392cca147a1 77-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2cfda02a582927c877d1eb79452988d1a68515f3",
+  "prompts": {},
+  "humans": {
+    "h_40d392cca147a1": {
+      "author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
