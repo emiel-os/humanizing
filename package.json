@@ -1,7 +1,7 @@
 {
   "name": "@emiel-os/humanize-lift-and-trim",
   "version": "1.0.0",
-  "description": "Keep the point of an AI draft and write fresh sentences in your voice. Lift-and-Trim learns from your examples and flags changed numbers for review.",
+  "description": "Write about a new subject or edit an AI draft using a private voice bank of real speech and writing. Lift-and-Trim keeps the facts from your brief and includes an optional local checker.",
   "license": "MIT",
   "author": {
     "name": "Emiel Heinsbroek",

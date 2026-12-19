@@ -1,10 +1,10 @@
-# Brand-new copy. Still you?
+# Humanizing
 
-**Lift-and-Trim · Free AI writing skill · v1**
+**Write about a new subject in the words you use at work.**
 
-Give your AI a folder of your own or your company’s writing. Lift-and-Trim mixes and matches the way you tell a story, explain a problem and turn a phrase. You can write about something you’ve never covered and still sound like you.
+Give your AI posts, support replies, voice notes or transcripts of your team explaining things. Humanizing helps you build a private voice bank from real passages. Start with a brief or an AI draft. The AI can work out a new example even if you've never written about the subject before.
 
-I tried it on three drafts of my own launch post. Pangram 4.1 marked **0% of each draft and 100% of each final edit as Human Written**. [Read the experiment, including the line I’d still cut](FIELD-NOTES.md).
+**7 of 8 first drafts with Humanizing scored 100% Human Written in Pangram 4.1.** The post about PDF approvals scored 0%. [Read the full test](FIELD-NOTES.md).
 
 <p align="left">
   <a href="https://github.com/emiel-os/humanizing/releases/latest/download/humanize-lift-and-trim.zip">
@@ -26,53 +26,47 @@ I tried it on three drafts of my own launch post. Pangram 4.1 marked **0% of eac
 
 **[Download the free skill ZIP](https://github.com/emiel-os/humanizing/releases/latest/download/humanize-lift-and-trim.zip)** · [Installation](#installation) · [Pangram results](#pangram-results)
 
-## What can you make with a folder of old writing?
+## How Lift-and-Trim works
 
-Say you’re launching an undo button for email. You’ve never written about it. Somewhere in your company’s archive are these two lines.
+Imagine your product now lets a studio move a class to a different room. Your AI gets the product facts from the brief. It gets ideas about how to explain them from examples of how you or your team write and talk.
 
-**A newsletter**
+**Lift.** Find how you make a point. Maybe you start with the question a customer asks when something goes wrong. Keep the original examples available so the AI can see how you do it.
 
-> Ever shared your screen and immediately wished you hadn’t?
+**Write.** Use that habit on a new subject. In our test, two students check in for a ceramics class and go for coffee. While they're out, the class moves. The booking page now lists the new room.
 
-**A support reply**
+> But how likely are those two to have another look at your booking page on their way back?
 
-> You’ve got 14 days to change your mind.
+**Trim.** Cut the repeated explanation. Keep the click the owner needs to make.
 
-**A new brief**
+> We only let your students know if you choose 'Notify students'.
 
-> Announce that people can undo a sent email for 30 seconds.
+[Read all three versions of this email](research/05.md). Someone goes for coffee in every one of them.
 
-**The launch email**
+## Try it on your next text
 
-> Ever hit send and then spotted the missing attachment? You’ve got 30 seconds to take that email back.
+Add a few examples you trust to a private project. Decide which passages you want to keep. Use only material you're allowed to share. Leave out confidential details, AI drafts, summaries and other speakers. Choose either your own voice or your team's.
 
-**The same feature on your homepage**
+> Use Humanizing. Build a voice bank from the passages I wrote or said myself. Show me what you'd keep. Once I approve the selection, use it to turn the brief below into a customer email. Keep the facts, the exception and the deadline.
 
-> Forgot the attachment? Undo a sent email within 30 seconds.
-
-This example is fictional. The question comes from the way the newsletter opens. The time limit comes from the brief. The way the writer explains the deadline comes from the support reply.
-
-That’s how **Lift** works. Your AI borrows patterns across the writing you give it and uses them in fresh sentences. **Trim** cuts the extra explanation. You can keep using the same collection for new topics, new formats and new audiences.
-
-### Try it on your next text
-
-> Use Lift-and-Trim. I’ve shared our newsletters, support replies and website copy. Use them to learn how we write. Draft a launch email in our voice, then give me a homepage headline for the same feature. Here’s the brief…
-
-Only share writing you have permission to use. Remove private details. Tell your AI which examples represent the person or company you want to sound like. Keep AI drafts and summaries separate from your voice examples.
+Already have your examples in a project? Try [the short prompt](research/prompts.md) too.
 
 ## Pangram results
 
-Three models wrote a LinkedIn launch post from the same brief. GPT 6.3 Astra edited each draft with Lift-and-Trim, using the same examples of Emiel’s writing and speech. The percentages show how much of each post Pangram 4.1 labelled **Human Written**.
+GPT 6.3 Astra wrote separate first drafts for eight briefs in Dutch and English. A received the brief alone. B added a short prompt and the writer's examples. C added the skill to B. Each percentage is the share of the entire draft Pangram 4.1 marked Human Written.
 
-| Draft by | Before | After |
-| --- | ---: | ---: |
-| Claude Fable 5.2 | 0% | **100%** |
-| Claude Opus 5.5 | 0% | **100%** |
-| GPT 6.3 Astra | 0% | **100%** |
+| Brief | A | B | C |
+| --- | ---: | ---: | ---: |
+| [Bike repair email](research/01.md) · NL | 10% | 100% | 100% |
+| [Meeting decisions post](research/02.md) · NL | 73% | 100% | 100% |
+| [Photo upload guide](research/03.md) · NL | 32% | 68% | 100% |
+| [Workshop space page](research/04.md) · NL | 25% | 100% | 100% |
+| [Ceramics studio email](research/05.md) · EN | 0% | 0% | 100% |
+| [PDF approval post](research/06.md) · EN | 8% | 74% | 0% |
+| [Stock count guide](research/07.md) · EN | 20% | 100% | 100% |
+| [Podcast clip page](research/08.md) · EN | 0% | 100% | 100% |
+| **Drafts rated 100%** | **0 of 8** | **5 of 8** | **7 of 8** |
 
-We saved the three edits before scanning them and checked each once. These scores apply to these texts. A detector can’t tell you who wrote a post or how much it sounds like you.
-
-[Read the original lines, the edits and the first round of results](FIELD-NOTES.md) · [Earlier test log](skills/humanize-lift-and-trim/references/lift-and-trim-methodology.md)
+All 24 texts were written by AI. The scores cover one person's examples and one model. [See the method, full texts and the post that scored 0%](FIELD-NOTES.md).
 
 ## Installation
 
@@ -80,11 +74,13 @@ We saved the three edits before scanning them and checked each once. These score
 
 ### Claude
 
-[Download the ZIP](https://github.com/emiel-os/humanizing/releases/latest/download/humanize-lift-and-trim.zip). In Claude, open **Plugins → Add → Upload plugin**. Choose the ZIP and enable it. [Claude instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+[Download the skill ZIP](https://github.com/emiel-os/humanizing/releases/latest/download/humanize-lift-and-trim.zip). In Claude, open **Customize**, then **Skills**, choose **Add** and select **Upload skill**. Upload the ZIP and turn the skill on.
+
+If your sidebar shows **Plugins** without **Upload skill**, open **Plugins**, choose **Add** and select **Add marketplace**. Enter `emiel-os/humanizing` and add `humanize-lift-and-trim`. [Claude custom skill guide](https://claude.com/docs/skills/how-to#upload-the-skill) · [Claude plugins guide](https://claude.com/docs/plugins#find-and-add-a-plugin)
 
 ### ChatGPT
 
-If your workspace supports [ChatGPT Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), open **Plugins → Skills → Add → Upload from your computer**. Otherwise, add [SKILL.md](skills/humanize-lift-and-trim/SKILL.md) as a file in a private Project. In Project instructions, write “Use the attached SKILL.md when editing my copy. Compare the edits manually if you cannot run the checker.” Keep approved examples in the same project.
+If your workspace supports [ChatGPT Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), open **Plugins**, choose **Skills**, then **Add** and **Upload from your computer**. Otherwise, add [SKILL.md](skills/humanize-lift-and-trim/SKILL.md) as a file in a private Project. In Project instructions, write “Use the attached SKILL.md when editing my copy. Compare the edits manually if you cannot run the checker.” Keep approved examples in the same project.
 
 ### Claude Code
 
@@ -92,7 +88,7 @@ If your workspace supports [ChatGPT Skills](https://help.openai.com/en/articles/
 npx skills add emiel-os/humanizing -a claude-code
 ```
 
-Alternatively use the Claude Code plugin commands:
+You can also use the Claude Code plugin commands.
 
 ```text
 /plugin marketplace add emiel-os/humanizing

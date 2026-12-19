@@ -1,0 +1,14 @@
+# Local checks
+
+From the skill folder, with Node available, keep receipts and drafts outside the source folder. Use one `--source` per approved file or `--sources-dir` for a clean single-author collection. Run the first command for an AI draft. Save the exact fixed final CTA as a separate plain text line when there is one. Omit `--cta-file` when there is none. Use the second command only when the author requests a close cut of original wording.
+
+```sh
+node bin/human-span-check.cjs check --brief original.txt --draft edit.txt --source examples.txt --cta-file cta.txt
+node bin/human-span-check.cjs check --strict --draft edit.txt --source human-original.txt --cta-file cta.txt
+```
+
+With `--brief`, inspect added and missing quantities against the original, even if a number occurs in a voice example. Review every paragraph by meaning and voice. The nested strict wording check measures literal overlap only. A low overlap is fine for fresh phrasing. Never paste source paragraphs to improve the number. High overlap cannot certify a good edit or who wrote it. A fixed CTA must match the final line of both files. The checker excludes that line from the overlap measurement.
+
+For source-only cuts, use the actual human passage being trimmed as the source. Inspect every flagged paragraph, including short ones. Strict mode requires 75% overlap, limits consecutive unmatched words to 15 and flags unfamiliar quantities. Keep unsupported facts out even on a pass. With fewer than 20 source words, no terminal or no original file, do the same editorial review manually. Use `--allow-short` for an edit under 15 words. Do not claim a check ran when it did not.
+
+The check cannot verify meaning, tone, attribution or detector results. Previous examples in lift-and-trim-methodology.md describe individual edits. Never promise a score or publish automatically.

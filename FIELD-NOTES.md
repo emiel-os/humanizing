@@ -1,98 +1,71 @@
-# I built a tool to make AI sound like me. Then I had to announce it.
+# Could I replace my own writing skill with one prompt?
 
-*By Emiel Heinsbroek, founder of Onesec PMM · fngood Labs · 15 December 2026*
+*Emiel Heinsbroek, founder of Onesec PMM · fngood Labs · 16 December 2026*
 
-I gave three AI models the same job. Write a LinkedIn post announcing a free skill that makes AI sound human.
+Three times I asked AI to write an email about moving a ceramics class to another room. Three times somebody in that email went out for coffee.
 
-I ran the posts through Pangram 4.1. All three came back 100% AI.
+I went back and checked the brief. No coffee.
 
-Fair enough. I’d written the brief. I’d left the writing to them.
+The studio owner can change a room in the booking tool. The new room shows up on the booking page the moment you save. You still need to tell the students. Even the ones who've already checked in.
 
-Here’s a bit of the Claude Opus draft. It’s trying to convince you there’s very little risk in trying the skill.
+Here's how each draft made that point.
 
-> If it sounds like you, keep it. If not, you've lost very little.
+> The student who went for coffee has little reason to check the booking page again.
 
-Here’s the same bit after I put the draft through Lift-and-Trim.
+> What are the chances I’m going to look at the booking page again on my way back?
 
-> Sounds like you? Keep it. Worst case you bin it.
+> But how likely are those two to have another look at your booking page on their way back?
 
-“Worst case you bin it” is only one word shorter than “If not, you've lost very little.” I can picture someone binning a draft. That’s the bit I’d keep.
+Pangram 4.1 marked the three complete emails 0%, 0% and 100% Human Written, in that order. I'd keep the coffee in all three. [Read the emails and the brief](research/05.md).
 
-## What went wrong with the voice guide
+## What did the skill actually add?
 
-In early December we tried giving AI a 25 KB writing guide based on a founder interview. It produced 303 words. Pangram labelled the whole thing AI.
+I had a fairly awkward question about Humanizing. Couldn't I give AI a folder full of my writing and ask it to write like me?
 
-We had the interview itself. What would happen if we worked with the founder’s actual words?
+I gave GPT 6.3 Astra eight fictional product briefs. Four in Dutch and four in English. Each language had a customer email, a LinkedIn post, a help article and a product page. I asked for 215 to 245 words.
 
-| What we gave Pangram | Words | Share labelled Human Written |
-| --- | ---: | ---: |
-| The interview transcript | 381 | 100% |
-| An AI rewrite of the interview | 257 | 0% |
-| A draft written from the voice guide | 303 | 0% |
-| A tighter edit of the transcript | 362 | 100% |
+For **A**, the model got just the brief. For **B**, I gave it examples of how I write and talk and this instruction in the language of the brief.
 
-That gave me a pretty good way to edit an interview. It also left me with a problem. What if I want to write about something I’ve never said before?
+> Write the way I write and talk. Use the examples in my project. Take the facts from my new brief. Return only the requested text.
 
-## The website that grew by 92%
+For **C**, I gave it everything in B plus Humanizing. Its editing method, Lift-and-Trim, looks at how I explain something in the examples. The model works out a new example using the facts in the brief, writes it in fresh sentences and cuts the repetition.
 
-On a six-page Dutch website, we tried lifting whole paragraphs. That made the site 92% longer. Imagine asking someone to tighten up your homepage and getting almost twice as much copy back.
+The model wrote 24 separate first drafts in 12 sessions. Each session covered two briefs in the same language with the same instructions. I saved the drafts before scanning any of them and checked each once. Nobody got a second attempt after seeing a score.
 
-We went back and picked individual sentences. That cut the total word count by 27% compared with the original drafts. Across the six pages, the average share Pangram marked as human was 96.2%.
+## Which would you send?
 
-Then we tried assembling short English sales emails out of little pieces of real sentences. Pangram flagged all three sequences as AI or possibly AI. In a follow-up, we kept longer sentences together. That one reached 79% Human Written.
+Each row links to the original brief, all three drafts and the recorded results. The percentages refer to the share of the full text Pangram 4.1 classified as Human Written.
 
-There’s only so far you can get cutting up old copy. At some point you need a new sentence.
-
-## What I changed
-
-I gave the AI two different jobs. Get the point of the piece from my brief. Work out how I’d put it by reading things I’ve actually written or said.
-
-Now I can give it a folder of emails, posts and transcripts. It can pick up how I open a story in a post, how I explain a problem on a call and how I wrap things up in an email. It can use all three in a piece about a completely different subject.
-
-That’s the **lift**. The **trim** is what goes when you read it back and realise you’ve spent half a paragraph getting to the point.
-
-## Back to the launch post
-
-I kept the same three drafts. GPT 6.3 Astra did the editing in both rounds. Here are two more passages from the originals and the final edits.
-
-### Claude Fable 5.2
-
-**Draft**
-
-> The trick is that it barely writes anything.
-
-**Edit**
-
-> How much writing did I actually leave up to Claude?
->
-> Very little. I called it Lift-and-Trim.
-
-It’s a better question than it is an answer. “Very little” made sense for the interview. For a brand-new piece, AI can write every sentence. I’d cut that answer before publishing the post.
-
-### GPT 6.3 Astra
-
-**Draft**
-
-> Claude gets to use its reasoning to pick the angle. The AI draft serves as a brief.
-
-**Edit**
-
-> I do want Claude to think along with me. What’s the angle here? It can use the whole AI draft for that.
-
-I’d keep “What’s the angle here?” That’s the bit I’d ask a colleague.
-
-### All nine readings
-
-Pangram 4.1 scored the **full posts**, once per text. The percentages show how much of each post it classified as Human Written. I kept the original readings for both comparisons. We saved all three final edits before scanning any of them.
-
-| First draft by | Original | First edit | Final edit |
+| Brief | A | B | C |
 | --- | ---: | ---: | ---: |
-| Claude Fable 5.2 | 0% | 100% | 100% |
-| Claude Opus 5.5 | 0% | 43% | 100% |
-| GPT 6.3 Astra | 0% | 68% | 100% |
+| [Bike repair email](research/01.md) · NL | 10% | 100% | 100% |
+| [Meeting decisions post](research/02.md) · NL | 73% | 100% | 100% |
+| [Photo upload guide](research/03.md) · NL | 32% | 68% | 100% |
+| [Workshop space page](research/04.md) · NL | 25% | 100% | 100% |
+| [Ceramics studio email](research/05.md) · EN | 0% | 0% | 100% |
+| [PDF approval post](research/06.md) · EN | 8% | 74% | 0% |
+| [Stock count guide](research/07.md) · EN | 20% | 100% | 100% |
+| [Podcast clip page](research/08.md) · EN | 0% | 100% | 100% |
+| **Drafts rated 100%** | **0 of 8** | **5 of 8** | **7 of 8** |
 
-Three drafts of one post. One editor model. One detector. That’s as far as the numbers go. Pangram can’t tell you who wrote a piece, or whether I’d put my name under it.
+B and C tied on five briefs. The skill scored higher on the photo guide and the ceramics email. It scored lower on the PDF post.
 
-The Fable edit got 100%. I’d still change it.
+## The post that scored 0%
 
-[Try Lift-and-Trim with your own writing](https://www.onesecpmm.com/fngood-labs#install) · [Test log with 16 earlier measurements, 5–8 December](skills/humanize-lift-and-trim/references/lift-and-trim-methodology.md)
+A designer spots the wrong address on the back of a brochure. The client already approved the PDF. You swap out the back page. The link still works. Can you send it to the printer?
+
+The [third draft](research/06.md) says it plainly.
+
+> The approval stays with the previous version in the history. It never carries over to the new PDF.
+
+Pangram gave that post 0% Human Written. Before the scans, Claude Opus 5.5 checked the drafts against the briefs without seeing which method produced each one. The reviewer raised no concerns about the product facts in this post. Across the eight briefs it flagged one passage in A, three in B and none in C. These were possible ambiguities about wording or roles.
+
+That's why I want to see the text next to the number. All 24 drafts were written by AI. A detector can't tell me which one sounds like me.
+
+## What I'd try first
+
+If your project already contains a good selection of your own writing and speech, try the short prompt. It got five of eight drafts to 100%. If your examples are scattered across replies, posts and transcripts, use Humanizing to pick the passages you want to keep. Save that voice bank somewhere private. Give it a new brief.
+
+This was one person's material, one model and one first draft per approach per brief. B added both examples and a prompt. C added the complete skill. We can't tell which individual instruction made a difference. We supplied the examples directly, so the trial tells us nothing about how reliably an app remembers them. We also checked 20 shorter Dutch pieces from two earlier experiments. Eleven of twelve drafts comparing different kinds of source material scored 100%. One scored 84%. Five files, including the 84% result, had been saved before their sessions reported errors. In a separate set of eight drafts comparing writing instructions, seven were too short for a confident verdict and one scored 93%. Those 20 pieces are outside the eight-brief comparison.
+
+[Read the exact instructions](research/prompts.md) · [Download the scores](research/scores.csv) · [Get Humanizing](https://www.onesecpmm.com/fngood-labs#install)
