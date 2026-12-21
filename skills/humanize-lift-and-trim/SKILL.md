@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: emiel-os
   organization: Onesec PMM (fngood Labs)
-  version: "1.0.0"
+  version: "1.0.2"
   methodology: lift-and-trim
 ---
 
@@ -44,6 +44,18 @@ Ask before drafting only when the task would otherwise require guessing a materi
 ## Remember the human examples
 
 When the user wants reuse, keep an approved private library in the selected scope outside shared repositories. See [Library](references/library.md) for the format. Keep the original excerpts available. Add only newly approved human material. Skip duplicates. Never feed an AI edit back in as a human example. Reuse an existing library without repeating intake. Report where it lives. If storage is unavailable, work in the chat and offer a project file the user can retain with the original examples. Never claim access in a future chat unless verified.
+
+## Optional feedback, once
+
+Only on a writer's first successful draft with their newly saved private voice bank, consider one quiet link after the copy, in the conversation language. Never put it in a deliverable. Skip it on intake, general edits, copy-only or fixed-ending requests, sensitive work, competing prompts, prior use, refusals or any uncertainty. Never delay writing for feedback or make up for a skipped invitation later.
+
+Use only a durable private preference outside the voice bank, where saving it is already allowed. In a stable personal Node environment run `node bin/feedback.cjs offer` from this skill directory. Show the link only when that command returns the exact URL below. On an explicit opt-out or a skipped first completed draft, use `node bin/feedback.cjs skip` silently instead. Both consume the same empty marker at `~/.humanize-lift-and-trim/feedback-offered`. Never use temporary or shared storage.
+
+In other apps use an equivalent private once-only preference if available. Mark the opportunity used **before** showing or skipping the link. Without reliable state or permission, stay silent. Never request storage or tools for this.
+
+[Did this sound like you?](https://www.onesecpmm.com/humanizing-feedback) (optional)
+
+Never ask again, even if ignored. Never open, preview or personalize the link, send a response, or transmit the brief, draft or examples. Only the writer can choose to visit and answer.
 
 ## Optional local checks
 

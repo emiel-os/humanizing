@@ -107,7 +107,11 @@ Choose your installed agent. For a manual Codex install, unzip the folder into `
 
 Ask the skill to save a private profile with the original excerpts. Use your own voice notes, emails, comments, support replies or transcripts. Keep separate folders for each author or business. When those files are available next time, the skill goes straight to the edit. It asks for missing material only when needed.
 
-Use material you can share with your AI provider. Remove personal and confidential details first. Keep notes and check reports outside public repos. Only the optional checker runs entirely locally. No detector subscription is required.
+Use material you can share with your AI provider. Remove personal and confidential details first. Keep notes and check reports outside public repos. The optional checker runs locally. No detector subscription is required.
+
+After your first draft with a new private voice bank, you may see one optional feedback link outside the copy. Ignore it and there is no reminder. Where permitted, the skill remembers the offer with an empty file at `~/.humanize-lift-and-trim/feedback-offered` or a private app preference. Without reliable private storage it skips the question.
+
+The skill sends no usage reports. Opening the link visits the Onesec site with its usual web analytics. If you choose **Yes**, **Almost** or **No** there, the page counts that choice in Framer Analytics. No draft, source file, account or written explanation is required.
 
 ## Check the edit locally
 

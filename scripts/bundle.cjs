@@ -15,6 +15,7 @@ try {
     'references/checks.md',
     'references/lift-and-trim-methodology.md',
     'bin/human-span-check.cjs',
+    'bin/feedback.cjs',
   ];
   for (const file of files) {
     fs.accessSync(path.join(skillsDir, name, file), fs.constants.R_OK);
