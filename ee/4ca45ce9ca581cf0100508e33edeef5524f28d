@@ -1,0 +1,31 @@
+.claude-plugin/plugin.json
+  s_e8f1b081c36e6b::t_b7384b6cd0a5fe 3
+README.md
+  s_e8f1b081c36e6b::t_c3bea1e4f66c36 110-114
+package.json
+  s_e8f1b081c36e6b::t_5f63c0b1e9c79e 3,22
+scripts/bundle.cjs
+  s_e8f1b081c36e6b::t_49620fa6704715 18
+scripts/feedback.test.cjs
+  s_e8f1b081c36e6b::t_104ec89d978a35 1-56
+skills/humanize-lift-and-trim/SKILL.md
+  s_e8f1b081c36e6b::t_dba734233af13c 8,48-59
+skills/humanize-lift-and-trim/bin/feedback.cjs
+  s_e8f1b081c36e6b::t_8a86ba3094fbab 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ee4ca45ce9ca581cf0100508e33edeef5524f28d",
+  "prompts": {},
+  "sessions": {
+    "s_e8f1b081c36e6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c1d-215f-7571-9f77-04cec7b3c06c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
