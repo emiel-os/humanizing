@@ -1,0 +1,19 @@
+research/twelve-edits.md
+  s_e8f1b081c36e6b::t_8996381f70c912 44-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4e835b9fe1a33f9090aea12c287c020b61244a9c",
+  "prompts": {},
+  "sessions": {
+    "s_e8f1b081c36e6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c1d-215f-7571-9f77-04cec7b3c06c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
