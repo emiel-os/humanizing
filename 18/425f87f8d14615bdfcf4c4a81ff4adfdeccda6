@@ -1,0 +1,49 @@
+.claude-plugin/marketplace.json
+  s_e8f1b081c36e6b::t_d32d9740b646b9 10
+.claude-plugin/plugin.json
+  s_e8f1b081c36e6b::t_65ee574508274a 2-3,21
+FIELD-NOTES.md
+  s_e8f1b081c36e6b::t_a64f704fed66f3 71
+README.md
+  s_69a9040b945325::t_a96b6bdc246536 1,5,7,10,27,49,53,73-74,79,81,85,97,106,114,123
+package.json
+  s_e8f1b081c36e6b::t_3191a5e369cb80 2-3,19,22
+research/launch-post-test-2026-12-15.md
+  s_e8f1b081c36e6b::t_dd42686ff66023 100
+research/twelve-edits.md
+  s_e8f1b081c36e6b::t_c491b310df022b 1-46
+scripts/bundle.cjs
+  s_e8f1b081c36e6b::t_582a61a43405cb 4
+scripts/feedback.test.cjs
+  s_e8f1b081c36e6b::t_f99043b56641a9 8,17
+skills/humanize-writer/SKILL.md
+  s_e8f1b081c36e6b::t_d99e85b42e2233 2,8,12-14,54
+skills/humanize-writer/bin/feedback.cjs
+  s_e8f1b081c36e6b::t_fcefa4c2317c73 9
+skills/humanize-writer/bin/human-span-check.cjs
+  s_e8f1b081c36e6b::t_31ce415cd9072b 4,1209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "18425f87f8d14615bdfcf4c4a81ff4adfdeccda6",
+  "prompts": {},
+  "sessions": {
+    "s_69a9040b945325": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "16b4488c-7f4e-456e-8664-6c0feb88e27d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    },
+    "s_e8f1b081c36e6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c1d-215f-7571-9f77-04cec7b3c06c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
