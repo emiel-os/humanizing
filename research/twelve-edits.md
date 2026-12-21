@@ -41,6 +41,12 @@ Pangram marked nine edits and none of the originals as 100% Human Written. The p
 
 The English glossary page scored 3% after editing. It described a client looking up a word in either language, then explained what the client could see. The edit implied a second reader could use the same link. The brief said nothing about that. I would check that detail before publishing, regardless of the score. The invoice release note reached 52%.
 
+## Would I publish it?
+
+I also had a separate AI reviewer read all three versions per brief, including an internal edit. The reviewer saw the brief and shuffled labels, with the method and Pangram scores hidden. It judged seven of the twelve originals and six of the twelve Humanize Writer edits ready to publish. The rest needed light editing. This was a single editorial read. We did not ask the writer’s audience which text sounded most like them.
+
+The drawing comparison scored 100%. The Dutch edit said the client could see “hoeveel ruimte” was left by the table. The product shows two drawings side by side. Whether it measures the gap is a different question. I’d keep the scene and change the claim to “Je klant ziet de twee tekeningen naast elkaar en kan de ruimte rond de tafel vergelijken.”
+
 This is one writer, one model, one run and a small set of briefs. The edited versions had both examples and instructions. This test cannot separate their contributions or establish who wrote a text. For an earlier comparison with an examples-only prompt, see [the eight-brief experiment](../FIELD-NOTES.md).
 
 For your own test, put the two drafts next to each other. Check the facts first. Which opening would you actually keep?
