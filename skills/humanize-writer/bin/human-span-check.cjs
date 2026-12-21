@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 
-// Built-in local sentence checker for humanize-lift-and-trim (no external API needed).
+// Built-in local sentence checker for humanize-writer (no external API needed).
 // Built by Emiel Heinsbroek (Onesec PMM + fngood Labs). MIT License.
 // Node.js 20 built-ins only. Every subcommand prints one JSON object.
 // Exit codes: 0 = ok / pass, 1 = rewrite / no_human_source / error, 2 = usage error.
@@ -1206,7 +1206,7 @@ function parseArgs(argv) {
 
 function usageText() {
   return [
-    'Usage: node skills/humanize-lift-and-trim/bin/human-span-check.cjs <check|audit> [options]',
+    'Usage: node skills/humanize-writer/bin/human-span-check.cjs <check|audit> [options]',
     '',
     'Zero-cost ($0) deterministic human-span retention gate for Lift-and-Trim workflows.',
     'Works across English, Dutch, and other Unicode scripts without calling any external API.',

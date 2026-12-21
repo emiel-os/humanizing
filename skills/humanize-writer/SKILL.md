@@ -1,15 +1,17 @@
 ---
-name: humanize-lift-and-trim
+name: humanize-writer
 description: 'Use a collection of real speech and writing to draft new content or edit an AI draft in a chosen personal, team or company voice. Use for Lift-and-Trim, humanizing copy, voice libraries and human-span-check. Keep the facts, protect private sources and return a draft for review.'
 license: MIT
 metadata:
   author: emiel-os
   organization: Onesec PMM (fngood Labs)
-  version: "1.0.2"
+  version: "1.1.0"
   methodology: lift-and-trim
 ---
 
-# Lift-and-Trim
+# Humanize Writer
+
+Use Lift-and-Trim to write with real examples while keeping facts tied to the brief.
 
 Give the writer usable copy on the first turn when the material supports it. Match the requested language, format and reader.
 
@@ -49,7 +51,7 @@ When the user wants reuse, keep an approved private library in the selected scop
 
 Only on a writer's first successful draft with their newly saved private voice bank, consider one quiet link after the copy, in the conversation language. Never put it in a deliverable. Skip it on intake, general edits, copy-only or fixed-ending requests, sensitive work, competing prompts, prior use, refusals or any uncertainty. Never delay writing for feedback or make up for a skipped invitation later.
 
-Use only a durable private preference outside the voice bank, where saving it is already allowed. In a stable personal Node environment run `node bin/feedback.cjs offer` from this skill directory. Show the link only when that command returns the exact URL below. On an explicit opt-out or a skipped first completed draft, use `node bin/feedback.cjs skip` silently instead. Both consume the same empty marker at `~/.humanize-lift-and-trim/feedback-offered`. Never use temporary or shared storage.
+Use only a durable private preference outside the voice bank, where saving it is already allowed. In a stable personal Node environment run `node bin/feedback.cjs offer` from this skill directory. Show the link only when that command returns the exact URL below. On an explicit opt-out or a skipped first completed draft, use `node bin/feedback.cjs skip` silently instead. Both consume the same empty marker at `~/.humanize-writer/feedback-offered`. Never use temporary or shared storage.
 
 In other apps use an equivalent private once-only preference if available. Mark the opportunity used **before** showing or skipping the link. Without reliable state or permission, stay silent. Never request storage or tools for this.
 

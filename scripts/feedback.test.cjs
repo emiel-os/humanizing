@@ -5,7 +5,7 @@ const os = require('node:os');
 const path = require('node:path');
 const { execFile } = require('node:child_process');
 const run = require('node:util').promisify(execFile);
-const tool = path.resolve(__dirname, '../skills/humanize-lift-and-trim/bin/feedback.cjs');
+const tool = path.resolve(__dirname, '../skills/humanize-writer/bin/feedback.cjs');
 const { claim } = require(tool);
 const url = 'https://www.onesecpmm.com/humanizing-feedback';
 function fixture(t) {
@@ -14,7 +14,7 @@ function fixture(t) {
   const cli = async (...args) => (await run(process.execPath, [tool,...args], {
     env: { ...process.env, HOME: home, USERPROFILE: home }
   })).stdout.trim();
-  return { home, dir: path.join(home, '.humanize-lift-and-trim'), cli };
+  return { home, dir: path.join(home, '.humanize-writer'), cli };
 }
 test('concurrent attempts give just one plain link, never an identity or answer', async t => {
   const { dir, cli } = fixture(t);

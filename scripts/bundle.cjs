@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
-const name = 'humanize-lift-and-trim';
+const name = 'humanize-writer';
 const dist = path.resolve(__dirname, '../dist');
 fs.mkdirSync(dist, { recursive: true });
 const staging = fs.mkdtempSync(path.join(dist, '.bundle-'));

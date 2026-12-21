@@ -97,4 +97,4 @@ Three drafts of one post. One editor model. One detector. That’s as far as the
 
 The Fable edit got 100%. I’d still change it.
 
-[Try Lift-and-Trim with your own writing](https://www.onesecpmm.com/fngood-labs#install) · [Test log with 16 earlier measurements, 5–8 December](../skills/humanize-lift-and-trim/references/lift-and-trim-methodology.md)
+[Try Lift-and-Trim with your own writing](https://www.onesecpmm.com/fngood-labs#install) · [Test log with 16 earlier measurements, 5–8 December](../skills/humanize-writer/references/lift-and-trim-methodology.md)

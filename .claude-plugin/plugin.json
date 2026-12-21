@@ -1,6 +1,6 @@
 {
-  "name": "humanize-lift-and-trim",
-  "version": "1.0.2",
+  "name": "humanize-writer",
+  "version": "1.1.0",
   "description": "Write about a new subject or edit an AI draft using a private voice bank of real speech and writing. Lift-and-Trim keeps the facts from your brief and includes an optional local checker.",
   "author": {
     "name": "Emiel Heinsbroek, Onesec PMM",
@@ -18,6 +18,6 @@
     "gtm"
   ],
   "skills": [
-    "./skills/humanize-lift-and-trim"
+    "./skills/humanize-writer"
   ]
 }

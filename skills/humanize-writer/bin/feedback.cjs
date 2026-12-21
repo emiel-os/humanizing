@@ -6,7 +6,7 @@ const path = require('node:path');
 
 function claim(home) {
   if (!home || !path.isAbsolute(home) || home === path.parse(home).root) return false;
-  const dir = path.join(home, '.humanize-lift-and-trim');
+  const dir = path.join(home, '.humanize-writer');
   try {
     fs.mkdirSync(dir, { mode: 0o700, recursive: true });
     const stat = fs.lstatSync(dir);
