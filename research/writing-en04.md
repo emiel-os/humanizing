@@ -2,18 +2,18 @@
 
 [All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-**Blind pick · Draft** · The Monday and Thursday example explains what happens to an older link.
+**Opus 5.6 picked the AI draft** · The Monday and Thursday example explains what happens to an older link.
 
 **Check before sending.** Anyone with a forwarded link can open it. The brief does not give a limit on simultaneous links.
 
-These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
+GPT 6.3 Astra wrote all four texts for this fictional brief. The percentages show the share Pangram 4.1 labelled human. The blind reviewer saw the brief and all four texts without the scores or version names.
 
 ## Brief
 
 04. A product page with title for small architecture practices. The practice owner can create a guest link to one selected revision of a floor plan. One guest link can be used by several people without accounts, including anyone they forward it to. Guests can view only that revision. They cannot download it or see internal comments. The owner can revoke the link. Publishing another revision leaves the old link pointing at the old one. Included on Team and Studio plans only. End with
 Choose the revision you want to share.
 
-## Draft · 11% Human
+## AI draft · 11% Human
 
 Share one revision of a floor plan
 
@@ -29,7 +29,25 @@ Guest links are included only on the Team and Studio plans.
 
 Choose the revision you want to share.
 
-## Early · 100% Human
+## Humanize Writer v1.2.1 · 100% Human
+
+One guest link for one revision of your floor plan
+
+Say your client wants to run the new kitchen layout by the rest of the family. Do you need to set up an account for everyone who wants to have a look?
+
+You don’t. As the practice owner, you can pick the revision you want them to see and create a guest link. The whole family can use the same link without an account.
+
+Anyone your client forwards it to can use it as well. They’ll see that one revision. They can’t download the floor plan or read your team’s internal comments. You can revoke the link for everyone.
+
+What if you move the kitchen island?
+
+If you publish a new revision on Thursday, the link you sent on Monday still opens Monday’s layout. You’d need a new guest link for the family to see Thursday’s revision.
+
+Guest links are included on Team and Studio only.
+
+Choose the revision you want to share.
+
+## Earlier skill · 100% Human
 
 Share one revision of a floor plan
 
@@ -47,7 +65,7 @@ Guest links are included on Team and Studio only.
 
 Choose the revision you want to share.
 
-## Next · 99% Human
+## Prototype · 99% Human
 
 Share one revision of a floor plan
 
@@ -62,23 +80,5 @@ Anyone who gets hold of the link can use it. You can revoke it as the practice o
 Now say you send the link on Monday and publish a new revision on Thursday. If someone in the family opens that link over the weekend, they'll still be looking at Monday's layout. You'd need a new link for Thursday's revision.
 
 Guest links are only included on the Team and Studio plans.
-
-Choose the revision you want to share.
-
-## Current · 100% Human
-
-One guest link for one revision of your floor plan
-
-Say your client wants to run the new kitchen layout by the rest of the family. Do you need to set up an account for everyone who wants to have a look?
-
-You don’t. As the practice owner, you can pick the revision you want them to see and create a guest link. The whole family can use the same link without an account.
-
-Anyone your client forwards it to can use it as well. They’ll see that one revision. They can’t download the floor plan or read your team’s internal comments. You can revoke the link for everyone.
-
-What if you move the kitchen island?
-
-If you publish a new revision on Thursday, the link you sent on Monday still opens Monday’s layout. You’d need a new guest link for the family to see Thursday’s revision.
-
-Guest links are included on Team and Studio only.
 
 Choose the revision you want to share.

@@ -2,18 +2,18 @@
 
 [All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-**Blind pick · Early** · The reply answers the cost question immediately and keeps the owner restriction.
+**Opus 5.6 picked the earlier skill** · The reply answers the cost question immediately and keeps the owner restriction.
 
 **Check before sending.** The manager sent 70 invitations. Only the event owner can see the recipient count or send the free correction. Watch where each edit explains that distinction.
 
-These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
+GPT 6.3 Astra wrote all four texts for this fictional brief. The percentages show the share Pangram 4.1 labelled human. The blind reviewer saw the brief and all four texts without the scores or version names.
 
 ## Brief
 
 01. Reply from support to the bookshop manager who already sent 70 invitations to a reading. The date moved from 6 to 13 May. The manager asks if sending a correction will cost another 70 credits. Only the event owner can send one free date correction per event to the original recipients who are still subscribed at the time of sending. It uses no credits. Existing reservations transfer automatically. Only the owner sees the recipient count before sending. Sending a fresh invitation instead uses one credit per recipient. End with
 Check the recipient count before you send the correction.
 
-## Draft · 0% Human
+## AI draft · 0% Human
 
 No, you won’t spend another 70 credits to let readers know the reading has moved from 6 May to 13 May. The event owner gets one free date correction per event. Sending it uses no credits.
 
@@ -27,7 +27,23 @@ A fresh invitation costs one credit per recipient, so sending another 70 invitat
 
 Check the recipient count before you send the correction.
 
-## Early · 0% Human
+## Humanize Writer v1.2.1 · 0% Human
+
+No, you won’t spend another 70 credits. The event owner can send one date correction per event free of charge. That covers letting people know the reading has moved from 6 to 13 May.
+
+If a colleague at the bookshop owns the event, only that colleague can send the correction. They’re also the only one who can see how many people will get it before it goes out.
+
+You invited 70 people. Say two of them have unsubscribed by the time the owner sends the correction. That leaves 68 of the original recipients who are still subscribed and will get the new date.
+
+And anyone who booked a place for 6 May automatically has one for 13 May.
+
+A fresh invitation would cost one credit per person. That’s where you’d spend another 70 credits if you invited all 70 again.
+
+If you own the event, you’ll see the count yourself.
+
+Check the recipient count before you send the correction.
+
+## Earlier skill · 0% Human
 
 No, moving the reading from 6 to 13 May won't cost you another 70 credits. One date correction per event is free. So even if all 70 people get the correction, you use zero credits.
 
@@ -41,7 +57,7 @@ Where you would spend another 70 credits is if you sent all 70 people a fresh in
 
 Check the recipient count before you send the correction.
 
-## Next · 100% Human
+## Prototype · 100% Human
 
 No, you won't need another 70 credits to let people know the reading has moved from 6 to 13 May.
 
@@ -52,21 +68,5 @@ Now you might have sent 70 invitations and see a recipient count of 68. How come
 Anyone who reserved a place for 6 May automatically has one for 13 May.
 
 A fresh invitation would cost one credit per person, so inviting all 70 people again would cost you 70 credits.
-
-Check the recipient count before you send the correction.
-
-## Current · 0% Human
-
-No, you won’t spend another 70 credits. The event owner can send one date correction per event free of charge. That covers letting people know the reading has moved from 6 to 13 May.
-
-If a colleague at the bookshop owns the event, only that colleague can send the correction. They’re also the only one who can see how many people will get it before it goes out.
-
-You invited 70 people. Say two of them have unsubscribed by the time the owner sends the correction. That leaves 68 of the original recipients who are still subscribed and will get the new date.
-
-And anyone who booked a place for 6 May automatically has one for 13 May.
-
-A fresh invitation would cost one credit per person. That’s where you’d spend another 70 credits if you invited all 70 again.
-
-If you own the event, you’ll see the count yourself.
 
 Check the recipient count before you send the correction.

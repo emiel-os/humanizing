@@ -2,17 +2,17 @@
 
 [All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-**Blind pick · Current** · The email identifies the mechanic and says exactly what expires after 48 hours.
+**Opus 5.6 picked Humanize Writer v1.2.1** · The email identifies the mechanic and says exactly what expires after 48 hours.
 
 **Check before sending.** The quote expires after 48 hours without approval. The repair stays open.
 
-These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
+GPT 6.3 Astra wrote all four texts for this fictional brief. The percentages show the share Pangram 4.1 labelled human. The blind reviewer saw the brief and all four texts without the scores or version names.
 
 ## Brief
 
 01 NL · Oprichtersmail aan een fietsenmaker, met onderwerpregel. Vanaf dinsdag kan alleen de monteur die de reparatie heeft aangemaakt één prijsopgave per e-mail versturen. De klant kan akkoord geven tot 48 uur na verzending. Daarna vervalt de offerte, niet de reparatie. De monteur krijgt bericht bij akkoord. Alle abonnementen. Slot: Wat zou jij je klant vooraf willen laten zien?
 
-## Draft · 0% Human
+## AI draft · 0% Human
 
 Onderwerp: Vanaf dinsdag kun je een prijsopgave mailen vanuit de werkplaats
 
@@ -30,7 +30,25 @@ Vanaf dinsdag zit dit in elk abonnement.
 
 Wat zou jij je klant vooraf willen laten zien?
 
-## Early · 75% Human
+## Humanize Writer v1.2.1 · 100% Human
+
+Onderwerp: Vanaf dinsdag kun je bij een reparatie een prijsopgave mailen
+
+Hoi,
+
+Stel, je hebt het achterwiel er al uit en ziet dat de velg ook aan vervanging toe is. Je belt je klant even om te overleggen. Voicemail. En daar sta je dan met die halve fiets.
+
+Vanaf dinsdag kun je je klant bij zo’n reparatie één prijsopgave per mail sturen. Dat kan met ieder abonnement.
+
+Heeft een collega de reparatie aangemaakt en ben jij degene die de fiets uit elkaar heeft gehaald? Dan moet je even bij je collega zijn. Alleen de monteur die de reparatie heeft aangemaakt kan de prijsopgave versturen.
+
+Je klant heeft na verzending 48 uur de tijd om akkoord te geven. Verstuur jij de prijsopgave dinsdagochtend om tien uur, dan heeft je klant dus tot donderdagochtend tien uur. Je krijgt bericht zodra je klant akkoord gaat.
+
+En als je klant vrijdag pas reageert? Dan is de offerte verlopen. De reparatie blijft gewoon staan.
+
+Wat zou jij je klant vooraf willen laten zien?
+
+## Earlier skill · 75% Human
 
 Onderwerp: Even een prijsopgave mailen terwijl de fiets nog uit elkaar ligt
 
@@ -52,7 +70,7 @@ Ik heb dit in alle abonnementen gezet.
 
 Wat zou jij je klant vooraf willen laten zien?
 
-## Next · 83% Human
+## Prototype · 83% Human
 
 Onderwerp: Vanaf dinsdag kun je je klant een prijsopgave mailen
 
@@ -73,23 +91,5 @@ Je klant heeft vanaf dat moment 48 uur om akkoord te geven. Mail je dinsdag om t
 Zijn die 48 uur voorbij zonder akkoord? Dan vervalt de offerte. De reparatie blijft gewoon staan.
 
 Dit zit in alle abonnementen.
-
-Wat zou jij je klant vooraf willen laten zien?
-
-## Current · 100% Human
-
-Onderwerp: Vanaf dinsdag kun je bij een reparatie een prijsopgave mailen
-
-Hoi,
-
-Stel, je hebt het achterwiel er al uit en ziet dat de velg ook aan vervanging toe is. Je belt je klant even om te overleggen. Voicemail. En daar sta je dan met die halve fiets.
-
-Vanaf dinsdag kun je je klant bij zo’n reparatie één prijsopgave per mail sturen. Dat kan met ieder abonnement.
-
-Heeft een collega de reparatie aangemaakt en ben jij degene die de fiets uit elkaar heeft gehaald? Dan moet je even bij je collega zijn. Alleen de monteur die de reparatie heeft aangemaakt kan de prijsopgave versturen.
-
-Je klant heeft na verzending 48 uur de tijd om akkoord te geven. Verstuur jij de prijsopgave dinsdagochtend om tien uur, dan heeft je klant dus tot donderdagochtend tien uur. Je krijgt bericht zodra je klant akkoord gaat.
-
-En als je klant vrijdag pas reageert? Dan is de offerte verlopen. De reparatie blijft gewoon staan.
 
 Wat zou jij je klant vooraf willen laten zien?

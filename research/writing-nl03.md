@@ -2,17 +2,17 @@
 
 [All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-**Blind pick · Draft** · The guest’s request leads straight to the feature and its limits.
+**Opus 5.6 picked the AI draft** · The guest’s request leads straight to the feature and its limits.
 
 **Check before sending.** Look at what happens to comments when the link is revoked.
 
-These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
+GPT 6.3 Astra wrote all four texts for this fictional brief. The percentages show the share Pangram 4.1 labelled human. The blind reviewer saw the brief and all four texts without the scores or version names.
 
 ## Brief
 
 03 NL · LinkedIn-post van een maker voor podcastmakers. Vanaf maandag kan de eigenaar een gast een audiolink sturen voor alleen diens fragment. De link vervalt zeven dagen na verzending. De gast kan een reactie achterlaten, geen audio downloaden. Intrekken kan eerder en bestaande reacties blijven staan. Ook gratis. Slot: Wat laat jij een gast vooraf horen?
 
-## Draft · 0% Human
+## AI draft · 0% Human
 
 Je gast wil nog even horen hoe je die ene anekdote hebt geknipt. De rest van je podcast staat nog vol met losse eindjes. Wat stuur je dan op?
 
@@ -24,7 +24,23 @@ Zeven dagen nadat je de link hebt verstuurd, vervalt hij. Ben je er na een midda
 
 Wat laat jij een gast vooraf horen?
 
-## Early · 100% Human
+## Humanize Writer v1.2.1 · 100% Human
+
+Stel, je hebt een uur zitten kletsen met je gast. Het verhaal over die eerste werkdag heb je teruggebracht tot twee minuten.
+
+Ik zou best benieuwd zijn of je gast zich na al dat knippen nog herkent in het verhaal.
+
+Dus je wilt die twee minuten even laten horen. Maar de rest van je podcast ligt nog helemaal overhoop.
+
+Vanaf maandag kun je als eigenaar van de podcast je gast een audiolink sturen waarmee je gast alleen het eigen fragment hoort. Ook als je de gratis versie gebruikt.
+
+Je gast kan er een reactie bij achterlaten, bijvoorbeeld als het door het knippen ineens lijkt alsof die eerste werkdag ontzettend tegenviel. De audio downloaden kan niet.
+
+Zeven dagen na het versturen verloopt de link. Zijn jullie er diezelfde middag al uit, dan kun je ’m ook direct intrekken. De reacties blijven gewoon staan. Wel zo handig als je een paar dagen later pas weer aan de montage toekomt.
+
+Wat laat jij een gast vooraf horen?
+
+## Earlier skill · 100% Human
 
 Je hebt een uur met iemand zitten kletsen voor je podcast en je gast wil eigenlijk alleen even horen wat je van die twee minuten over die eerste werkdag hebt gemaakt.
 
@@ -40,7 +56,7 @@ Zeven dagen na het versturen vervalt de link. Al na een middag klaar met overleg
 
 Wat laat jij een gast vooraf horen?
 
-## Next · 100% Human
+## Prototype · 100% Human
 
 Je gast wil nog even horen wat je van dat verhaal over die eerste werkdag hebt gemaakt.
 
@@ -57,21 +73,5 @@ Klopt het verhaal nog wel nu je er het een en ander tussenuit geknipt hebt? Je g
 Zeven dagen na verzending vervalt de link. Zijn jullie er diezelfde middag al uit? Dan kun je de link ook meteen intrekken.
 
 De reacties blijven gewoon staan. Wel zo handig als je straks weer verdergaat met monteren.
-
-Wat laat jij een gast vooraf horen?
-
-## Current · 100% Human
-
-Stel, je hebt een uur zitten kletsen met je gast. Het verhaal over die eerste werkdag heb je teruggebracht tot twee minuten.
-
-Ik zou best benieuwd zijn of je gast zich na al dat knippen nog herkent in het verhaal.
-
-Dus je wilt die twee minuten even laten horen. Maar de rest van je podcast ligt nog helemaal overhoop.
-
-Vanaf maandag kun je als eigenaar van de podcast je gast een audiolink sturen waarmee je gast alleen het eigen fragment hoort. Ook als je de gratis versie gebruikt.
-
-Je gast kan er een reactie bij achterlaten, bijvoorbeeld als het door het knippen ineens lijkt alsof die eerste werkdag ontzettend tegenviel. De audio downloaden kan niet.
-
-Zeven dagen na het versturen verloopt de link. Zijn jullie er diezelfde middag al uit, dan kun je ’m ook direct intrekken. De reacties blijven gewoon staan. Wel zo handig als je een paar dagen later pas weer aan de montage toekomt.
 
 Wat laat jij een gast vooraf horen?

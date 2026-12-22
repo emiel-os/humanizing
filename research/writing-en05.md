@@ -2,18 +2,18 @@
 
 [All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-**Blind pick · Current** · The email makes clear that August is undecided. The reminder and extra capacity could both matter.
+**Opus 5.6 picked Humanize Writer v1.2.1** · The email makes clear that August is undecided. The reminder and extra capacity could both matter.
 
 **Check before sending.** Both months had nine unfilled slots by Friday. The reminder channel is unspecified. Capacity and reminders both changed.
 
-These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
+GPT 6.3 Astra wrote all four texts for this fictional brief. The percentages show the share Pangram 4.1 labelled human. The blind reviewer saw the brief and all four texts without the scores or version names.
 
 ## Brief
 
 05. A founder email with subject line to a repair café organiser about a trial. In June, 16 of 25 repair slots were filled by Friday. In July, 21 of 30 were filled by Friday. The café opened five extra slots and started sending a reminder on Wednesday in July. No click data. The proposal for August is to keep 30 slots, randomly divide invitees equally between reminder and no reminder groups and compare their booking rates. No decision yet. End with
 Would you run that test in August?
 
-## Draft · 0% Human
+## AI draft · 0% Human
 
 Subject: Should we try the Wednesday reminder again in August?
 
@@ -29,7 +29,25 @@ On Friday, we could compare the percentage of people in each group who booked a 
 
 Would you run that test in August?
 
-## Early · 30% Human
+## Humanize Writer v1.2.1 · 29% Human
+
+Subject: Did the Wednesday reminder help fill repair slots?
+
+Hi,
+
+You had five more bookings by Friday in July and still had nine slots left at the repair café. Exactly as many left as you had in June.
+
+In June you’d filled 16 of 25 slots by Friday. In July it was 21 of 30.
+
+I’d love to know how much of that difference we can put down to the Wednesday reminder. You started sending it in July, the same month you opened up those five extra slots. And we don’t have any click data.
+
+We haven’t decided what to do in August yet. My suggestion would be to keep the 30 slots and split the people you invite at random into two equal groups.
+
+We’d send one group the Wednesday reminder and skip the reminder for the other group. Then on Friday we could compare the percentage of people in each group who booked a slot.
+
+Would you run that test in August?
+
+## Earlier skill · 30% Human
 
 Subject: Did the Wednesday reminder help fill the repair slots?
 
@@ -47,7 +65,7 @@ Then on Friday we could compare what percentage of the people in each group book
 
 Would you run that test in August?
 
-## Next · 100% Human
+## Prototype · 100% Human
 
 Subject: Did the Wednesday reminder help fill those extra repair slots?
 
@@ -62,23 +80,5 @@ So you opened up five extra slots and got five more bookings. July was also when
 What I'd suggest for August is to keep the 30 slots and randomly split the people you invite into two equal groups. One group gets the Wednesday reminder and the other doesn't get a reminder at all.
 
 On Friday we could then compare the percentage of people in each group who booked a repair.
-
-Would you run that test in August?
-
-## Current · 29% Human
-
-Subject: Did the Wednesday reminder help fill repair slots?
-
-Hi,
-
-You had five more bookings by Friday in July and still had nine slots left at the repair café. Exactly as many left as you had in June.
-
-In June you’d filled 16 of 25 slots by Friday. In July it was 21 of 30.
-
-I’d love to know how much of that difference we can put down to the Wednesday reminder. You started sending it in July, the same month you opened up those five extra slots. And we don’t have any click data.
-
-We haven’t decided what to do in August yet. My suggestion would be to keep the 30 slots and split the people you invite at random into two equal groups.
-
-We’d send one group the Wednesday reminder and skip the reminder for the other group. Then on Friday we could compare the percentage of people in each group who booked a slot.
 
 Would you run that test in August?

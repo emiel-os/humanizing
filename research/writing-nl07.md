@@ -2,17 +2,17 @@
 
 [All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-**Blind pick · Draft** · The headline explains the benefit and the text preserves the restrictions.
+**Opus 5.6 picked the AI draft** · The headline explains the benefit and the text preserves the restrictions.
 
 **Check before sending.** A side-by-side view can help someone judge a gap. It needn’t give measurements.
 
-These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
+GPT 6.3 Astra wrote all four texts for this fictional brief. The percentages show the share Pangram 4.1 labelled human. The blind reviewer saw the brief and all four texts without the scores or version names.
 
 ## Brief
 
 07 NL · Productpagina voor een klein architectenbureau met titel. Alleen projectleiders kunnen op het Team-abonnement twee versies van een tekening naast elkaar delen. De klant hoeft niet in te loggen en kan uitsluitend de nieuwste versie markeren. De link verloopt na vijf dagen. Opmerkingen blijven intern terug te lezen. Slot: Bekijk de twee versies naast elkaar.
 
-## Draft · 0% Human
+## AI draft · 0% Human
 
 Laat je klant zien wat er in de tekening is veranderd
 
@@ -28,7 +28,21 @@ Alleen projectleiders kunnen de twee versies op deze manier delen. De link verlo
 
 Bekijk de twee versies naast elkaar.
 
-## Early · 100% Human
+## Humanize Writer v1.2.1 · 0% Human
+
+Wat is er veranderd aan de tekening?
+
+Op de nieuwe tekening is de pui een meter opgeschoven. De eettafel staat nog op dezelfde plek. Kan je klant straks nog wel met een dienblad langs de tafel de tuin in?
+
+Op het Team-abonnement kun je als projectleider van je bureau twee versies van dezelfde tekening naast elkaar delen. Alleen projectleiders kunnen de twee versies op die manier delen.
+
+Je klant opent de link zonder in te loggen en ziet waar de pui eerst stond en waar die nu ingetekend is. Lijkt de doorgang bij de tafel toch wat aan de krappe kant? Je klant kan die plek op de nieuwste tekening markeren. Op de oude tekening kan dat niet.
+
+De link verloopt na vijf dagen. Zit je een week later met een collega te kijken of je de tafel een kwartslag kunt draaien, dan kun je de opmerkingen van je klant er nog gewoon bij pakken. Die blijven intern terug te lezen.
+
+Bekijk de twee versies naast elkaar.
+
+## Earlier skill · 100% Human
 
 Twee versies van je tekening delen met je klant
 
@@ -46,7 +60,7 @@ Alleen projectleiders kunnen de tekeningen zo delen. De link verloopt na vijf da
 
 Bekijk de twee versies naast elkaar.
 
-## Next · 100% Human
+## Prototype · 100% Human
 
 Kun je nog langs de eettafel de tuin in?
 
@@ -61,19 +75,5 @@ Wordt het niet wat krap zo?
 Je klant kan op de nieuwste tekening de plek markeren waar de doorgang te smal lijkt. Op de vorige versie kan dat niet. Dus ook als de tekeningen wel héél veel op elkaar lijken, staat de markering op de juiste versie.
 
 Alleen projectleiders kunnen de tekeningen zo delen. De link vervalt na vijf dagen. De opmerkingen kun je ook daarna intern teruglezen.
-
-Bekijk de twee versies naast elkaar.
-
-## Current · 0% Human
-
-Wat is er veranderd aan de tekening?
-
-Op de nieuwe tekening is de pui een meter opgeschoven. De eettafel staat nog op dezelfde plek. Kan je klant straks nog wel met een dienblad langs de tafel de tuin in?
-
-Op het Team-abonnement kun je als projectleider van je bureau twee versies van dezelfde tekening naast elkaar delen. Alleen projectleiders kunnen de twee versies op die manier delen.
-
-Je klant opent de link zonder in te loggen en ziet waar de pui eerst stond en waar die nu ingetekend is. Lijkt de doorgang bij de tafel toch wat aan de krappe kant? Je klant kan die plek op de nieuwste tekening markeren. Op de oude tekening kan dat niet.
-
-De link verloopt na vijf dagen. Zit je een week later met een collega te kijken of je de tafel een kwartslag kunt draaien, dan kun je de opmerkingen van je klant er nog gewoon bij pakken. Die blijven intern terug te lezen.
 
 Bekijk de twee versies naast elkaar.

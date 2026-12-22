@@ -2,18 +2,18 @@
 
 [All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-**Blind pick · Draft** · The release note leads with eligibility and the 14-day limit. Make the order check more explicit before publication.
+**Opus 5.6 picked the AI draft** · The release note leads with eligibility and the 14-day limit. Make the order check more explicit before publication.
 
 **Check before sending.** Restoring puts a chapter last. The brief does not explain how to rearrange chapters.
 
-These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
+GPT 6.3 Astra wrote all four texts for this fictional brief. The percentages show the share Pangram 4.1 labelled human. The blind reviewer saw the brief and all four texts without the scores or version names.
 
 ## Brief
 
 06. Release note with title for freelance editors. Starting 8 September a project owner can restore one deleted chapter at a time for 14 days after deletion on every paid plan. The restored chapter appears at the end of the draft, with its comments. The published edition is unchanged. Restoring it does not notify other editors. Only the owner can publish the draft. The order needs to be checked before publishing. End with
 Check the chapter order in your draft.
 
-## Draft · 0% Human
+## AI draft · 0% Human
 
 Restore a deleted chapter with its comments
 
@@ -27,7 +27,23 @@ If you’re editing a book for someone else and they own the project, ask them t
 
 Check the chapter order in your draft.
 
-## Early · 100% Human
+## Humanize Writer v1.2.1 · 50% Human
+
+Restore a chapter and its comments
+
+From 8 September, if you own the project you can restore a deleted chapter for up to 14 days after you delete it. This works on every paid plan, one chapter at a time.
+
+Where does the chapter end up?
+
+Say you’re editing a book with ten chapters and you delete chapter two. When you restore it, you’ll find it right at the end of the draft, after chapter ten. All the comments on that chapter come back with it.
+
+If you’re working on a book that’s already out, the published edition stays exactly as it was. And the other editors on the project won’t get a notification when you restore the chapter.
+
+If a client owns the project you’re working on, they’ll need to restore the chapter for you. Only the project owner can publish the draft. If you’re the owner, keep in mind that restoring chapter three and then chapter two puts them in that order at the end of the draft.
+
+Check the chapter order in your draft.
+
+## Earlier skill · 100% Human
 
 Restore a chapter you deleted, including the comments
 
@@ -43,7 +59,7 @@ If your client owns the project they'll have to restore the chapter for you. Onl
 
 Check the chapter order in your draft.
 
-## Next · 100% Human
+## Prototype · 100% Human
 
 Restore a deleted chapter with all its comments
 
@@ -58,21 +74,5 @@ The chapter always goes at the end of your draft. If you want it back between ch
 Nothing changes in the published edition when you restore a chapter. Also, the other editors won't get a notification, so if you need someone to have another look at that chapter, let them know.
 
 If your client owns the project, ask them to restore the chapter. Only the project owner can publish the draft.
-
-Check the chapter order in your draft.
-
-## Current · 50% Human
-
-Restore a chapter and its comments
-
-From 8 September, if you own the project you can restore a deleted chapter for up to 14 days after you delete it. This works on every paid plan, one chapter at a time.
-
-Where does the chapter end up?
-
-Say you’re editing a book with ten chapters and you delete chapter two. When you restore it, you’ll find it right at the end of the draft, after chapter ten. All the comments on that chapter come back with it.
-
-If you’re working on a book that’s already out, the published edition stays exactly as it was. And the other editors on the project won’t get a notification when you restore the chapter.
-
-If a client owns the project you’re working on, they’ll need to restore the chapter for you. Only the project owner can publish the draft. If you’re the owner, keep in mind that restoring chapter three and then chapter two puts them in that order at the end of the draft.
 
 Check the chapter order in your draft.

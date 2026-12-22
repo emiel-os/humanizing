@@ -2,18 +2,18 @@
 
 [All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-**Blind pick · Draft** · The guide gives 13:15 first and shows the calculation afterwards.
+**Opus 5.6 picked the AI draft** · The guide gives 13:15 first and shows the calculation afterwards.
 
 **Check before sending.** The comment at 00:45 is hypothetical. The brief does not say whether an excerpt can be replaced by a different section.
 
-These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
+GPT 6.3 Astra wrote all four texts for this fictional brief. The percentages show the share Pangram 4.1 labelled human. The blind reviewer saw the brief and all four texts without the scores or version names.
 
 ## Brief
 
 03. Help article with title for a recording studio producer. A client wants to comment 45 seconds into the second of two excerpts from the same recording. The second excerpt starts at 12:30 in the recording, and lasts two minutes. The client sees the time relative to that excerpt. The producer sees the comment on the original timeline. Only the producer can replace the excerpt. Replacing it removes the client's access to the old excerpt but leaves earlier comments at their original timestamps. End with
 Check the timestamp on the original recording.
 
-## Draft · 10% Human
+## AI draft · 10% Human
 
 Find a client’s comment on the original recording
 
@@ -27,7 +27,25 @@ Only you, as the producer, can replace the excerpt. If you do, your client loses
 
 Check the timestamp on the original recording.
 
-## Early · 33% Human
+## Humanize Writer v1.2.1 · 100% Human
+
+Where to find a client’s comment at 00:45
+
+Your client is 45 seconds into the second excerpt. You’re at 13:15 on the original recording. You’re both listening to the same thing.
+
+Say you’ve sent your client two excerpts from a recording. The second one starts at 12:30 and runs for two minutes, so it ends at 14:30.
+
+On your client’s end, the clock starts at 00:00 when the second excerpt starts. So to comment on that particular bit of the second excerpt, your client leaves the comment at 00:45.
+
+As the producer, you see the comment on the original timeline. That’s 12:30 plus 45 seconds, regardless of how long the first excerpt was.
+
+What happens if you replace the second excerpt?
+
+Only you can do that. Your client loses access to the old excerpt, but the comments stay where they were. Even if you use a different section of the recording, you’ll still find your client’s comment at 13:15.
+
+Check the timestamp on the original recording.
+
+## Earlier skill · 33% Human
 
 Where does my client's comment at 00:45 show up?
 
@@ -43,7 +61,7 @@ As the producer you're the only one who can replace the excerpt. Your client the
 
 Check the timestamp on the original recording.
 
-## Next · 100% Human
+## Prototype · 100% Human
 
 Where to find a client's comment on your recording
 
@@ -56,23 +74,5 @@ Say you've sent your client two excerpts from the same recording. The second one
 As the producer, you see the comment on the original timeline. So you just add those 45 seconds to the start time of the second excerpt, 12:30. It doesn't matter how long the first one was.
 
 Only you can replace the excerpt. If you do, your client loses access to the old one. Earlier comments stay where they were, so even if the new excerpt starts a bit earlier, that comment is still at 13:15.
-
-Check the timestamp on the original recording.
-
-## Current · 100% Human
-
-Where to find a client’s comment at 00:45
-
-Your client is 45 seconds into the second excerpt. You’re at 13:15 on the original recording. You’re both listening to the same thing.
-
-Say you’ve sent your client two excerpts from a recording. The second one starts at 12:30 and runs for two minutes, so it ends at 14:30.
-
-On your client’s end, the clock starts at 00:00 when the second excerpt starts. So to comment on that particular bit of the second excerpt, your client leaves the comment at 00:45.
-
-As the producer, you see the comment on the original timeline. That’s 12:30 plus 45 seconds, regardless of how long the first excerpt was.
-
-What happens if you replace the second excerpt?
-
-Only you can do that. Your client loses access to the old excerpt, but the comments stay where they were. Even if you use a different section of the recording, you’ll still find your client’s comment at 13:15.
 
 Check the timestamp on the original recording.

@@ -38,9 +38,9 @@ Save the examples you like in a private project. Next time, just ask for Humaniz
 
 In one test, a bookshop had to move a reading. Would emailing the new date cost another 70 credits? The draft had the answer. The edit cut the opening sentence from 21 words to seven and moved the dates further down.
 
-> **Draft** “No, you won’t spend another 70 credits to let readers know the reading has moved from 6 May to 13 May.”
+> **AI draft** “No, you won’t spend another 70 credits to let readers know the reading has moved from 6 May to 13 May.”
 >
-> **Current** “No, you won’t spend another 70 credits.”
+> **With skill** “No, you won’t spend another 70 credits.”
 
 [Read all four replies](research/writing-en01.md).
 
@@ -53,32 +53,32 @@ The language, publisher and purpose all varied. We can’t say which explains th
 
 ## Pangram results
 
-### 12 drafts. 36 edits.
+### 12 drafts, before and after.
 
-We gave GPT 6.3 Astra six English briefs and six Dutch ones. It wrote emails, LinkedIn posts, help articles, product pages, support replies, a release note and a newsletter. Three versions of Humanize Writer each took a fresh pass at the same 12 drafts.
+GPT 6.3 Astra wrote six drafts in English and six in Dutch. We tried emails, LinkedIn posts, help articles, product pages, support replies, a release note and a newsletter. We asked the same model to edit each draft with Humanize Writer v1.2.1, the version you can download here.
 
-Early edits used the writer’s examples. Next, we asked the AI to find examples that fit the situation. The current skill also checks for claims the brief can’t support and leaves good sentences alone.
+**On 10 of 12 texts, the edit scored higher than the draft in Pangram 4.1. Six edits reached 100% Human Written. The bookshop reply and the drawing comparison stayed at 0%.**
 
-AI wrote every version. The numbers show the share Pangram 4.1 labelled human. ★ marks Claude Opus 5.6’s blind pick. Open a row to read the brief and all four versions.
+AI wrote both versions. Each percentage shows the share of the text Pangram labelled human. Open a row to read the pair.
 
-| Text · language | Draft | Early | Next | Current |
-| --- | ---: | ---: | ---: | ---: |
-| [Bookshop support reply · EN](research/writing-en01.md) | 0% | 0% ★ | 100% | 0% |
-| [Onboarding LinkedIn post · EN](research/writing-en02.md) | 0% ★ | 100% | 76% | 68% |
-| [Recording help article · EN](research/writing-en03.md) | 10% ★ | 33% | 100% | 100% |
-| [Floor plan product page · EN](research/writing-en04.md) | 11% ★ | 100% | 99% | 100% |
-| [Repair café email · EN](research/writing-en05.md) | 0% | 30% | 100% | 29% ★ |
-| [Chapter release note · EN](research/writing-en06.md) | 0% ★ | 100% | 100% | 50% |
-| [Bike repair email · NL](research/writing-nl01.md) | 0% | 75% | 83% | 100% ★ |
-| [Podcast LinkedIn post · NL](research/writing-nl03.md) | 0% ★ | 100% | 100% | 100% |
-| [CSV import help article · NL](research/writing-nl05.md) | 14% ★ | 100% | 100% | 42% |
-| [Drawing comparison product page · NL](research/writing-nl07.md) | 0% ★ | 100% | 100% | 0% |
-| [Class transfer support reply · NL](research/writing-nl09.md) | 0% | 100% | 100% | 100% ★ |
-| [Course feedback newsletter · NL](research/writing-nl11.md) | 17% | 100% | 100% | 100% ★ |
+| Text · language | AI draft | With skill |
+| --- | ---: | ---: |
+| [Bookshop support reply · EN](research/writing-en01.md) | 0% | 0% |
+| [Onboarding LinkedIn post · EN](research/writing-en02.md) | 0% | 68% |
+| [Recording help article · EN](research/writing-en03.md) | 10% | 100% |
+| [Floor plan product page · EN](research/writing-en04.md) | 11% | 100% |
+| [Repair café email · EN](research/writing-en05.md) | 0% | 29% |
+| [Chapter release note · EN](research/writing-en06.md) | 0% | 50% |
+| [Bike repair email · NL](research/writing-nl01.md) | 0% | 100% |
+| [Podcast LinkedIn post · NL](research/writing-nl03.md) | 0% | 100% |
+| [CSV import help article · NL](research/writing-nl05.md) | 14% | 42% |
+| [Drawing comparison product page · NL](research/writing-nl07.md) | 0% | 0% |
+| [Class transfer support reply · NL](research/writing-nl09.md) | 0% | 100% |
+| [Course feedback newsletter · NL](research/writing-nl11.md) | 17% | 100% |
 
-Pangram labelled 6 of the 12 current edits 100% Human Written. Which would you send? We gave Claude Opus 5.6 the briefs and shuffled texts without scores or version names. It chose seven drafts, one early edit and four current edits.
+The earlier skill reached 100% on eight of these drafts and the prototype on nine. The release reached it on six. Before release, we added instructions to keep good sentences and check claims against the brief. We can’t tell from one run per draft whether that explains the difference.
 
-[Read the research notes](research/languages.md) · [Download the data](research/languages.csv) · [Explore earlier rounds](research/iterations.md)
+[Compare all 48 texts](research/languages.md) · [Download the scores](research/languages.csv) · [Test history](research/iterations.md)
 
 ## Can I write in another language?
 

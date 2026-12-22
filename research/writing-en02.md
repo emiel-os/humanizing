@@ -2,18 +2,18 @@
 
 [All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-**Blind pick · Draft** · The post names both changes in May and leaves their effects open.
+**Opus 5.6 picked the AI draft** · The post names both changes in May and leaves their effects open.
 
 **Check before sending.** The two groups might differ. The brief does not say whether another person led the walkthrough.
 
-These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
+GPT 6.3 Astra wrote all four texts for this fictional brief. The percentages show the share Pangram 4.1 labelled human. The blind reviewer saw the brief and all four texts without the scores or version names.
 
 ## Brief
 
 02. A LinkedIn post by a cofounder for other founders. Two successive onboarding groups of 40 companies each. In April, 18 companies uploaded a file within their first week. In May, 26 did. In May the team both removed an example project and offered a 15 minute walkthrough. No record of who accepted the walkthrough. The team plans to keep the example project out for June and randomly offer the walkthrough to half the new companies. No results yet. End with
 What would you have tried first?
 
-## Draft · 0% Human
+## AI draft · 0% Human
 
 Eight more companies uploaded a file in their first week with us in May. I’d love to know how much credit to give the 15-minute walkthrough.
 
@@ -27,7 +27,23 @@ For June, we’re leaving the example project out. We’ll pick half the new com
 
 What would you have tried first?
 
-## Early · 100% Human
+## Humanize Writer v1.2.1 · 68% Human
+
+I’d love to know how much of a difference a 15-minute walkthrough actually made to our onboarding.
+
+Eight more companies uploaded a file in their first week with us in May. We had 40 companies start in April and another 40 in May. In April, 18 of them uploaded a file that first week. In May, 26 did.
+
+The problem with giving the walkthrough all the credit here is we changed two things in May.
+
+We took out the example project. So maybe people just started playing around with their own files instead. We also offered them a walkthrough. And we have no record of who took us up on it.
+
+So for June the plan is to leave the example project out and randomly pick half the new companies to offer the walkthrough to.
+
+I’m curious how many companies in each group will upload a file that first week. No results yet.
+
+What would you have tried first?
+
+## Earlier skill · 100% Human
 
 In May we had eight more companies upload a file in week one. I'd love to know how much of that we can actually attribute to a 15-minute walkthrough.
 
@@ -43,7 +59,7 @@ No results yet.
 
 What would you have tried first?
 
-## Next · 76% Human
+## Prototype · 76% Human
 
 Eight more companies uploaded a file in their first week with us in May. I'd love to know how much of that had to do with the 15-minute walkthrough we offered.
 
@@ -54,21 +70,5 @@ The thing is, we also took the example project out of onboarding in May.
 Maybe we were giving people a really good reason to play around with the example project and put off uploading their own. Or maybe the walkthrough helped. We didn't even keep track of who took us up on it.
 
 So in June we're leaving the example project out. We'll pick half the new companies at random and offer them the walkthrough. Then we'll compare what percentage of companies in each group upload a file in their first week. No results yet.
-
-What would you have tried first?
-
-## Current · 68% Human
-
-I’d love to know how much of a difference a 15-minute walkthrough actually made to our onboarding.
-
-Eight more companies uploaded a file in their first week with us in May. We had 40 companies start in April and another 40 in May. In April, 18 of them uploaded a file that first week. In May, 26 did.
-
-The problem with giving the walkthrough all the credit here is we changed two things in May.
-
-We took out the example project. So maybe people just started playing around with their own files instead. We also offered them a walkthrough. And we have no record of who took us up on it.
-
-So for June the plan is to leave the example project out and randomly pick half the new companies to offer the walkthrough to.
-
-I’m curious how many companies in each group will upload a file that first week. No results yet.
 
 What would you have tried first?

@@ -8,7 +8,7 @@ That’s why the skill now checks what a reader might reasonably think your prod
 
 ## Would you keep the first draft?
 
-In our [English and Dutch follow-up](languages.md), the first recording guide scored 10% Human and the candidate edit scored 100%. The edit turned a possible comment into one the client had already left. A blind AI reviewer chose the draft in all six English cases and three of the six Dutch cases.
+In our [English and Dutch follow-up](languages.md), the first recording guide scored 10% Human and the prototype edit scored 100%. The edit turned a possible comment into one the client had already left. In a blind read before the release, an AI reviewer chose the draft in all six English cases and three of the six Dutch cases. That review did not include the release.
 
 After that review we tried all twelve briefs again with an instruction to keep good lines and check implied claims. [Read the four versions of each piece](languages.md) or [download the results](languages.csv).
 

@@ -1,68 +1,78 @@
-# 12 drafts. 36 edits.
+# How did the release compare with the prototype?
 
 Onesec PMM with fngood Labs · December 2026
 
-We gave GPT 6.3 Astra six English briefs and six Dutch ones. It wrote emails, LinkedIn posts, help articles, product pages, support replies, a release note and a newsletter. Three versions of Humanize Writer each took a fresh pass at the same 12 drafts.
+**The release scored lower than the prototype on six texts, the same on four and higher on two.** Against the earlier skill it scored lower on five, tied on five and scored higher on two. Compared with the original AI draft, it scored higher on ten texts. The other two stayed at 0%.
 
-Early edits used the writer’s examples. Next, we asked the AI to find examples that fit the situation. The current skill also checks for claims the brief can’t support and leaves good sentences alone.
+GPT 6.3 Astra wrote 12 drafts from fictional product briefs. We gave the model the same original drafts to edit with three versions of Humanize Writer. Every edit started from the draft, with the same writer’s approved examples in the target language. Each column shows a separate attempt.
 
-AI wrote every version. The numbers show the share Pangram 4.1 labelled human. ★ marks Claude Opus 5.6’s blind pick. Open any row for the fictional brief, an editing note and the four complete texts.
+## The 48 texts
 
-| Text · language | Draft | Early | Next | Current |
+The percentages show the share of each text Pangram 4.1 labelled human. AI wrote every version. Open a row for the brief, the original and the release edit, followed by both earlier edits.
+
+| Text · language | AI draft | Earlier skill | Prototype | Humanize Writer v1.2.1 |
 | --- | ---: | ---: | ---: | ---: |
-| [Bookshop support reply · EN](writing-en01.md) | 0% | 0% ★ | 100% | 0% |
-| [Onboarding LinkedIn post · EN](writing-en02.md) | 0% ★ | 100% | 76% | 68% |
-| [Recording help article · EN](writing-en03.md) | 10% ★ | 33% | 100% | 100% |
-| [Floor plan product page · EN](writing-en04.md) | 11% ★ | 100% | 99% | 100% |
-| [Repair café email · EN](writing-en05.md) | 0% | 30% | 100% | 29% ★ |
-| [Chapter release note · EN](writing-en06.md) | 0% ★ | 100% | 100% | 50% |
-| [Bike repair email · NL](writing-nl01.md) | 0% | 75% | 83% | 100% ★ |
-| [Podcast LinkedIn post · NL](writing-nl03.md) | 0% ★ | 100% | 100% | 100% |
-| [CSV import help article · NL](writing-nl05.md) | 14% ★ | 100% | 100% | 42% |
-| [Drawing comparison product page · NL](writing-nl07.md) | 0% ★ | 100% | 100% | 0% |
-| [Class transfer support reply · NL](writing-nl09.md) | 0% | 100% | 100% | 100% ★ |
-| [Course feedback newsletter · NL](writing-nl11.md) | 17% | 100% | 100% | 100% ★ |
+| [Bookshop support reply · EN](writing-en01.md) | 0% | 0% | 100% | 0% |
+| [Onboarding LinkedIn post · EN](writing-en02.md) | 0% | 100% | 76% | 68% |
+| [Recording help article · EN](writing-en03.md) | 10% | 33% | 100% | 100% |
+| [Floor plan product page · EN](writing-en04.md) | 11% | 100% | 99% | 100% |
+| [Repair café email · EN](writing-en05.md) | 0% | 30% | 100% | 29% |
+| [Chapter release note · EN](writing-en06.md) | 0% | 100% | 100% | 50% |
+| [Bike repair email · NL](writing-nl01.md) | 0% | 75% | 83% | 100% |
+| [Podcast LinkedIn post · NL](writing-nl03.md) | 0% | 100% | 100% | 100% |
+| [CSV import help article · NL](writing-nl05.md) | 14% | 100% | 100% | 42% |
+| [Drawing comparison product page · NL](writing-nl07.md) | 0% | 100% | 100% | 0% |
+| [Class transfer support reply · NL](writing-nl09.md) | 0% | 100% | 100% | 100% |
+| [Course feedback newsletter · NL](writing-nl11.md) | 17% | 100% | 100% | 100% |
 
-[All 48 records and text hashes](languages.csv) · [The 2,000 openings](#what-we-counted) · [Earlier tests](iterations.md)
+Pangram gave 100% Human Written to **0 of 12** original drafts, **8 of 12** edits with the earlier skill, **9 of 12** with the prototype and **6 of 12** with the release.
 
-## What changed between versions?
+[Download the scores and text hashes](languages.csv) · [Read the blind review](four-way-reading.csv) · [Earlier tests](iterations.md)
 
-- **Draft** is the original GPT 6.3 Astra text based on the brief alone.
-- **Early** adds approved examples of one writer’s speech and writing. The Dutch texts come from the [21 December trial](twelve-edits.md). The English texts used [v1.2.0](https://github.com/emiel-os/humanizing/tree/v1.2.0) on 22 December. This column represents the earlier skill for each language, across two builds.
-- **Next** is the candidate that asked for examples where the writer was doing a similar job for a similar reader. The tests used the writer’s examples in the target language.
-- **Current** uses [v1.2.1](https://github.com/emiel-os/humanizing/tree/v1.2.1). After the blind read we [added two checks](language-instructions.diff). Keep a good sentence when a rewrite delays the answer. Check assumptions in the original as well as in the edit.
+## What changed?
 
-Each edit started with the original draft and brief. We used one run per version. The 48 records cover 12 topics. The Dutch originals also appear in the earlier trial. Counting them again would overstate the number of assignments.
+- **AI draft.** GPT 6.3 Astra worked from the brief alone.
+- **Earlier skill.** The model also had examples of one writer’s speech and writing. We used the [21 December build for Dutch](twelve-edits.md) and [v1.2.0 for English](https://github.com/emiel-os/humanizing/tree/v1.2.0). The two languages used different builds in this column.
+- **Prototype.** We asked the model to find examples where the writer was doing a similar job for a similar reader.
+- **Humanize Writer v1.2.1.** The [release](https://github.com/emiel-os/humanizing/tree/v1.2.1) added [two instructions](language-instructions.diff). Keep a good sentence when a rewrite delays the answer. Check assumptions in the original as well as in the edit.
+
+Those instructions tell us what changed between the two runs. We ran each version once per brief, so we can’t separate the effect of those instructions from variation between generations. These scores don’t tell us whether the writer recognised their own voice.
 
 ## Which would you send?
 
-The bookshop manager has already sent 70 invitations. The date changes. Do they have to pay again?
+In the [repair café email](writing-en05.md), Pangram gave the prototype 100% and the release 29%. The release made one detail explicit.
+
+> We haven’t decided what to do in August yet.
+
+That mattered to the reviewer. The organiser was considering an experiment and had yet to agree to it. Claude Opus 5.6 picked the 29% email.
+
+The [bookshop reply](writing-en01.md) also fell, from 100% to 0%. The manager had already sent 70 invitations. Would sending a new date cost another 70 credits? The first draft got the answer right.
 
 > No, you won’t spend another 70 credits to let readers know the reading has moved from 6 May to 13 May.
 
-The [current reply](writing-en01.md) puts the answer in its own sentence.
+The release gave the answer its own sentence.
 
 > No, you won’t spend another 70 credits.
 
-The rest of the reply matters. Only the owner can send the free correction. An employee reading the first sentence alone could miss that condition.
+The rest of the reply matters. Only the owner can send the free correction. For this brief the reviewer preferred the earlier skill’s reply, which also scored 0%.
 
-The [recording guide](writing-en03.md) went from 10% in the draft to 100% in the candidate. A possible future comment became something a client had already done. That’s a reason to keep the “if”, regardless of the score.
+### The blind read
 
-Pangram labelled 6 of the 12 current edits 100% Human Written. Which would you send? We gave Claude Opus 5.6 the briefs and shuffled texts without scores or version names. It chose seven drafts, one early edit and four current edits.
+Claude Opus 5.6 saw the brief and four shuffled texts per assignment. We hid the version names, scores and private examples. It had to pick one text even if all four needed work. It judged accuracy and instructions first, followed by usefulness and naturalness.
 
-That’s one AI editor making a forced choice for each brief, even when the pick still needed work. It judged accuracy and instructions first, followed by usefulness and naturalness. It had no access to the private examples. [See the order, picks and editing notes](four-way-reading.csv).
+It picked **seven AI drafts, one edit with the earlier skill, none with the prototype and four with the release**. That is one AI editor’s preference. [See the order, picks and editing notes](four-way-reading.csv).
 
-An earlier blind read helped us decide what to change in the skill. In that read, Claude Opus 5.6 saw shuffled copies without version labels, scores or private examples. It chose the draft for all six English briefs and three of the six Dutch briefs. In English it chose among Draft, Early and Next. In Dutch it chose between Draft and Next. We added Current later. Those earlier choices are separate from the stars in the table. [Earlier blind reading order and picks](blind-reading.csv)
+An [earlier review](blind-reading.csv) helped us decide what to change before release. It compared three versions in English and two in Dutch. The reviewer picked the draft on all six English briefs and three of the six Dutch briefs. The release was absent from that comparison.
 
-There’s still editing to do. The [bookshop reply](writing-en01.md) now says “You invited 70 people.” It puts the owner condition right before the closing line. The [repair café email](writing-en05.md) leaves the reminder’s channel open. The [recording guide](writing-en03.md) still assumes the producer can replace an excerpt with a different section. And the [Dutch CSV example](writing-nl05.md) assumes the other file has no errors. I’d check both before sending.
+The release still needs an editor. The [recording guide](writing-en03.md) assumes the producer can replace an excerpt with a different section. The [Dutch CSV guide](writing-nl05.md) assumes the other file has no errors. I’d check both before sending.
 
-## How to read the numbers
+## How to read the data
 
-We ran each of the 48 texts through Pangram 4.1 once. We reused 12 Dutch scans from 21 December (Draft and Early) and 18 English scans from 22 December (Draft, Early and Next). We then scanned the six Dutch candidate edits and all twelve current edits in shuffled order. We used the same saved texts for the blind read. Where Pangram showed a range as well as a point estimate, the CSV records it in the notice column.
+We ran each of the 48 texts through Pangram 4.1 once. We reused 12 Dutch scans from 21 December (AI draft and earlier skill) and 18 English scans from 22 December (AI draft, earlier skill and prototype). We scanned the six Dutch prototype edits and all twelve release edits in shuffled order. The six Dutch drafts also appear in the earlier trial. They count once here.
 
-Pangram labelled none of the 12 drafts, eight early edits, nine candidate edits and six current edits 100% Human Written. For the current skill that breaks down to two of six English texts and four of six Dutch ones. We used different topics in each language, so this tells us little about language performance. The latest edit of the bookshop reply scored 0%, even though the previous candidate scored 100%. Each CSV row contains a SHA-256 of the UTF-8 text with no final newline.
+The release scored 100% on two of six English texts and four of six Dutch ones. We used different topics in each language, so those counts can’t establish a language effect.
 
-One writer, one model and one set of edits make this a development test. The model wrote all versions, including those labelled 100% Human Written. We haven’t measured how often an author recognises their own voice.
+The original CSV files retain their column codes for reproducibility. “Draft” means the AI draft, “Early” the earlier skill, “Next” the prototype tested before release and “Current” v1.2.1. Each row in the scan log includes the SHA-256 of the UTF-8 text without a final newline. The notice column includes any range shown by Pangram alongside its point estimate.
 
 ## What we counted
 

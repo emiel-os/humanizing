@@ -2,17 +2,17 @@
 
 [All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-**Blind pick · Draft** · The guide gives the limit, the 40/3 split and when stock changes.
+**Opus 5.6 picked the AI draft** · The guide gives the limit, the 40/3 split and when stock changes.
 
 **Check before sending.** The first file might contain errors of its own. Only an administrator can confirm the import.
 
-These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
+GPT 6.3 Astra wrote all four texts for this fictional brief. The percentages show the share Pangram 4.1 labelled human. The blind reviewer saw the brief and all four texts without the scores or version names.
 
 ## Brief
 
 05 NL · Helptekst met titel voor een magazijnmedewerker. Een CSV mag maximaal 40 regels met artikelen bevatten. De kop telt niet mee. Bij 43 artikelen moet je dus twee bestanden aanbieden. Een foutieve regel blokkeert alleen het bestand waar die in staat. De voorraad verandert pas wanneer de beheerder die import bevestigt. Slot: Controleer het aantal artikelen voor je bevestigt.
 
-## Draft · 14% Human
+## AI draft · 14% Human
 
 Artikelen importeren als je lijst langer is dan 40 regels
 
@@ -30,7 +30,25 @@ De voorraad verandert per bestand zodra de beheerder de import ervan bevestigt. 
 
 Controleer het aantal artikelen voor je bevestigt.
 
-## Early · 100% Human
+## Humanize Writer v1.2.1 · 42% Human
+
+Hoe verdeel je 43 artikelen over twee CSV-bestanden?
+
+Je kunt per CSV-bestand maximaal 40 regels met artikelen aanbieden. De kop met de namen van de kolommen telt niet mee.
+
+Staat er in je bestand een artikel op regel 41? Als de eerste regel de kop is, is dat dus pas je veertigste artikel. Dat kan er nog gewoon bij.
+
+Bij 43 artikelen heb je twee bestanden nodig. Zet bijvoorbeeld 40 artikelen in het ene bestand en 3 in het andere. Inclusief de kop kom je dan op 41 en 4 regels.
+
+Wat als de regel met artikel 42 een fout bevat?
+
+Dan kun je alleen het tweede bestand niet importeren. De beheerder kan de import van het eerste bestand met de 40 artikelen al bevestigen.
+
+Heb je beide bestanden aangeboden en zie je nog steeds de oude voorraad? Dat klopt. De aantallen veranderen per bestand zodra de beheerder die import bevestigt. Je kunt dat dus alleen zelf doen als je ook beheerder bent.
+
+Controleer het aantal artikelen voor je bevestigt.
+
+## Earlier skill · 100% Human
 
 43 artikelen importeren in twee CSV-bestanden
 
@@ -48,7 +66,7 @@ Ben je zelf de beheerder?
 
 Controleer het aantal artikelen voor je bevestigt.
 
-## Next · 100% Human
+## Prototype · 100% Human
 
 Hoeveel artikelen mag je in één CSV-bestand zetten?
 
@@ -63,23 +81,5 @@ Heb je 43 artikelen, dan moet je twee bestanden aanbieden. Zet bijvoorbeeld de e
 Zit er een fout in de regel van artikel 42? Dan blokkeert die alleen de import van het bestand met 3 artikelen. De beheerder kan de import van de eerste 40 artikelen gewoon bevestigen.
 
 Pas als de beheerder de import van een bestand bevestigt, verandert de voorraad van die artikelen.
-
-Controleer het aantal artikelen voor je bevestigt.
-
-## Current · 42% Human
-
-Hoe verdeel je 43 artikelen over twee CSV-bestanden?
-
-Je kunt per CSV-bestand maximaal 40 regels met artikelen aanbieden. De kop met de namen van de kolommen telt niet mee.
-
-Staat er in je bestand een artikel op regel 41? Als de eerste regel de kop is, is dat dus pas je veertigste artikel. Dat kan er nog gewoon bij.
-
-Bij 43 artikelen heb je twee bestanden nodig. Zet bijvoorbeeld 40 artikelen in het ene bestand en 3 in het andere. Inclusief de kop kom je dan op 41 en 4 regels.
-
-Wat als de regel met artikel 42 een fout bevat?
-
-Dan kun je alleen het tweede bestand niet importeren. De beheerder kan de import van het eerste bestand met de 40 artikelen al bevestigen.
-
-Heb je beide bestanden aangeboden en zie je nog steeds de oude voorraad? Dat klopt. De aantallen veranderen per bestand zodra de beheerder die import bevestigt. Je kunt dat dus alleen zelf doen als je ook beheerder bent.
 
 Controleer het aantal artikelen voor je bevestigt.
