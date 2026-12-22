@@ -1,0 +1,93 @@
+.claude-plugin/plugin.json
+  s_a43ab1a667d7a0::t_1819992b201127 3
+README.md
+  s_e8f1b081c36e6b::t_c7d9e53dc7e901 29-36
+package.json
+  s_e8f1b081c36e6b::t_bacfcdaf685c6f 3
+research/blind-reading.csv
+  s_e8f1b081c36e6b::t_c9412ac16369d1 1-13
+research/iterations.md
+  s_e8f1b081c36e6b::t_0dd87adaa98575 7-13
+research/language-instructions.diff
+  s_a43ab1a667d7a0::t_9a1d5ef743d7c0 1-7
+research/languages.csv
+  s_e8f1b081c36e6b::t_38ddd3c91dd36a 1-43
+research/languages.md
+  s_e8f1b081c36e6b::t_5d5f0b635bfd68 1-90
+research/sample-english.py
+  s_40b899b1b032e9::t_83032f522f074a 1-119
+research/writing-en01.md
+  s_e8f1b081c36e6b::t_3e190c78c04b04 1-68
+research/writing-en02.md
+  s_e8f1b081c36e6b::t_b2ebc9e1edf49d 1-70
+research/writing-en03.md
+  s_e8f1b081c36e6b::t_fd2d1c0811b1d4 1-74
+research/writing-en04.md
+  s_e8f1b081c36e6b::t_35d0adddd0e91f 1-80
+research/writing-en05.md
+  s_e8f1b081c36e6b::t_850fbccb502ffd 1-80
+research/writing-en06.md
+  s_e8f1b081c36e6b::t_8f414fe74c635b 1-74
+research/writing-nl01.md
+  s_e8f1b081c36e6b::t_cf946c595e5511 1-69
+research/writing-nl03.md
+  s_e8f1b081c36e6b::t_7148474dd42912 1-57
+research/writing-nl05.md
+  s_e8f1b081c36e6b::t_614d674030176d 1-63
+research/writing-nl07.md
+  s_e8f1b081c36e6b::t_f3d3f5bc1d9e93 1-57
+research/writing-nl09.md
+  s_e8f1b081c36e6b::t_cbbbb558149cca 1-57
+research/writing-nl11.md
+  s_e8f1b081c36e6b::t_a70b159bc3d2ef 1-57
+skills/humanize-writer/SKILL.md
+  s_e8f1b081c36e6b::t_e88152e386b481 8,20,24-31,48-51,53,56
+skills/humanize-writer/bin/human-span-check.cjs
+  s_a684c13b7cfcdc::t_317c2f3f42f439 185,260,273-274,1210
+skills/humanize-writer/bin/human-span-check.test.cjs
+  s_a43ab1a667d7a0::t_14048e51fc5be9 634-640,642
+skills/humanize-writer/references/checks.md
+  s_a43ab1a667d7a0::t_8c5e19b75e43eb 14-15
+skills/humanize-writer/references/library.md
+  s_a684c13b7cfcdc::t_c1ebcbaf3cf145 7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d6b4778526b6ec5a5c61e6e25ce25a43be739122",
+  "prompts": {},
+  "sessions": {
+    "s_40b899b1b032e9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "91bfff54-49c1-40bd-b5b2-cc9539ff458c",
+        "model": "unknown"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    },
+    "s_a43ab1a667d7a0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1bbc7147-45fd-4e1b-8c8b-9136d78f25d9",
+        "model": "unknown"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    },
+    "s_a684c13b7cfcdc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ae9223be-57bc-4e7f-b921-8e6bb4915685",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    },
+    "s_e8f1b081c36e6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c1d-215f-7571-9f77-04cec7b3c06c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
