@@ -1,15 +1,19 @@
 # EN06 · Chapter release note
 
-[Research notes and review findings](languages.md) · [Scan log](languages.csv)
+[All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-These are fictional test pieces. Some versions imply things the brief never promised. Read the review notes before reusing a line. Pangram measured the draft, previous skill and candidate. The last edit came after the editorial review and has no detector score.
+**Blind pick · Draft** · The release note leads with eligibility and the 14-day limit. Make the order check more explicit before publication.
+
+**Check before sending.** Restoring puts a chapter last. The brief does not explain how to rearrange chapters.
+
+These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
 
 ## Brief
 
 06. Release note with title for freelance editors. Starting 8 September a project owner can restore one deleted chapter at a time for 14 days after deletion on every paid plan. The restored chapter appears at the end of the draft, with its comments. The published edition is unchanged. Restoring it does not notify other editors. Only the owner can publish the draft. The order needs to be checked before publishing. End with
 Check the chapter order in your draft.
 
-## First draft · 0% Human
+## Draft · 0% Human
 
 Restore a deleted chapter with its comments
 
@@ -23,7 +27,7 @@ If you’re editing a book for someone else and they own the project, ask them t
 
 Check the chapter order in your draft.
 
-## Previous skill · 100% Human
+## Early · 100% Human
 
 Restore a chapter you deleted, including the comments
 
@@ -39,7 +43,7 @@ If your client owns the project they'll have to restore the chapter for you. Onl
 
 Check the chapter order in your draft.
 
-## Candidate · 100% Human
+## Next · 100% Human
 
 Restore a deleted chapter with all its comments
 
@@ -57,7 +61,7 @@ If your client owns the project, ask them to restore the chapter. Only the proje
 
 Check the chapter order in your draft.
 
-## Release edit · no scan
+## Current · Unscored
 
 Restore a chapter and its comments
 

@@ -1,10 +1,8 @@
 # Humanize Writer
 
-**Write about a new subject in the words you use at work.**
+**Make your AI sound like you.**
 
-Give your AI posts, support replies, voice notes or transcripts of your team explaining things. Humanize Writer helps you build a private voice bank from real passages. Start with a brief or an AI draft. The AI can work out a new example even if you've never written about the subject before.
-
-**In our 21 December test, Pangram 4.1 marked 9 of 12 edits as 100% Human Written.** The glossary page scored 3%. On 22 December the highest of four landing page edits scored 87% Human. [See every round, including the short texts that scored worse](research/iterations.md).
+Give it a pile of emails, posts and transcripts of you or your team talking. Humanize Writer uses those examples to write about something you’ve never covered before.
 
 <p align="left">
   <a href="https://github.com/emiel-os/humanizing/releases/latest/download/humanize-writer.zip">
@@ -26,67 +24,65 @@ Give your AI posts, support replies, voice notes or transcripts of your team exp
 
 **[Download the free skill ZIP](https://github.com/emiel-os/humanizing/releases/latest/download/humanize-writer.zip)** · [Installation](#installation) · [Pangram results](#pangram-results)
 
-## Can I write in another language?
-
-Yes. Ask for the language you want. If you ask in Dutch for a shorter version of an English email, the email stays in English. If you ask for Dutch, the skill writes in Dutch. It looks for a similar email you actually wrote in that language first.
-
-Only have examples in another language? It can still pick up how you handle a problem. Say you usually tell a customer whether they’ll be charged before explaining why. That decision travels better than a literal translation of your favourite expression.
-
-We tested English and Dutch. In our [six new English tests](research/languages.md), Pangram marked four candidate edits as 100% Human Written. A blind AI reviewer preferred all six first drafts. We added an instruction to keep a good line and edited all twelve English and Dutch drafts again. Those final edits have no Pangram score and weren’t part of the blind review.
-
-## How Lift-and-Trim works
-
-Imagine your product now lets a studio move a class to a different room. Your AI gets the product facts from the brief. It gets ideas about how to explain them from examples of how you or your team write and talk.
-
-**Lift.** Find how you make a point. Maybe you start with the question a customer asks when something goes wrong. Keep the original examples available so the AI can see how you do it.
-
-**Write.** Use that habit on a new subject. In our test, two students check in for a ceramics class and go for coffee. While they're out, the class moves. The booking page now lists the new room.
-
-> But how likely are those two to have another look at your booking page on their way back?
-
-**Trim.** Cut the repeated explanation. Keep the click the owner needs to make.
-
-> We only let your students know if you choose 'Notify students'.
-
-[Read all three versions of this email](research/05.md). Someone goes for coffee in every one of them.
-
-## Would you publish the one that scored 100%?
-
-A Dutch product page in our test lets you compare two floor plans. The edit says you can see how much room is left to walk past the dining table. Could you click to get that in centimetres? The brief never said so.
-
-We kept the dining table in the example and changed the advice. Describe what the customer can compare. Leave the measuring tool out. The original edit still has its 100% Pangram label in the [test record](research/twelve-edits.md).
-
-Humanize Writer now checks what a reader could infer from a result. It looks for an example of how you explain a similar choice and keeps the numbers with the right test. [See how the skill changed](research/iterations.md).
-
 ## Try it on your next text
 
-Add a few examples you trust to a private project. Decide which passages you want to keep. Use only material you're allowed to share. Leave out confidential details, AI drafts, summaries and other speakers. Choose either your own voice or your team's.
+> “Here are a few emails I sent to customers and a transcript of my last demo. Use Humanize Writer to turn the release notes into an email I’d send. Keep the dates and prices exactly as they are.”
 
-> Use Humanize Writer. Build a voice bank from the passages I wrote or said myself. Show me what you'd keep. Once I approve the selection, use it to turn the brief below into a customer email. Keep the facts, the exception and the deadline.
+Save the examples you like in a private project. Next time, just ask for Humanize Writer and give it the new brief or draft. Use material you have permission to share. Leave sensitive details out. Your AI app’s data settings apply.
 
-Already have your examples in a project? Try [the short prompt](research/prompts.md) too.
+## How we built Humanize Writer
+
+### Lift-and-Trim
+
+**Pick examples that fit the job.** For a support email, the skill looks at replies you’ve actually sent. It can borrow a turn of phrase or the order you explain things in. Then it writes a new reply from the facts in your brief and cuts what gets in the way.
+
+In one test, a bookshop had to move a reading. Would emailing the new date cost another 70 credits? The draft had the answer. The edit cut the opening sentence from 21 words to seven and moved the dates further down.
+
+> **Draft** “No, you won’t spend another 70 credits to let readers know the reading has moved from 6 May to 13 May.”
+>
+> **Current** “No, you won’t spend another 70 credits.”
+
+[Read all four replies](research/writing-en01.md).
+
+After the writing tests, we wanted to see how much the wording varies across different kinds of work. In the first 80 words of 2,000 published texts, how often did the writer say “you”?
+
+- **939 of 1,000** GitHub documentation pages from December 2021 used “you”, “your” or a related form.
+- **30 of 1,000** Dutch news articles published by Statistics Netherlands before 2022 used a form like “je” or “u”.
+
+The language, publisher and purpose all varied. We can’t say which explains the gap. We used these texts for the count alone. [Sources and method](research/languages.md#what-we-counted).
 
 ## Pangram results
 
-[See the December test log](research/iterations.md) · [Read all twelve results](research/twelve-edits.md) · [Read the scored page text](research/page-text.txt)
+### 12 drafts. 36 edits.
 
-### Earlier experiment with eight briefs
+We gave GPT 6.3 Astra six English briefs and six Dutch ones. It wrote emails, LinkedIn posts, help articles, product pages, support replies, a release note and a newsletter. Three versions of Humanize Writer each took a fresh pass at the same 12 drafts.
 
-GPT 6.3 Astra wrote separate first drafts for eight briefs in Dutch and English. A received the brief alone. B added a short prompt and the writer's examples. C added the skill to B. Each percentage is the share of the entire draft Pangram 4.1 marked Human Written.
+Early edits used the writer’s examples. Next, we asked the AI to find examples that fit the situation. The current skill also checks for claims the brief can’t support and leaves good sentences alone.
 
-| Brief | A | B | C |
-| --- | ---: | ---: | ---: |
-| [Bike repair email](research/01.md) · NL | 10% | 100% | 100% |
-| [Meeting decisions post](research/02.md) · NL | 73% | 100% | 100% |
-| [Photo upload guide](research/03.md) · NL | 32% | 68% | 100% |
-| [Workshop space page](research/04.md) · NL | 25% | 100% | 100% |
-| [Ceramics studio email](research/05.md) · EN | 0% | 0% | 100% |
-| [PDF approval post](research/06.md) · EN | 8% | 74% | 0% |
-| [Stock count guide](research/07.md) · EN | 20% | 100% | 100% |
-| [Podcast clip page](research/08.md) · EN | 0% | 100% | 100% |
-| **Drafts rated 100%** | **0 of 8** | **5 of 8** | **7 of 8** |
+AI wrote every version. The numbers show the share Pangram 4.1 labelled human. ★ marks Claude Opus 5.6’s blind pick. “Read” links to a version we haven’t scored. Open a row to read the brief and all four versions.
 
-All 24 texts were written by AI. The scores cover one person's examples and one model. [See the method, full texts and the post that scored 0%](FIELD-NOTES.md).
+| Text · language | Draft | Early | Next | Current |
+| --- | ---: | ---: | ---: | ---: |
+| [Bookshop support reply · EN](research/writing-en01.md) | 0% | 0% ★ | 100% | [Read](research/writing-en01.md#current--unscored) |
+| [Onboarding LinkedIn post · EN](research/writing-en02.md) | 0% ★ | 100% | 76% | [Read](research/writing-en02.md#current--unscored) |
+| [Recording help article · EN](research/writing-en03.md) | 10% ★ | 33% | 100% | [Read](research/writing-en03.md#current--unscored) |
+| [Floor plan product page · EN](research/writing-en04.md) | 11% ★ | 100% | 99% | [Read](research/writing-en04.md#current--unscored) |
+| [Repair café email · EN](research/writing-en05.md) | 0% | 30% | 100% | [Read](research/writing-en05.md#current--unscored) ★ |
+| [Chapter release note · EN](research/writing-en06.md) | 0% ★ | 100% | 100% | [Read](research/writing-en06.md#current--unscored) |
+| [Bike repair email · NL](research/writing-nl01.md) | 0% | 75% | [Read](research/writing-nl01.md#next--unscored) | [Read](research/writing-nl01.md#current--unscored) ★ |
+| [Podcast LinkedIn post · NL](research/writing-nl03.md) | 0% ★ | 100% | [Read](research/writing-nl03.md#next--unscored) | [Read](research/writing-nl03.md#current--unscored) |
+| [CSV import help article · NL](research/writing-nl05.md) | 14% ★ | 100% | [Read](research/writing-nl05.md#next--unscored) | [Read](research/writing-nl05.md#current--unscored) |
+| [Drawing comparison product page · NL](research/writing-nl07.md) | 0% ★ | 100% | [Read](research/writing-nl07.md#next--unscored) | [Read](research/writing-nl07.md#current--unscored) |
+| [Class transfer support reply · NL](research/writing-nl09.md) | 0% | 100% | [Read](research/writing-nl09.md#next--unscored) | [Read](research/writing-nl09.md#current--unscored) ★ |
+| [Course feedback newsletter · NL](research/writing-nl11.md) | 17% | 100% | [Read](research/writing-nl11.md#next--unscored) | [Read](research/writing-nl11.md#current--unscored) ★ |
+
+We asked Claude Opus 5.6 which version it would send. It saw the brief and four shuffled texts, with the scores and version names hidden. It chose the draft seven times, the early edit once and the current edit four times.
+
+[Read the research notes](research/languages.md) · [Download the data](research/languages.csv) · [Explore earlier rounds](research/iterations.md)
+
+## Can I write in another language?
+
+Ask for the language you want. Examples in that language work best. With examples in another language, the skill can still pick up habits like answering a customer’s question first. We tested English and Dutch. If you ask in Dutch to shorten an English email, the email stays in English unless you ask for a translation.
 
 ## Installation
 

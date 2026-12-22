@@ -1,15 +1,19 @@
 # EN05 · Repair café email
 
-[Research notes and review findings](languages.md) · [Scan log](languages.csv)
+[All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-These are fictional test pieces. Some versions imply things the brief never promised. Read the review notes before reusing a line. Pangram measured the draft, previous skill and candidate. The last edit came after the editorial review and has no detector score.
+**Blind pick · Current** · The email makes clear that August is undecided. The reminder and extra capacity could both matter.
+
+**Check before sending.** Both months had nine unfilled slots by Friday. The reminder channel is unspecified. Capacity and reminders both changed.
+
+These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
 
 ## Brief
 
 05. A founder email with subject line to a repair café organiser about a trial. In June, 16 of 25 repair slots were filled by Friday. In July, 21 of 30 were filled by Friday. The café opened five extra slots and started sending a reminder on Wednesday in July. No click data. The proposal for August is to keep 30 slots, randomly divide invitees equally between reminder and no reminder groups and compare their booking rates. No decision yet. End with
 Would you run that test in August?
 
-## First draft · 0% Human
+## Draft · 0% Human
 
 Subject: Should we try the Wednesday reminder again in August?
 
@@ -25,7 +29,7 @@ On Friday, we could compare the percentage of people in each group who booked a 
 
 Would you run that test in August?
 
-## Previous skill · 30% Human
+## Early · 30% Human
 
 Subject: Did the Wednesday reminder help fill the repair slots?
 
@@ -43,7 +47,7 @@ Then on Friday we could compare what percentage of the people in each group book
 
 Would you run that test in August?
 
-## Candidate · 100% Human
+## Next · 100% Human
 
 Subject: Did the Wednesday reminder help fill those extra repair slots?
 
@@ -61,7 +65,7 @@ On Friday we could then compare the percentage of people in each group who booke
 
 Would you run that test in August?
 
-## Release edit · no scan
+## Current · Unscored
 
 Subject: Did the Wednesday reminder help fill repair slots?
 

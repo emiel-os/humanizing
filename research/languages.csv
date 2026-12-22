@@ -1,43 +1,49 @@
-case,text,version,pangram_4_1_words,human_pct,ai_pct,notice,sha256_utf8_no_final_newline
-EN01,Bookshop support reply,First draft,160,0,100,,ac97218f3a07e7d7af9598d6c2917419d6d4c33a81e3c3d25b26335def9b50e0
-EN01,Bookshop support reply,Previous skill,166,0,100,,77d5d88c26a1db36011a8f12c7854a1c7371b470cdd85b1b5eb454b444678fa8
-EN01,Bookshop support reply,Candidate,168,100,0,,36d3f91943eb3bea6f7b9d9e1a1ef83ad231f794db8eaf4917acf558d7b405b1
-EN01,Bookshop support reply,Release edit,,,,No scan in this round,55a28635836d44a82fca364fdc63be21bd699f23294ccb088f325dfcfeb8f016
-EN02,Onboarding post,First draft,164,0,100,,11922d6e83bdd9f75c6317195c747b5026109a4c629046e5989662ff108fa651
-EN02,Onboarding post,Previous skill,172,100,0,,fc04a58a164d66afda9d4f2a331197feadd544f17aac8ed36807592ac11020b9
-EN02,Onboarding post,Candidate,172,76,24,,a95043d5373f1687f522fe95a47bf49bde8752bb7a76aa0fa9e874367896ba4f
-EN02,Onboarding post,Release edit,,,,No scan in this round,c021f2508b4e945f42e7bd8a77fa899e7636a9b885efc50aedbe963497642b0c
-EN03,Recording guide,First draft,167,10,90,80–100% AI estimated range,e20c7fb280661453e7d0785497368513a92a8eb0ca1aa224154123d3da84008b
-EN03,Recording guide,Previous skill,173,33,67,,549ec80a5f4bda2aba73445a7cfd74f6e6e15505f65d60030660240dc31b47ce
-EN03,Recording guide,Candidate,176,100,0,,b15a3a2fe4222e978ef0bd5b080833b6dcb29e3679ccb5baed51ed52528c637b
-EN03,Recording guide,Release edit,,,,No scan in this round,6c7beb07a65bfd858736a6192c6d464d91c159739db81a32d3418f9f64520192
-EN04,Floor plan page,First draft,163,11,89,,75b44123704ef03089d2ddbf0e2fd5ccc20fdcb05e79be3549f7eccec385a094
-EN04,Floor plan page,Previous skill,169,100,0,,047705ef24054091360af8117b9f954d928f30ea0a6944fd0e32a360e6004de6
-EN04,Floor plan page,Candidate,182,99,1,,adf6eca101c454a00b5fe55e9059c0a70ae214eddd885d49f2141d3ccc43a6ba
-EN04,Floor plan page,Release edit,,,,No scan in this round,5ac5e08153f8a2f020f83726adef8df47a706b5a0ae8f953ca8a1d1388384cda
-EN05,Repair café email,First draft,164,0,100,,b93aec1f32da80851915b9ae324902f3ee5b8d7a15de494376038a347a7cf0d4
-EN05,Repair café email,Previous skill,165,30,70,,f0ed8ae7c99c523c46d51744f63e1385e5f11f92f3f055e77a97fee66a4ea6d3
-EN05,Repair café email,Candidate,164,100,0,,ef1cc5caf55cb8588388fd5742e71a79a1b7b7d619ff34cb97d68ec4ee40dd72
-EN05,Repair café email,Release edit,,,,No scan in this round,199862019a90c0505b8790031dabb933a863e1e14daf40071f5945974d9837b7
-EN06,Chapter release note,First draft,161,0,100,,58791e22bcec4f2cc94af2632e0c662be56245c966298c14b85dfc656db791b6
-EN06,Chapter release note,Previous skill,165,100,0,,3b1b8e78ec583981994093d3c2d8ee0871993e8f8b064665e293a1972770816d
-EN06,Chapter release note,Candidate,170,100,0,,aeecea69b4a2909552d6dacdb85d4bd51612d074c56b44b1b7352863620d26c8
-EN06,Chapter release note,Release edit,,,,No scan in this round,4606ae1c5b8563027b6a075c28e0c9a306f1e89516b4cd6f48bba08221684f0d
-NL01,Prijsopgave,First draft,,,,No scan in this round,80c6d5dda5b1c0433ca9094adb00fbb60509773308d939ea2298b313a603ece6
-NL01,Prijsopgave,Candidate,,,,No scan in this round,ab55bfa48fc68b73136f2e0d1bf1c96255bb5a961b8b0bda207648597f715118
-NL01,Prijsopgave,Release edit,,,,No scan in this round,ec00ab57c22cf8853ac87ec236d6d3cddf5888c5fe889fe5f7f371d627bd8ce0
-NL03,Podcast,First draft,,,,No scan in this round,8115b95d1a0d1664fcd213000202276f33c5d28274479199dbf69df3e198fd71
-NL03,Podcast,Candidate,,,,No scan in this round,62b367596ae562fb09d833395bee3e89e1bb93b0f8daef56579de380f0203306
-NL03,Podcast,Release edit,,,,No scan in this round,2c90122ada2dcb17a50185ed3ab83b6e2a5250173ab0c92f4f03e7bea0f6e6cd
-NL05,CSV-bestand,First draft,,,,No scan in this round,f645baca0f7da3dbd6ff7456dc90a6ba3bef62940fe84de03f393cd4c1b1a716
-NL05,CSV-bestand,Candidate,,,,No scan in this round,0a6d40f8004372794045c90c62a33f0a3dd64b13c5f40dde18675ca0146e0baf
-NL05,CSV-bestand,Release edit,,,,No scan in this round,95d6fcac923637fe2307faf7f32e2098319cb4dcaa88a55bcba3a4ca3fe82914
-NL07,Tekeningen,First draft,,,,No scan in this round,778706a40f1641cf0d500f149f6eaea99d732ae10a9de95b4277489aca30c314
-NL07,Tekeningen,Candidate,,,,No scan in this round,25404f9901f29223630a252c961b635562fad1c916f2f55141ffe9fb2e813020
-NL07,Tekeningen,Release edit,,,,No scan in this round,7d1d9f34134326e3db0de70027143d9133a5afb9524c6fc423140d769b1c61a9
-NL09,Cursusgroep,First draft,,,,No scan in this round,432d42b67711611cf750de9be38ed9f861f6cfdc4e8454e369d5a2d7ebed684e
-NL09,Cursusgroep,Candidate,,,,No scan in this round,d6eb1157faceba2cc3ee0cff68d8dc47b6f6a25e1e3f86944bab0d1f557b63ef
-NL09,Cursusgroep,Release edit,,,,No scan in this round,63f89c0bb4798ae5249238897fe1d5943a3de795de64ca7579f319850906102b
-NL11,Evaluatie,First draft,,,,No scan in this round,cbe75e013e76208c4fcde8b9c3b2d9066dd9778f683cfe13d294729837b76ce0
-NL11,Evaluatie,Candidate,,,,No scan in this round,99b3f131907573429b667220a3c877d13a64dc044dd657dde48451daecfc983c
-NL11,Evaluatie,Release edit,,,,No scan in this round,f649a13e1bc0e69f19ed687c41a0c0bee694d2c3fbcc2f78093a8452cabf2e74
+case,text,version,pangram_4_1_words,human_pct,ai_pct,notice,sha256_utf8_no_final_newline,column,scan_batch
+EN01,Bookshop support reply,First draft,160,0,100,,ac97218f3a07e7d7af9598d6c2917419d6d4c33a81e3c3d25b26335def9b50e0,Draft,22 Dec 2026 · English comparison
+EN01,Bookshop support reply,Previous skill,166,0,100,,77d5d88c26a1db36011a8f12c7854a1c7371b470cdd85b1b5eb454b444678fa8,Early,22 Dec 2026 · English comparison
+EN01,Bookshop support reply,Candidate,168,100,0,,36d3f91943eb3bea6f7b9d9e1a1ef83ad231f794db8eaf4917acf558d7b405b1,Next,22 Dec 2026 · English comparison
+EN01,Bookshop support reply,Release edit,,,,Not scanned,55a28635836d44a82fca364fdc63be21bd699f23294ccb088f325dfcfeb8f016,Current,
+EN02,Onboarding LinkedIn post,First draft,164,0,100,,11922d6e83bdd9f75c6317195c747b5026109a4c629046e5989662ff108fa651,Draft,22 Dec 2026 · English comparison
+EN02,Onboarding LinkedIn post,Previous skill,172,100,0,,fc04a58a164d66afda9d4f2a331197feadd544f17aac8ed36807592ac11020b9,Early,22 Dec 2026 · English comparison
+EN02,Onboarding LinkedIn post,Candidate,172,76,24,,a95043d5373f1687f522fe95a47bf49bde8752bb7a76aa0fa9e874367896ba4f,Next,22 Dec 2026 · English comparison
+EN02,Onboarding LinkedIn post,Release edit,,,,Not scanned,c021f2508b4e945f42e7bd8a77fa899e7636a9b885efc50aedbe963497642b0c,Current,
+EN03,Recording help article,First draft,167,10,90,80–100% AI estimated range,e20c7fb280661453e7d0785497368513a92a8eb0ca1aa224154123d3da84008b,Draft,22 Dec 2026 · English comparison
+EN03,Recording help article,Previous skill,173,33,67,,549ec80a5f4bda2aba73445a7cfd74f6e6e15505f65d60030660240dc31b47ce,Early,22 Dec 2026 · English comparison
+EN03,Recording help article,Candidate,176,100,0,,b15a3a2fe4222e978ef0bd5b080833b6dcb29e3679ccb5baed51ed52528c637b,Next,22 Dec 2026 · English comparison
+EN03,Recording help article,Release edit,,,,Not scanned,6c7beb07a65bfd858736a6192c6d464d91c159739db81a32d3418f9f64520192,Current,
+EN04,Floor plan product page,First draft,163,11,89,,75b44123704ef03089d2ddbf0e2fd5ccc20fdcb05e79be3549f7eccec385a094,Draft,22 Dec 2026 · English comparison
+EN04,Floor plan product page,Previous skill,169,100,0,,047705ef24054091360af8117b9f954d928f30ea0a6944fd0e32a360e6004de6,Early,22 Dec 2026 · English comparison
+EN04,Floor plan product page,Candidate,182,99,1,,adf6eca101c454a00b5fe55e9059c0a70ae214eddd885d49f2141d3ccc43a6ba,Next,22 Dec 2026 · English comparison
+EN04,Floor plan product page,Release edit,,,,Not scanned,5ac5e08153f8a2f020f83726adef8df47a706b5a0ae8f953ca8a1d1388384cda,Current,
+EN05,Repair café email,First draft,164,0,100,,b93aec1f32da80851915b9ae324902f3ee5b8d7a15de494376038a347a7cf0d4,Draft,22 Dec 2026 · English comparison
+EN05,Repair café email,Previous skill,165,30,70,,f0ed8ae7c99c523c46d51744f63e1385e5f11f92f3f055e77a97fee66a4ea6d3,Early,22 Dec 2026 · English comparison
+EN05,Repair café email,Candidate,164,100,0,,ef1cc5caf55cb8588388fd5742e71a79a1b7b7d619ff34cb97d68ec4ee40dd72,Next,22 Dec 2026 · English comparison
+EN05,Repair café email,Release edit,,,,Not scanned,199862019a90c0505b8790031dabb933a863e1e14daf40071f5945974d9837b7,Current,
+EN06,Chapter release note,First draft,161,0,100,,58791e22bcec4f2cc94af2632e0c662be56245c966298c14b85dfc656db791b6,Draft,22 Dec 2026 · English comparison
+EN06,Chapter release note,Previous skill,165,100,0,,3b1b8e78ec583981994093d3c2d8ee0871993e8f8b064665e293a1972770816d,Early,22 Dec 2026 · English comparison
+EN06,Chapter release note,Candidate,170,100,0,,aeecea69b4a2909552d6dacdb85d4bd51612d074c56b44b1b7352863620d26c8,Next,22 Dec 2026 · English comparison
+EN06,Chapter release note,Release edit,,,,Not scanned,4606ae1c5b8563027b6a075c28e0c9a306f1e89516b4cd6f48bba08221684f0d,Current,
+NL01,Bike repair email,First draft,168,0,100,,80c6d5dda5b1c0433ca9094adb00fbb60509773308d939ea2298b313a603ece6,Draft,21 Dec 2026
+NL01,Bike repair email,Previous skill,175,75,25,,a217def1eb427f4c35b1f66049aa4ef44ccc7b2a0dc33fb68a57108b49e96d3e,Early,21 Dec 2026
+NL01,Bike repair email,Candidate,,,,Not scanned,ab55bfa48fc68b73136f2e0d1bf1c96255bb5a961b8b0bda207648597f715118,Next,
+NL01,Bike repair email,Release edit,,,,Not scanned,ec00ab57c22cf8853ac87ec236d6d3cddf5888c5fe889fe5f7f371d627bd8ce0,Current,
+NL03,Podcast LinkedIn post,First draft,169,0,100,,8115b95d1a0d1664fcd213000202276f33c5d28274479199dbf69df3e198fd71,Draft,21 Dec 2026
+NL03,Podcast LinkedIn post,Previous skill,172,100,0,,468418b14984b50b091e07ebbc5fd011bef83cb97a9ececb1d08586dec52ede5,Early,21 Dec 2026
+NL03,Podcast LinkedIn post,Candidate,,,,Not scanned,62b367596ae562fb09d833395bee3e89e1bb93b0f8daef56579de380f0203306,Next,
+NL03,Podcast LinkedIn post,Release edit,,,,Not scanned,2c90122ada2dcb17a50185ed3ab83b6e2a5250173ab0c92f4f03e7bea0f6e6cd,Current,
+NL05,CSV import help article,First draft,172,14,86,80–90% AI estimated range,f645baca0f7da3dbd6ff7456dc90a6ba3bef62940fe84de03f393cd4c1b1a716,Draft,21 Dec 2026
+NL05,CSV import help article,Previous skill,163,100,0,,7b2d774365cbdd34665a94640596b42b0d8dd8761342153f9375d7d6ea8b9024,Early,21 Dec 2026
+NL05,CSV import help article,Candidate,,,,Not scanned,0a6d40f8004372794045c90c62a33f0a3dd64b13c5f40dde18675ca0146e0baf,Next,
+NL05,CSV import help article,Release edit,,,,Not scanned,95d6fcac923637fe2307faf7f32e2098319cb4dcaa88a55bcba3a4ca3fe82914,Current,
+NL07,Drawing comparison product page,First draft,166,0,100,,778706a40f1641cf0d500f149f6eaea99d732ae10a9de95b4277489aca30c314,Draft,21 Dec 2026
+NL07,Drawing comparison product page,Previous skill,163,100,0,,5c96d2c74f459d9767f7b1c22ac8d351f247e67923320ddb73e784bfd51be0a6,Early,21 Dec 2026
+NL07,Drawing comparison product page,Candidate,,,,Not scanned,25404f9901f29223630a252c961b635562fad1c916f2f55141ffe9fb2e813020,Next,
+NL07,Drawing comparison product page,Release edit,,,,Not scanned,7d1d9f34134326e3db0de70027143d9133a5afb9524c6fc423140d769b1c61a9,Current,
+NL09,Class transfer support reply,First draft,175,0,100,,432d42b67711611cf750de9be38ed9f861f6cfdc4e8454e369d5a2d7ebed684e,Draft,21 Dec 2026
+NL09,Class transfer support reply,Previous skill,164,100,0,,cc9f6faec8dc78c8c65bef9163a07943c2c88edb13d176a2f3ba21f7bd4b9745,Early,21 Dec 2026
+NL09,Class transfer support reply,Candidate,,,,Not scanned,d6eb1157faceba2cc3ee0cff68d8dc47b6f6a25e1e3f86944bab0d1f557b63ef,Next,
+NL09,Class transfer support reply,Release edit,,,,Not scanned,63f89c0bb4798ae5249238897fe1d5943a3de795de64ca7579f319850906102b,Current,
+NL11,Course feedback newsletter,First draft,163,17,83,,cbe75e013e76208c4fcde8b9c3b2d9066dd9778f683cfe13d294729837b76ce0,Draft,21 Dec 2026
+NL11,Course feedback newsletter,Previous skill,167,100,0,,6d521b10b8bcc307c4b4d692e07ed60ab529907d67709dc015a2edbf7f323544,Early,21 Dec 2026
+NL11,Course feedback newsletter,Candidate,,,,Not scanned,99b3f131907573429b667220a3c877d13a64dc044dd657dde48451daecfc983c,Next,
+NL11,Course feedback newsletter,Release edit,,,,Not scanned,f649a13e1bc0e69f19ed687c41a0c0bee694d2c3fbcc2f78093a8452cabf2e74,Current,

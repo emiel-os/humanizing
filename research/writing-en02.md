@@ -1,15 +1,19 @@
-# EN02 · Onboarding post
+# EN02 · Onboarding LinkedIn post
 
-[Research notes and review findings](languages.md) · [Scan log](languages.csv)
+[All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-These are fictional test pieces. Some versions imply things the brief never promised. Read the review notes before reusing a line. Pangram measured the draft, previous skill and candidate. The last edit came after the editorial review and has no detector score.
+**Blind pick · Draft** · The post names both changes in May and leaves their effects open.
+
+**Check before sending.** The two groups might differ. The brief does not say whether another person led the walkthrough.
+
+These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
 
 ## Brief
 
 02. A LinkedIn post by a cofounder for other founders. Two successive onboarding groups of 40 companies each. In April, 18 companies uploaded a file within their first week. In May, 26 did. In May the team both removed an example project and offered a 15 minute walkthrough. No record of who accepted the walkthrough. The team plans to keep the example project out for June and randomly offer the walkthrough to half the new companies. No results yet. End with
 What would you have tried first?
 
-## First draft · 0% Human
+## Draft · 0% Human
 
 Eight more companies uploaded a file in their first week with us in May. I’d love to know how much credit to give the 15-minute walkthrough.
 
@@ -23,7 +27,7 @@ For June, we’re leaving the example project out. We’ll pick half the new com
 
 What would you have tried first?
 
-## Previous skill · 100% Human
+## Early · 100% Human
 
 In May we had eight more companies upload a file in week one. I'd love to know how much of that we can actually attribute to a 15-minute walkthrough.
 
@@ -39,7 +43,7 @@ No results yet.
 
 What would you have tried first?
 
-## Candidate · 76% Human
+## Next · 76% Human
 
 Eight more companies uploaded a file in their first week with us in May. I'd love to know how much of that had to do with the 15-minute walkthrough we offered.
 
@@ -53,7 +57,7 @@ So in June we're leaving the example project out. We'll pick half the new compan
 
 What would you have tried first?
 
-## Release edit · no scan
+## Current · Unscored
 
 I’d love to know how much of a difference a 15-minute walkthrough actually made to our onboarding.
 

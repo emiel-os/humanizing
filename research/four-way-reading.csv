@@ -1,0 +1,13 @@
+case,K,M,R,W,opus_pick,version_picked,editorial_note
+EN01,Early,Draft,Next,Current,K,Early,The reply answers the cost question immediately and keeps the owner restriction.
+EN02,Draft,Current,Early,Next,K,Draft,The post names both changes in May and leaves their effects open.
+EN03,Draft,Current,Next,Early,K,Draft,The guide gives 13:15 first and shows the calculation afterwards.
+EN04,Early,Draft,Current,Next,M,Draft,The Monday and Thursday example explains what happens to an older link.
+EN05,Next,Current,Early,Draft,M,Current,The email makes clear that August is undecided. The reminder and extra capacity could both matter.
+EN06,Draft,Next,Current,Early,K,Draft,The release note leads with eligibility and the 14-day limit. Make the order check more explicit before publication.
+NL01,Current,Next,Draft,Early,K,Current,The email identifies the mechanic and says exactly what expires after 48 hours.
+NL03,Early,Next,Current,Draft,W,Draft,The guest’s request leads straight to the feature and its limits.
+NL05,Draft,Early,Current,Next,K,Draft,"The guide gives the limit, the 40/3 split and when stock changes."
+NL07,Current,Draft,Next,Early,M,Draft,The headline explains the benefit and the text preserves the restrictions.
+NL09,Current,Draft,Next,Early,K,Current,The reply covers all previous grades. Make clear that the teacher can keep the existing subscription.
+NL11,Next,Current,Draft,Early,M,Current,The newsletter explains the 72-hour window and why the trainer needs four responses.

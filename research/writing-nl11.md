@@ -1,14 +1,18 @@
-# NL11 · Evaluatie
+# NL11 · Course feedback newsletter
 
-[Research notes and review findings](languages.md) · [Scan log](languages.csv)
+[All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-These are fictional test pieces. Some versions imply things the brief never promised. Read the review notes before reusing a line. This Dutch follow-up used editorial checks only. The first draft comes from the earlier test on 21 December.
+**Blind pick · Current** · The newsletter explains the 72-hour window and why the trainer needs four responses.
+
+**Check before sending.** Only people who attended get the survey. A trainer needs four responses to see averages.
+
+These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
 
 ## Brief
 
 11 NL · Nieuwsbrief met kop voor zelfstandige trainers. Per 3 september kan een trainer na de laatste les één evaluatie naar alle aanwezigen sturen. De trainer moet zelf op verzenden klikken. Antwoorden tot 72 uur na verzending. Alleen bij minimaal vier reacties verschijnen de gemiddelde scores. Er is geen herinnering. Slot: Welke vraag stel jij na de laatste les?
 
-## First draft · no scan
+## Draft · 17% Human
 
 Na de laatste les heb je de evaluatie zelf in de hand
 
@@ -22,7 +26,25 @@ Zodra er minstens vier reacties zijn, verschijnen de gemiddelden. Dat is vooral 
 
 Welke vraag stel jij na de laatste les?
 
-## Candidate · no scan
+## Early · 100% Human
+
+Je training op donderdag evalueren of toch maar op maandag?
+
+De laatste les zit erop, iedereen is naar huis en je stuurt nog even de evaluatie. Of doe je dat liever na het weekend?
+
+Vanaf 3 september kun je als trainer na de laatste les één evaluatie naar alle aanwezigen sturen. Je moet daarvoor zelf op verzenden klikken.
+
+En wanneer je dat doet, maakt dus uit.
+
+Deelnemers hebben vanaf het moment dat je de evaluatie verstuurt 72 uur om te reageren. Geef je op donderdag je laatste les en verstuur je de evaluatie die middag om vier uur? Dan hebben ze tot zondagmiddag vier uur. Wacht je tot maandagochtend negen uur, dan kunnen ze tot donderdagochtend negen uur reageren. Er gaat geen herinnering uit.
+
+Geef je veel trainingen aan kleine groepen?
+
+De gemiddelde scores krijg je pas te zien bij minimaal vier reacties. Heb je maar drie deelnemers? Dan zie je dus geen gemiddelden. Ook niet als iedereen reageert.
+
+Welke vraag stel jij na de laatste les?
+
+## Next · Unscored
 
 Op donderdag je laatste les. Wanneer stuur je de evaluatie?
 
@@ -42,7 +64,7 @@ Heb je drie mensen in je training en vullen ze alle drie de evaluatie in? Dan zi
 
 Welke vraag stel jij na de laatste les?
 
-## Release edit · no scan
+## Current · Unscored
 
 Wanneer stuur je de evaluatie na je laatste les?
 

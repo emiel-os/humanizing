@@ -1,15 +1,19 @@
-# EN04 · Floor plan page
+# EN04 · Floor plan product page
 
-[Research notes and review findings](languages.md) · [Scan log](languages.csv)
+[All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-These are fictional test pieces. Some versions imply things the brief never promised. Read the review notes before reusing a line. Pangram measured the draft, previous skill and candidate. The last edit came after the editorial review and has no detector score.
+**Blind pick · Draft** · The Monday and Thursday example explains what happens to an older link.
+
+**Check before sending.** Anyone with a forwarded link can open it. The brief does not give a limit on simultaneous links.
+
+These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
 
 ## Brief
 
 04. A product page with title for small architecture practices. The practice owner can create a guest link to one selected revision of a floor plan. One guest link can be used by several people without accounts, including anyone they forward it to. Guests can view only that revision. They cannot download it or see internal comments. The owner can revoke the link. Publishing another revision leaves the old link pointing at the old one. Included on Team and Studio plans only. End with
 Choose the revision you want to share.
 
-## First draft · 11% Human
+## Draft · 11% Human
 
 Share one revision of a floor plan
 
@@ -25,7 +29,7 @@ Guest links are included only on the Team and Studio plans.
 
 Choose the revision you want to share.
 
-## Previous skill · 100% Human
+## Early · 100% Human
 
 Share one revision of a floor plan
 
@@ -43,7 +47,7 @@ Guest links are included on Team and Studio only.
 
 Choose the revision you want to share.
 
-## Candidate · 99% Human
+## Next · 99% Human
 
 Share one revision of a floor plan
 
@@ -61,7 +65,7 @@ Guest links are only included on the Team and Studio plans.
 
 Choose the revision you want to share.
 
-## Release edit · no scan
+## Current · Unscored
 
 One guest link for one revision of your floor plan
 

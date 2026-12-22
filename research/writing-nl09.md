@@ -1,14 +1,18 @@
-# NL09 · Cursusgroep
+# NL09 · Class transfer support reply
 
-[Research notes and review findings](languages.md) · [Scan log](languages.csv)
+[All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-These are fictional test pieces. Some versions imply things the brief never promised. Read the review notes before reusing a line. This Dutch follow-up used editorial checks only. The first draft comes from the earlier test on 21 December.
+**Blind pick · Current** · The reply covers all previous grades. Make clear that the teacher can keep the existing subscription.
+
+**Check before sending.** The old grades remain visible. The brief doesn’t name every viewer.
+
+These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
 
 ## Brief
 
 09 NL · Reageer namens support aan een docent die vijf leerlingen naar een andere groep wil verplaatsen. Alleen de cursusbeheerder mag dit. Selecteer maximaal drie per keer. Alleen toekomstige lessen gaan mee. Oude cijfers blijven zichtbaar. De docent krijgt geen automatische mail. Geen nieuw abonnement nodig. Slot: Kun je de cursusbeheerder vragen dit voor je te doen?
 
-## First draft · no scan
+## Draft · 0% Human
 
 Hoi,
 
@@ -22,7 +26,25 @@ Je krijgt als docent geen automatische mail als de leerlingen zijn overgezet. Al
 
 Kun je de cursusbeheerder vragen dit voor je te doen?
 
-## Candidate · no scan
+## Early · 100% Human
+
+Hoi,
+
+Dat kan gewoon voor alle vijf de leerlingen en je hoeft er ook geen ander abonnement voor af te sluiten.
+
+Het zit ’m in wie de leerlingen mag verplaatsen. Alleen de cursusbeheerder kan dat doen. Als docent kun je dus ook met een ander abonnement zelf geen leerlingen naar een andere groep overzetten.
+
+De cursusbeheerder kan maximaal drie leerlingen tegelijk selecteren. Voor jouw groep gaat dat dus in twee keer. Eerst drie leerlingen naar de nieuwe groep verplaatsen en dan nog een keer hetzelfde doen voor de overige twee.
+
+En wat gebeurt er dan met de cijfers?
+
+Stel dat die vijf gisteren een toets hebben gemaakt. Dan kun je de cijfers daarvan gewoon blijven zien. Alleen de toekomstige lessen gaan mee naar de nieuwe groep, dus bijvoorbeeld de les van volgende week.
+
+Je krijgt als docent geen automatische mail als de vijf zijn overgezet. De beheerder kan je dat wel even laten weten.
+
+Kun je de cursusbeheerder vragen dit voor je te doen?
+
+## Next · Unscored
 
 Hoi,
 
@@ -40,7 +62,7 @@ Je krijgt als docent geen automatische mail als de leerlingen zijn overgezet. De
 
 Kun je de cursusbeheerder vragen dit voor je te doen?
 
-## Release edit · no scan
+## Current · Unscored
 
 Hoi,
 

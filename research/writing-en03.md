@@ -1,15 +1,19 @@
-# EN03 · Recording guide
+# EN03 · Recording help article
 
-[Research notes and review findings](languages.md) · [Scan log](languages.csv)
+[All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-These are fictional test pieces. Some versions imply things the brief never promised. Read the review notes before reusing a line. Pangram measured the draft, previous skill and candidate. The last edit came after the editorial review and has no detector score.
+**Blind pick · Draft** · The guide gives 13:15 first and shows the calculation afterwards.
+
+**Check before sending.** The comment at 00:45 is hypothetical. The brief does not say whether an excerpt can be replaced by a different section.
+
+These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
 
 ## Brief
 
 03. Help article with title for a recording studio producer. A client wants to comment 45 seconds into the second of two excerpts from the same recording. The second excerpt starts at 12:30 in the recording, and lasts two minutes. The client sees the time relative to that excerpt. The producer sees the comment on the original timeline. Only the producer can replace the excerpt. Replacing it removes the client's access to the old excerpt but leaves earlier comments at their original timestamps. End with
 Check the timestamp on the original recording.
 
-## First draft · 10% Human
+## Draft · 10% Human
 
 Find a client’s comment on the original recording
 
@@ -23,7 +27,7 @@ Only you, as the producer, can replace the excerpt. If you do, your client loses
 
 Check the timestamp on the original recording.
 
-## Previous skill · 33% Human
+## Early · 33% Human
 
 Where does my client's comment at 00:45 show up?
 
@@ -39,7 +43,7 @@ As the producer you're the only one who can replace the excerpt. Your client the
 
 Check the timestamp on the original recording.
 
-## Candidate · 100% Human
+## Next · 100% Human
 
 Where to find a client's comment on your recording
 
@@ -55,7 +59,7 @@ Only you can replace the excerpt. If you do, your client loses access to the old
 
 Check the timestamp on the original recording.
 
-## Release edit · no scan
+## Current · Unscored
 
 Where to find a client’s comment at 00:45
 

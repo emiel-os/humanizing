@@ -1,14 +1,18 @@
-# NL07 · Tekeningen
+# NL07 · Drawing comparison product page
 
-[Research notes and review findings](languages.md) · [Scan log](languages.csv)
+[All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-These are fictional test pieces. Some versions imply things the brief never promised. Read the review notes before reusing a line. This Dutch follow-up used editorial checks only. The first draft comes from the earlier test on 21 December.
+**Blind pick · Draft** · The headline explains the benefit and the text preserves the restrictions.
+
+**Check before sending.** A side-by-side view can help someone judge a gap. It needn’t give measurements.
+
+These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
 
 ## Brief
 
 07 NL · Productpagina voor een klein architectenbureau met titel. Alleen projectleiders kunnen op het Team-abonnement twee versies van een tekening naast elkaar delen. De klant hoeft niet in te loggen en kan uitsluitend de nieuwste versie markeren. De link verloopt na vijf dagen. Opmerkingen blijven intern terug te lezen. Slot: Bekijk de twee versies naast elkaar.
 
-## First draft · no scan
+## Draft · 0% Human
 
 Laat je klant zien wat er in de tekening is veranderd
 
@@ -24,7 +28,25 @@ Alleen projectleiders kunnen de twee versies op deze manier delen. De link verlo
 
 Bekijk de twee versies naast elkaar.
 
-## Candidate · no scan
+## Early · 100% Human
+
+Twee versies van je tekening delen met je klant
+
+De pui schuift een meter op. De eettafel blijft gewoon staan waar-ie stond.
+
+Kun je dan nog een beetje fatsoenlijk langs die tafel de tuin in lopen?
+
+Met het Team-abonnement kan de projectleider van je bureau beide versies van de tekening naast elkaar delen. Je klant klikt op de link en ziet meteen hoeveel ruimte er in het nieuwe ontwerp overblijft om langs de tafel te lopen. Inloggen hoeft niet.
+
+En waar wordt het dan precies te krap?
+
+Je klant kan dat op de tekening zelf markeren. Dat kan alleen op de nieuwste versie. Ook als de tekeningen wel héél erg op elkaar lijken, weet je dus op welke versie je klant iets heeft aangegeven.
+
+Alleen projectleiders kunnen de tekeningen zo delen. De link verloopt na vijf dagen. Bespreek je de aanpassingen pas een week later met een collega? De opmerkingen kun je intern gewoon teruglezen.
+
+Bekijk de twee versies naast elkaar.
+
+## Next · Unscored
 
 Kun je nog langs de eettafel de tuin in?
 
@@ -42,7 +64,7 @@ Alleen projectleiders kunnen de tekeningen zo delen. De link vervalt na vijf dag
 
 Bekijk de twee versies naast elkaar.
 
-## Release edit · no scan
+## Current · Unscored
 
 Wat is er veranderd aan de tekening?
 

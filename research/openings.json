@@ -1,0 +1,14 @@
+{
+  "github_docs": {
+    "eligible": 1114,
+    "sampled": 1000,
+    "with_address": 939,
+    "fingerprint": "b2c2a06e12f92b7f1a840b5a09693722d734cdb45604097851664f74493f7c4b"
+  },
+  "statistics_netherlands": {
+    "eligible": 5447,
+    "sampled": 1000,
+    "with_address": 30,
+    "fingerprint": "99937c7c794fc6461a28bf274b9bc381b399f3db11d11f2fc090894138dab8ae"
+  }
+}

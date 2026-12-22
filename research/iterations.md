@@ -10,7 +10,7 @@ That’s why the skill now checks what a reader might reasonably think your prod
 
 In our [English and Dutch follow-up](languages.md), the first recording guide scored 10% Human and the candidate edit scored 100%. The edit turned a possible comment into one the client had already left. A blind AI reviewer chose the draft in all six English cases and three of the six Dutch cases.
 
-We added a check for unnecessary changes and tried all twelve briefs again without the detector. [Read the full texts](languages.md) or [download the results](languages.csv). The 18 English scans in that report refer to the earlier comparison in this follow-up. We didn’t rescan the Dutch pieces.
+After that review we tried all twelve briefs again with an instruction to keep good lines and check implied claims. [Read the four versions of each piece](languages.md) or [download the results](languages.csv).
 
 ## What we tried
 
@@ -25,9 +25,9 @@ We added a check for unnecessary changes and tried all twelve briefs again witho
 
 The task, length, model and material changed between experiments. Some briefs cover similar topics. Adding the rows up would count retries as new evidence.
 
-## What about this landing page?
+## How did an earlier Labs page score?
 
-The published selection begins with the headline area and ends after the research table and its closing paragraph. We left the installation tabs, buttons and FAQ out of every scan in this series. The 35 text blocks are in the same order. Pangram counts the words. Each wording was scanned once.
+The excerpt from the earlier page begins with the headline area and ends after the research table and its closing paragraph. We left the installation tabs, buttons and FAQ out of every scan in this series. The 35 text blocks are in the same order. Pangram counts the words. Each wording was scanned once.
 
 | Selection | Words | Human | AI |
 | --- | ---: | ---: | ---: |

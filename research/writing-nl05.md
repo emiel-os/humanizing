@@ -1,14 +1,18 @@
-# NL05 · CSV-bestand
+# NL05 · CSV import help article
 
-[Research notes and review findings](languages.md) · [Scan log](languages.csv)
+[All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-These are fictional test pieces. Some versions imply things the brief never promised. Read the review notes before reusing a line. This Dutch follow-up used editorial checks only. The first draft comes from the earlier test on 21 December.
+**Blind pick · Draft** · The guide gives the limit, the 40/3 split and when stock changes.
+
+**Check before sending.** The first file might contain errors of its own. Only an administrator can confirm the import.
+
+These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
 
 ## Brief
 
 05 NL · Helptekst met titel voor een magazijnmedewerker. Een CSV mag maximaal 40 regels met artikelen bevatten. De kop telt niet mee. Bij 43 artikelen moet je dus twee bestanden aanbieden. Een foutieve regel blokkeert alleen het bestand waar die in staat. De voorraad verandert pas wanneer de beheerder die import bevestigt. Slot: Controleer het aantal artikelen voor je bevestigt.
 
-## First draft · no scan
+## Draft · 14% Human
 
 Artikelen importeren als je lijst langer is dan 40 regels
 
@@ -26,7 +30,25 @@ De voorraad verandert per bestand zodra de beheerder de import ervan bevestigt. 
 
 Controleer het aantal artikelen voor je bevestigt.
 
-## Candidate · no scan
+## Early · 100% Human
+
+43 artikelen importeren in twee CSV-bestanden
+
+Heb je een bestand met 41 regels en staan op de eerste regel de namen van de kolommen? Dan kun je dat bestand gewoon in één keer aanbieden. Je hebt namelijk 40 regels met artikelen en dat is precies het maximum per bestand. De kopregel telt dus niet mee.
+
+Hoe zit dat dan met 43 artikelen?
+
+Zet de eerste 40 in het ene bestand en de overige 3 in het andere. Met de kopregel erbij heb je dan een bestand van 41 regels en eentje van 4.
+
+Bied de bestanden apart aan. Stel dat er iets mis is met de regel voor artikel 42. Dan blokkeert alleen de import van het tweede bestand. De beheerder kan de import van de eerste 40 artikelen al bevestigen.
+
+Pas als de beheerder de import van een bestand bevestigt, verandert de voorraad voor de artikelen in dat bestand.
+
+Ben je zelf de beheerder?
+
+Controleer het aantal artikelen voor je bevestigt.
+
+## Next · Unscored
 
 Hoeveel artikelen mag je in één CSV-bestand zetten?
 
@@ -44,7 +66,7 @@ Pas als de beheerder de import van een bestand bevestigt, verandert de voorraad 
 
 Controleer het aantal artikelen voor je bevestigt.
 
-## Release edit · no scan
+## Current · Unscored
 
 Hoe verdeel je 43 artikelen over twee CSV-bestanden?
 

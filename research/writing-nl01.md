@@ -1,14 +1,18 @@
-# NL01 · Prijsopgave
+# NL01 · Bike repair email
 
-[Research notes and review findings](languages.md) · [Scan log](languages.csv)
+[All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-These are fictional test pieces. Some versions imply things the brief never promised. Read the review notes before reusing a line. This Dutch follow-up used editorial checks only. The first draft comes from the earlier test on 21 December.
+**Blind pick · Current** · The email identifies the mechanic and says exactly what expires after 48 hours.
+
+**Check before sending.** The quote expires after 48 hours without approval. The repair stays open.
+
+These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
 
 ## Brief
 
 01 NL · Oprichtersmail aan een fietsenmaker, met onderwerpregel. Vanaf dinsdag kan alleen de monteur die de reparatie heeft aangemaakt één prijsopgave per e-mail versturen. De klant kan akkoord geven tot 48 uur na verzending. Daarna vervalt de offerte, niet de reparatie. De monteur krijgt bericht bij akkoord. Alle abonnementen. Slot: Wat zou jij je klant vooraf willen laten zien?
 
-## First draft · no scan
+## Draft · 0% Human
 
 Onderwerp: Vanaf dinsdag kun je een prijsopgave mailen vanuit de werkplaats
 
@@ -26,7 +30,29 @@ Vanaf dinsdag zit dit in elk abonnement.
 
 Wat zou jij je klant vooraf willen laten zien?
 
-## Candidate · no scan
+## Early · 75% Human
+
+Onderwerp: Even een prijsopgave mailen terwijl de fiets nog uit elkaar ligt
+
+Hoi,
+
+Je hebt het achterwiel er al uit. Blijkt dat je de velg ook moet vervangen. Even je klant bellen om te overleggen wat dat gaat kosten.
+
+Voicemail.
+
+En daar sta je dan met die halve fiets.
+
+Vanaf dinsdag kun je je klant vanuit de reparatie één prijsopgave mailen. Heb jij als monteur de reparatie aangemaakt? Dan ben jij ook de enige die de prijsopgave kan versturen. Heeft een andere monteur de reparatie aangemaakt? Dan kan alleen die collega de offerte mailen.
+
+Je klant heeft na het versturen 48 uur om akkoord te geven. Mail je de offerte dinsdag om tien uur ’s ochtends, dan heeft je klant tot donderdagochtend tien uur. Stuur jij de offerte, dan krijg je bericht zodra je klant akkoord geeft.
+
+En als je klant donderdag om tien uur nog geen akkoord heeft gegeven? Dan vervalt de offerte. De reparatie blijft gewoon staan.
+
+Ik heb dit in alle abonnementen gezet.
+
+Wat zou jij je klant vooraf willen laten zien?
+
+## Next · Unscored
 
 Onderwerp: Vanaf dinsdag kun je je klant een prijsopgave mailen
 
@@ -50,7 +76,7 @@ Dit zit in alle abonnementen.
 
 Wat zou jij je klant vooraf willen laten zien?
 
-## Release edit · no scan
+## Current · Unscored
 
 Onderwerp: Vanaf dinsdag kun je bij een reparatie een prijsopgave mailen
 

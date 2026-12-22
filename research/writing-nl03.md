@@ -1,14 +1,18 @@
-# NL03 · Podcast
+# NL03 · Podcast LinkedIn post
 
-[Research notes and review findings](languages.md) · [Scan log](languages.csv)
+[All 12 comparisons](languages.md) · [Scan log](languages.csv)
 
-These are fictional test pieces. Some versions imply things the brief never promised. Read the review notes before reusing a line. This Dutch follow-up used editorial checks only. The first draft comes from the earlier test on 21 December.
+**Blind pick · Draft** · The guest’s request leads straight to the feature and its limits.
+
+**Check before sending.** Look at what happens to comments when the link is revoked.
+
+These are four AI versions of a fictional assignment. We’ve left the texts exactly as tested, including any mistakes. The percentages show the share Pangram 4.1 labelled human.
 
 ## Brief
 
 03 NL · LinkedIn-post van een maker voor podcastmakers. Vanaf maandag kan de eigenaar een gast een audiolink sturen voor alleen diens fragment. De link vervalt zeven dagen na verzending. De gast kan een reactie achterlaten, geen audio downloaden. Intrekken kan eerder en bestaande reacties blijven staan. Ook gratis. Slot: Wat laat jij een gast vooraf horen?
 
-## First draft · no scan
+## Draft · 0% Human
 
 Je gast wil nog even horen hoe je die ene anekdote hebt geknipt. De rest van je podcast staat nog vol met losse eindjes. Wat stuur je dan op?
 
@@ -20,7 +24,23 @@ Zeven dagen nadat je de link hebt verstuurd, vervalt hij. Ben je er na een midda
 
 Wat laat jij een gast vooraf horen?
 
-## Candidate · no scan
+## Early · 100% Human
+
+Je hebt een uur met iemand zitten kletsen voor je podcast en je gast wil eigenlijk alleen even horen wat je van die twee minuten over die eerste werkdag hebt gemaakt.
+
+Hoe doe je dat als je zelf met de rest van de aflevering nog láng niet klaar bent?
+
+Vanaf maandag kun je als eigenaar van de podcast een audiolink naar je gast sturen. Je gast krijgt dan alleen het eigen fragment te horen. In dit geval dus die twee minuten.
+
+En dat kan ook in de gratis versie.
+
+Door een stukje uit een gesprek te knippen kun je de boel onbedoeld een heel andere betekenis geven. Volgens mij best prettig als je gast daar dan meteen een reactie bij kan achterlaten. Dat kan dus ook. De audio downloaden kan niet.
+
+Zeven dagen na het versturen vervalt de link. Al na een middag klaar met overleggen? Dan kun je ’m ook meteen intrekken. De reacties blijven gewoon staan, ook als je later verdergaat met monteren.
+
+Wat laat jij een gast vooraf horen?
+
+## Next · Unscored
 
 Je gast wil nog even horen wat je van dat verhaal over die eerste werkdag hebt gemaakt.
 
@@ -40,7 +60,7 @@ De reacties blijven gewoon staan. Wel zo handig als je straks weer verdergaat me
 
 Wat laat jij een gast vooraf horen?
 
-## Release edit · no scan
+## Current · Unscored
 
 Stel, je hebt een uur zitten kletsen met je gast. Het verhaal over die eerste werkdag heb je teruggebracht tot twee minuten.
 
