@@ -1,0 +1,55 @@
+README.md
+  s_a43ab1a667d7a0::t_f70a50837ab43f 41,43,56,58,60,62,64-77,79,81
+research/iterations.md
+  s_a43ab1a667d7a0::t_be022b9ff5b640 11
+research/languages.md
+  s_a43ab1a667d7a0::t_93156454d970f9 1,5,7,9,11-13,15-39,43-49,53,57,59,61,63,65,67,69,71,73,75
+research/writing-en01.md
+  s_a43ab1a667d7a0::t_6ab13ad859d3ce 5,9,16,30-46,60
+research/writing-en02.md
+  s_6cbb1f097332d8::t_5fe7e075ecd3f2 5,9,16,30-46,62
+research/writing-en03.md
+  s_a43ab1a667d7a0::t_048b5bb15826d4 5,9,16,30-48,64
+research/writing-en04.md
+  s_a43ab1a667d7a0::t_2b67b1ed8f418c 5,9,16,32-50,68
+research/writing-en05.md
+  s_a43ab1a667d7a0::t_63d68f65f56ace 5,9,16,32-50,68
+research/writing-en06.md
+  s_6cbb1f097332d8::t_47e9da40611bde 5,9,16,30-46,62
+research/writing-nl01.md
+  s_6cbb1f097332d8::t_783a87dd812f0c 5,9,15,33-51,73
+research/writing-nl03.md
+  s_a43ab1a667d7a0::t_4b86aba71ad69b 5,9,15,27-43,59
+research/writing-nl05.md
+  s_6cbb1f097332d8::t_0fd5efd0a71da8 5,9,15,33-51,69
+research/writing-nl07.md
+  s_a43ab1a667d7a0::t_e77a2b0fe0f408 5,9,15,31-45,63
+research/writing-nl09.md
+  s_a43ab1a667d7a0::t_d31c1deb0ca1b4 5,9,15,29-45,63
+research/writing-nl11.md
+  s_a43ab1a667d7a0::t_f57e6f467835b1 5,9,15,29-43,61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8f2ac36eb430e1a3f4e2dc6b719f618b345ddbde",
+  "prompts": {},
+  "sessions": {
+    "s_6cbb1f097332d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c9cd6b04-3209-441b-8cc0-b1b4ac2b42ee",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    },
+    "s_a43ab1a667d7a0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1bbc7147-45fd-4e1b-8c8b-9136d78f25d9",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
