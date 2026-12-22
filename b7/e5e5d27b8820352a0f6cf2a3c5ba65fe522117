@@ -1,0 +1,61 @@
+.claude-plugin/plugin.json
+  s_e8f1b081c36e6b::t_986a52a8f56802 3
+README.md
+  s_e8f1b081c36e6b::t_d0e9cceecd87e9 7,45-52,61-65
+package.json
+  s_e8f1b081c36e6b::t_56c35736d81931 3
+research/december-22.csv
+  s_31909cd7c90286::t_ddf035f9861860 1-13
+research/four-edits.md
+  s_c77a339a67c3a6::t_76d8bdd8c03def 1-132
+research/iterations.md
+  s_e8f1b081c36e6b::t_82bd2d567cbd64 1-41
+research/page-text.txt
+  s_a43ab1a667d7a0::t_730ef3624e135b 1-37
+scripts/bundle.cjs
+  s_e8f1b081c36e6b::t_ecabf80cde54b8 16
+skills/humanize-writer/SKILL.md
+  s_e8f1b081c36e6b::t_e5c8ea48fb24fa 8,46-53
+skills/humanize-writer/references/evidence.md
+  s_a43ab1a667d7a0::t_7de01c42b1e494 1-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b7e5e5d27b8820352a0f6cf2a3c5ba65fe522117",
+  "prompts": {},
+  "sessions": {
+    "s_31909cd7c90286": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29d52-342c-7702-b748-7d921012911b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    },
+    "s_a43ab1a667d7a0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1bbc7147-45fd-4e1b-8c8b-9136d78f25d9",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    },
+    "s_c77a339a67c3a6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "478765c8-ef14-4bd0-aa8b-93cdf43e4d23",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    },
+    "s_e8f1b081c36e6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c1d-215f-7571-9f77-04cec7b3c06c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
