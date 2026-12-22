@@ -739,3 +739,82 @@ test('invalid edit inputs and unsafe receipt paths fail closed', t => {
   fs.unlinkSync(f.brief);
   assert.equal(JSON.parse(runCli(f.args).stdout).reason, 'invalid_brief');
 });
+
+test('protected wording must survive the edit verbatim, even when the quantities match', t => {
+  const f = voiceFixture(t);
+  const title = 'Wie kan dit zien?';
+  const sentence = 'Alleen de beheerder kan dit zien.';
+  const keep = f.file('keep.txt', title + '\r\n' + sentence + '\r\n');
+  const args = [...f.args, '--keep-file', keep];
+  const text = (heading, line, rest) => [heading, line, rest, f.cta].join('\n\n');
+  f.file('original.md', text(title, sentence, f.original));
+  f.file('edit.txt', text(title, sentence, f.body));
+  const ok = runCli(args);
+  assert.equal(ok.status, 0, ok.stdout);
+  const report = JSON.parse(ok.stdout);
+  assert.equal(report.review_required, true);
+  assert.equal(report.sources_count, 1);
+  assert.equal(report.protected_passages, 2);
+
+  for (const [heading, line] of [
+    [title, 'De beheerder kan dit zien.'],
+    [title, sentence.replace('.', '!')],
+    [title, sentence + ' ' + sentence],
+    ['', sentence],
+  ]) {
+    f.file('edit.txt', text(heading, line, f.body));
+    const result = runCli(args);
+    assert.equal(result.status, 1);
+    assert.equal(JSON.parse(result.stdout).reason, 'keep_mismatch');
+    const report = JSON.parse(result.stdout);
+    assert.deepEqual(report.keep_mismatches, [heading ? 2 : 1]);
+    assert.equal(report.review_required, true);
+    assert.equal(report.ok, false);
+  }
+});
+
+test('rejects invalid wording lists, ambiguous inputs and overwriting a protected file', t => {
+  const f = voiceFixture(t);
+  const keep = f.file('keep.txt', 'A detail found only in the edit.');
+  const args = [...f.args, '--keep-file', keep];
+  assert.equal(JSON.parse(runCli(args).stdout).reason, 'keep_not_in_original');
+  assert.equal(JSON.parse(runCli([...args, '--receipt', keep]).stdout).reason, 'invalid_receipt_path');
+  assert.equal(JSON.parse(runCli([...f.args, '--keep-file', f.draft]).stdout).reason, 'duplicate_input');
+  assert.equal(runCli([...args, '--keep-file', keep]).status, 2);
+  assert.equal(runCli([...f.args, '--keep-file', '']).status, 2);
+  assert.equal(runCli(['check', '--draft', f.draft, '--source', f.source, '--keep-file', keep]).status, 2);
+  assert.equal(runCli(['audit', '--drafts-dir', f.dir, '--keep-file', keep]).status, 2);
+  for (const value of ['\n  \r\n', '\u0000']) {
+    f.file('keep.txt', value);
+    assert.equal(JSON.parse(runCli(args).stdout).reason, 'invalid_keep_file');
+  }
+  fs.unlinkSync(keep);
+  assert.equal(JSON.parse(runCli(args).stdout).reason, 'invalid_keep_file');
+});
+
+test('a failed wording check replaces the last receipt and still reports quantity changes', t => {
+  const f = voiceFixture(t);
+  const keep = f.file('keep.txt', f.original);
+  const receipt = path.join(f.dir, 'review.receipt');
+  const args = [...f.args, '--keep-file', keep, '--receipt', receipt];
+  f.file('edit.txt', f.original + '\n' + f.cta);
+  assert.equal(runCli(args).status, 0);
+  assert.equal(JSON.parse(fs.readFileSync(receipt, 'utf8')).ok, true);
+  f.file('edit.txt', f.original.replace('12', '13') + '\n' + f.cta);
+  assert.equal(runCli(args).status, 1);
+  const failed = JSON.parse(fs.readFileSync(receipt, 'utf8'));
+  assert.equal(failed.ok, false);
+  assert.equal(failed.review_required, true);
+  assert.equal(failed.verdict, 'check_wording');
+  assert.deepEqual(failed.keep_mismatches, [1]);
+  assert.deepEqual(failed.quantities_added, ['13']);
+  assert.deepEqual(failed.quantities_missing, ['12']);
+  for (const [list, reason] of [['', 'invalid_keep_file'], ['Missing sentence.', 'keep_not_in_original']]) {
+    f.file('keep.txt', list);
+    assert.equal(runCli(args).status, 1);
+    const invalid = JSON.parse(fs.readFileSync(receipt, 'utf8'));
+    assert.equal(invalid.ok, false);
+    assert.equal(invalid.review_required, true);
+    assert.equal(invalid.reason, reason);
+  }
+});

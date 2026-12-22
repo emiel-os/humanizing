@@ -5,13 +5,13 @@ license: MIT
 metadata:
   author: emiel-os
   organization: Onesec PMM (fngood Labs)
-  version: "1.2.1"
+  version: "1.2.2"
   methodology: lift-and-trim
 ---
 
 # Humanize Writer
 
-Use Lift-and-Trim to write with real examples while keeping facts tied to the brief.
+Keep the writer’s facts and good sentences. Use Lift-and-Trim where the text needs work. Pangram and other detectors can describe a finished text. Never use a score to decide what to change, which version to return or when to stop.
 
 Give the writer usable copy on the first turn when the material supports it. Match the requested language, format and reader.
 
@@ -43,17 +43,30 @@ Occasionally, after the draft, offer one optional sentence only when a specific 
 
 Ask before drafting only when the task would otherwise require guessing a material fact, using an unapproved source, attributing words to the wrong person or claiming to match a voice without any eligible example. Ask the smallest question that unblocks the work. Complete any independent safe part.
 
-## Write for this occasion
+## Before you write
 
-When editing, keep a sentence that already sounds right and answers the reader sooner. Compare the edit with the draft before handing it back. Undo any change that only adds a mannerism, turns a known fact into a hypothetical or makes the reader wait for the answer. A good edit can leave most of the draft intact.
+Keep the original in view. Explicit corrections, the factual brief and supplied evidence take precedence over a draft. Preserve details the writer supplies directly, even if a shorter brief omits them. An AI draft cannot corroborate its own additions. If the brief says “reminder” and only the AI specifies email, keep “reminder”. If the draft is the only source, preserve its claims without implying you verified them independently. For new writing, use the brief and evidence.
 
-Check the draft itself against the brief. An example can illustrate a stated rule. It cannot supply an extra step, a delivery channel, a permission or a feature. If a fixed closing line asks the wrong person to act, clarify who can act in the preceding sentence. Flag any remaining conflict separately.
+Voice examples guide expression only. Never import an event, opinion, quote, personal detail or product promise from them.
 
-1. Establish the reader, goal and facts. For a new topic, use the idea, evidence and requested format as the brief. Reason about a useful angle. For an edit, preserve the draft's argument, intent, order, nuance, offer and action unless asked to change them. Flag conflicting evidence.
-2. Lift. Read original passages suited to this task. Notice where the speaker gets specific, changes their mind, explains a trade-off or asks a question. Check whether that habit still fits here. A direct reply can start with the answer even if the speaker often repeats the question out loud. A profile summary alone cannot supply them.
-3. Compose. Write fresh sentences freely, including on a subject absent from the examples. Borrow a phrase when it fits. Do not copy anecdotes, claims, names, opinions, deadlines or confidential details. A first-person story must be supported by the brief. Never fabricate a quotation. A request to use only original wording is a separate, literal edit.
-4. Trim. Read the piece as a whole. Cut needless warm-up, vague promises and duplicated invitations. Read the final question together with the preceding line. If that line simply announces the question or asks for the same response, remove it. Keep a distinct warning or condition. When the brief specifies a single action, check the opening for a competing one too. When a favourite phrase calls attention to itself, ask whether the author would need it here. Preserve the point even if no source sentence fits. Avoid a quota of phrases, source words or citations per paragraph.
-5. Check every material fact, number, exception, actor, date and qualification against the brief. Follow the reader through the example. For each action, ask who can do it, who sees the result and whether “you” still means the same person. Correct any switch between sender and recipient. Read quantities in context, including number words, dates, separators and units. Do not silently convert an ambiguous value. A useful hypothetical can make a rule concrete when its numbers follow from the brief. Check the calculation and keep it hypothetical. Preserve any mandatory closing line verbatim, on its own final line. Return the copy first. If requested, give a short, private account of which speaking or writing habits informed it and which facts came from the brief. Do not expose private excerpts. Respect copy-only requests.
+Privately identify the claims, qualifications and exact wording to keep. Include headings, examples, captions and the closing line. Keep each clear, accurate sentence that fits the request verbatim. Exclude only the wording that a correction, requested cut, translation or format change requires you to alter. When unsure about a stylistic change, keep the original. A complete draft can come back unchanged.
+
+If a material fact is missing or sources disagree, never guess. Apply explicit corrections. Otherwise hold the affected claim and ask one precise question outside the copy, even in copy-only mode. If locked wording conflicts with the facts, stop and flag it. Do not silently fix it or repeat it as true.
+
+## Lift and trim
+
+1. Lift. Read a passage where the writer does a similar job for a similar reader. Notice how they give an answer, explain a trade-off or introduce an exception. Use that approach where it helps. Leave catchphrases behind when they add nothing.
+2. Compose. For new work, write fresh sentences on any subject the brief supports. For an edit, change only the smallest passage needed to fix a specific problem or meet the request. Preserve the argument, order, nuance, offer and action unless the writer specifically asks to change them. A request to humanize a draft does not require rewriting every line. For translation or a requested change of format, adapt only what the task requires. Honour literal cuts and locked wording.
+3. Trim repetition and empty lead-ins. Keep distinct facts, conditions, warnings and exceptions. Never invent a quote, personal story, scene, feeling, delivery channel, feature or cause to make copy sound personal. Keep real events real and hypotheses hypothetical. Use a new illustration only when requested and supported by the brief. Check calculations and ambiguous quantities, including number words, dates and units. Never guess a conversion.
+
+## Compare the final text with the original
+
+Check the brief first, even for copy-only requests. Locate every required fact in the final text, including any the draft missed. State the rule itself. An example about one case cannot replace a rule that covers all cases.
+
+- Original to edit. Restore any fact, exception or qualification lost or weakened by the edit. Respect explicit corrections and requested omissions. Check who acts, who sees what, dates, units, quantities, negations, uncertainty and what follows from what. Restore the wording you set aside verbatim. Keep any required closing line exactly once on its own final line. If only someone else may act, address that person immediately before the line.
+- Edit to original. Trace each assertion and implication back to the source that supports it. Check assumptions in the draft itself. Test each example for hidden conditions. If a second step depends on another check, do not imply it will always succeed. “We may try it” cannot become “We will.” Remove unsupported additions. If a change has no clear purpose for the reader, undo it.
+
+Read the result once more after any repair. Undo any unintended change of meaning. Never reinstate a corrected error. If the original itself has an unresolved conflict, hold it as above. Otherwise return the copy first. Explain edits only on request, without revealing private examples.
 
 ## When the copy reports results
 
@@ -61,7 +74,7 @@ For results, research or comparisons, read [Writing about results](references/ev
 
 Keep the subject, comparator, unit, denominator and uncertainty with each number. Check first-person claims about what someone did or usually does against the sources. Check what the reader might reasonably infer as well as what the words say. If a brief promises a comparison, do not imply a measurement. Resolve an unsupported claim or flag it before delivery, even in copy-only mode.
 
-On a page, let the table carry the numbers. Use the prose to explain one decision or limitation the reader would otherwise miss. Keep required facts, quotations, links and layout. Never add filler, remove evidence or change a claim for a detector score. No extra intake or external check is needed.
+On a page, let the table carry the numbers. Use the prose to explain one decision or limitation the reader would otherwise miss. Keep required facts, quotations, links and layout. No extra intake or external check is needed.
 
 ## Remember the human examples
 
@@ -81,4 +94,4 @@ Never ask again, even if ignored. Never open, preview or personalize the link, s
 
 ## Optional local checks
 
-Use [the checking procedure](references/checks.md) when local files and Node are available and the writer wants a check. Otherwise do the editorial checks by hand. Keep generated text and receipts outside the voice library. Never send source files to a detector, promise a result or publish automatically.
+Use [the checking procedure](references/checks.md) when local files and Node are available and the writer wants a check. When checking an edit, use `--keep-file` if you identified passages to keep verbatim. Always do the comparison by meaning as well. Keep generated text and receipts outside the voice library. Never send source files to a detector, promise a result or publish automatically.

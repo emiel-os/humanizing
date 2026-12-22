@@ -36,7 +36,9 @@ Save the examples you like in a private project. Next time, just ask for Humaniz
 
 **Pick examples that fit the job.** For a support email, the skill looks at replies you’ve actually sent. It can borrow a turn of phrase or the order you explain things in. Then it writes a new reply from the facts in your brief and cuts what gets in the way.
 
-In one test, a bookshop had to move a reading. Would emailing the new date cost another 70 credits? The draft had the answer. The edit cut the opening sentence from 21 words to seven and moved the dates further down.
+**Keep what already works.** Humanize Writer asks your AI to leave good sentences alone and compare the edit with your original. If the draft says “We may try it in August”, the edit can’t promise an August launch. A detector score is never a reason to change a line. Review the result before you send it.
+
+In a test of v1.2.1, a bookshop had to move a reading. Would sending the new date cost another 70 credits? The draft had the answer. The edit cut the opening sentence from 21 words to seven and moved the dates further down.
 
 > **AI draft** “No, you won’t spend another 70 credits to let readers know the reading has moved from 6 May to 13 May.”
 >
@@ -55,7 +57,7 @@ The language, publisher and purpose all varied. We can’t say which explains th
 
 ### 12 drafts, before and after.
 
-GPT 6.3 Astra wrote six drafts in English and six in Dutch. We tried emails, LinkedIn posts, help articles, product pages, support replies, a release note and a newsletter. We asked the same model to edit each draft with Humanize Writer v1.2.1, the version you can download here.
+GPT 6.3 Astra wrote six drafts in English and six in Dutch. We tried emails, LinkedIn posts, help articles, product pages, support replies, a release note and a newsletter. We asked the same model to edit each draft with Humanize Writer v1.2.1. The scores below apply to those exact edits. We haven’t scored v1.2.2 in Pangram.
 
 **On 10 of 12 texts, the edit scored higher than the draft in Pangram 4.1. Six edits reached 100% Human Written. The bookshop reply and the drawing comparison stayed at 0%.**
 
@@ -76,7 +78,7 @@ AI wrote both versions. Each percentage shows the share of the text Pangram labe
 | [Class transfer support reply · NL](research/writing-nl09.md) | 0% | 100% |
 | [Course feedback newsletter · NL](research/writing-nl11.md) | 17% | 100% |
 
-The earlier skill reached 100% on eight of these drafts and the prototype on nine. The release reached it on six. Before release, we added instructions to keep good sentences and check claims against the brief. We can’t tell from one run per draft whether that explains the difference.
+The earlier skill reached 100% on eight of these drafts and the prototype on nine. Version 1.2.1 reached it on six. Before that release, we added instructions to keep good sentences and check claims against the brief. We can’t tell from one run per draft whether that explains the difference.
 
 [Compare all 48 texts](research/languages.md) · [Download the scores](research/languages.csv) · [Test history](research/iterations.md)
 
@@ -142,7 +144,8 @@ node skills/humanize-writer/bin/human-span-check.cjs check \
 ```
 
 - A fixed call to action goes on its own final line in both versions. Save that line in the CTA file. Leave out `--cta-file` if you have no fixed ending.
-- `--brief` compares quantities with the original. Check additions and omissions, including repetitions. The report always requires an editorial review. A successful command means the comparison ran without quantity changes. Read the two texts side by side to check attribution, dates, scope and meaning. Even a score assigned to the wrong product can contain exactly the right numbers.
+- `--brief` compares quantities with the original. Check additions and omissions, including repetitions. The report always requires an editorial review. A successful command means the checker found no differences in the quantities it recognises or in any passages you protected. Read the two texts side by side to check attribution, dates, scope and meaning. Even a score assigned to the wrong product can contain exactly the right numbers.
+- With `--brief`, add `--keep-file ../keep.txt` to protect wording. Put one exact sentence or heading from the original on each line. The checker counts exact text matches in both versions and flags any difference in count. Read the surrounding words too. “Eligibility” still matches “Eligibility exceptions”.
 - `literal_check` shows wording shared with the voice samples, paragraph by paragraph. A low overlap can be appropriate when the author is covering a new subject. For a close cut of a human text, use `check --strict --draft ../edit.txt --source ../human-original.txt`. Point the source at the actual human passage you are trimming. Leave the AI draft out of the source set. The original `check` and `audit` commands remain available.
 
 The checker recognises common digits, suffixes and some English and Dutch number words. It cannot check every unit or infer how a phrase sounds. Run `npm test` to test or `npm run bundle` to rebuild the ZIP.

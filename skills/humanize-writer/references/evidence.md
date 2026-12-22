@@ -18,11 +18,11 @@ If two things changed together, say which two. If a reader could mistake an illu
 
 **English.** Our team sent a shorter reminder on Monday instead of Friday. Previously 9 of 20 people replied. In the trial 12 of 20 replied. A draft says the shorter subject line worked.
 
-> We got three more replies this time, 12 out of 20. We also sent the reminder on Monday instead of Friday. If we want to know whether the shorter email helped, we’ll need to keep the day the same.
+> We got 12 replies out of 20 this time, up from 9 out of 20. We shortened the reminder and sent it on Monday instead of Friday. To find out whether the shorter reminder helped, we’d need to compare both versions on the same day.
 
 **Nederlands.** Een projectleider kan twee plattegronden naast elkaar laten zien. De klant kan alleen op de nieuwste plattegrond een opmerking plaatsen. De opdracht zegt niets over afstanden meten.
 
-> Kun je straks nog langs de eettafel naar de tuin? Vergelijk de twee plattegronden naast elkaar. Lijkt de doorgang je te smal? Alleen op de nieuwe tekening kun je daar een opmerking bij zetten.
+> Je projectleider kan de twee plattegronden naast elkaar laten zien. Wil je iets opmerken over een verschil dat je ziet? Dat kan alleen op de nieuwste plattegrond.
 
 These examples show a decision and its limits. Never add them to a voice bank or reproduce their wording by default.
 

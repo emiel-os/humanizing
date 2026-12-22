@@ -858,9 +858,9 @@ function runCheck(opts, deps = {}) {
     exitCode: 1, output: { ok: false, mode: 'check', verdict: 'error', reason, message },
   });
   const excludeRealPaths = new Set();
-  for (const file of [opts.draft, opts.brief, opts.ctaFile].filter(Boolean)) {
+  for (const file of [opts.draft, opts.brief, opts.ctaFile, opts.keepFile].filter(Boolean)) {
     const real = safeRealpath(path.resolve(file));
-    if (excludeRealPaths.has(real)) return error('duplicate_input', 'Use separate files for the brief, draft and CTA.');
+    if (excludeRealPaths.has(real)) return error('duplicate_input', 'Use separate files for the brief, draft, CTA and protected wording.');
     excludeRealPaths.add(real);
   }
   if (opts.receipt && excludeRealPaths.has(safeRealpath(path.resolve(opts.receipt)))) {
@@ -933,6 +933,32 @@ function runCheck(opts, deps = {}) {
     output.literal_check = evaluated;
   } else {
     Object.assign(output, evaluated);
+  }
+
+  if (opts.keepFile) {
+    const keep = extractCheckInput(opts.keepFile, true);
+    const invalid = (reason, message) => Object.assign(output, error(reason, message).output, { review_required: true });
+    if (!keep.ok || !keep.text) {
+      invalid('invalid_keep_file', 'Supply a nonempty plain text file with one passage per line.');
+    } else {
+      const passages = [...new Set(keep.text.split(/\r?\n/).map(line => line.trim()).filter(Boolean))];
+      output.protected_passages = passages.length;
+      output.keep_mismatches = [];
+      for (const [i, passage] of passages.entries()) {
+        const expected = brief.text.split(passage).length - 1;
+        if (!expected) {
+          invalid('keep_not_in_original', `Protected passage ${i + 1} is absent from the original.`);
+          break;
+        }
+        if (extracted.text.split(passage).length - 1 !== expected) output.keep_mismatches.push(i + 1);
+      }
+      if (output.keep_mismatches.length && output.verdict !== 'error') {
+        output.ok = false;
+        output.review_required = true;
+        output.verdict = 'check_wording';
+        output.reason = 'keep_mismatch';
+      }
+    }
   }
 
   if (opts.receipt) {
@@ -1138,6 +1164,12 @@ function parseArgs(argv) {
     if (a === '--draft' || a === '--file') { opts.draft = needValue(a, i); i++; }
     else if (a === '--brief') { opts.brief = needValue(a, i); i++; }
     else if (a === '--cta-file') { opts.ctaFile = needValue(a, i); i++; }
+    else if (a === '--keep-file') {
+      if (opts.keepFile) throw new Error('Supply only one --keep-file.');
+      opts.keepFile = needValue(a, i);
+      if (!opts.keepFile.trim()) throw new Error('--keep-file requires a nonempty path.');
+      i++;
+    }
     else if (a === '--drafts-dir') { opts.draftsDir = needValue(a, i); i++; }
     else if (a === '--stdin') opts.stdin = true;
     else if (a === '--raw') opts.raw = true;
@@ -1179,6 +1211,9 @@ function parseArgs(argv) {
     else throw new Error(`Unknown flag: ${a}`);
   }
 
+  if (opts.keepFile && (command !== 'check' || !opts.brief)) {
+    throw new Error('--keep-file requires check with --brief.');
+  }
   if (command === 'audit' && (opts.brief || opts.ctaFile)) {
     throw new Error('--brief and --cta-file apply to check only.');
   }
@@ -1215,6 +1250,7 @@ function usageText() {
     '',
     'Options:',
     '  --brief <path>             Check an edit against the original. Strict overlap is diagnostic. Review every paragraph.',
+    '  --keep-file <path>         Check exact passages from --brief, one per line, including occurrence counts.',
     '  --cta-file <path>          Check and exclude one fixed final CTA line (check only).',
     '  --draft <path>             Draft or copy file to check (alias: --file)',
     '  --drafts-dir <dir>         Directory of copy files to audit (audit subcommand)',
