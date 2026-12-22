@@ -59,7 +59,7 @@ Only you can replace the excerpt. If you do, your client loses access to the old
 
 Check the timestamp on the original recording.
 
-## Current · Unscored
+## Current · 100% Human
 
 Where to find a client’s comment at 00:45
 

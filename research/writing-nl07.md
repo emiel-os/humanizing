@@ -46,7 +46,7 @@ Alleen projectleiders kunnen de tekeningen zo delen. De link verloopt na vijf da
 
 Bekijk de twee versies naast elkaar.
 
-## Next · Unscored
+## Next · 100% Human
 
 Kun je nog langs de eettafel de tuin in?
 
@@ -64,7 +64,7 @@ Alleen projectleiders kunnen de tekeningen zo delen. De link vervalt na vijf dag
 
 Bekijk de twee versies naast elkaar.
 
-## Current · Unscored
+## Current · 0% Human
 
 Wat is er veranderd aan de tekening?
 

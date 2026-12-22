@@ -55,7 +55,7 @@ A fresh invitation would cost one credit per person, so inviting all 70 people a
 
 Check the recipient count before you send the correction.
 
-## Current · Unscored
+## Current · 0% Human
 
 No, you won’t spend another 70 credits. The event owner can send one date correction per event free of charge. That covers letting people know the reading has moved from 6 to 13 May.
 

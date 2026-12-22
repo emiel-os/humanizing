@@ -65,7 +65,7 @@ Guest links are only included on the Team and Studio plans.
 
 Choose the revision you want to share.
 
-## Current · Unscored
+## Current · 100% Human
 
 One guest link for one revision of your floor plan
 

@@ -65,7 +65,7 @@ On Friday we could then compare the percentage of people in each group who booke
 
 Would you run that test in August?
 
-## Current · Unscored
+## Current · 29% Human
 
 Subject: Did the Wednesday reminder help fill repair slots?
 

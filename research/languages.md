@@ -6,22 +6,22 @@ We gave GPT 6.3 Astra six English briefs and six Dutch ones. It wrote emails, Li
 
 Early edits used the writer’s examples. Next, we asked the AI to find examples that fit the situation. The current skill also checks for claims the brief can’t support and leaves good sentences alone.
 
-AI wrote every version. The numbers show the share Pangram 4.1 labelled human. ★ marks Claude Opus 5.6’s blind pick. “Read” links to a version we haven’t scored. Open any row for the fictional brief, an editing note and the four complete texts.
+AI wrote every version. The numbers show the share Pangram 4.1 labelled human. ★ marks Claude Opus 5.6’s blind pick. Open any row for the fictional brief, an editing note and the four complete texts.
 
 | Text · language | Draft | Early | Next | Current |
 | --- | ---: | ---: | ---: | ---: |
-| [Bookshop support reply · EN](writing-en01.md) | 0% | 0% ★ | 100% | [Read](writing-en01.md#current--unscored) |
-| [Onboarding LinkedIn post · EN](writing-en02.md) | 0% ★ | 100% | 76% | [Read](writing-en02.md#current--unscored) |
-| [Recording help article · EN](writing-en03.md) | 10% ★ | 33% | 100% | [Read](writing-en03.md#current--unscored) |
-| [Floor plan product page · EN](writing-en04.md) | 11% ★ | 100% | 99% | [Read](writing-en04.md#current--unscored) |
-| [Repair café email · EN](writing-en05.md) | 0% | 30% | 100% | [Read](writing-en05.md#current--unscored) ★ |
-| [Chapter release note · EN](writing-en06.md) | 0% ★ | 100% | 100% | [Read](writing-en06.md#current--unscored) |
-| [Bike repair email · NL](writing-nl01.md) | 0% | 75% | [Read](writing-nl01.md#next--unscored) | [Read](writing-nl01.md#current--unscored) ★ |
-| [Podcast LinkedIn post · NL](writing-nl03.md) | 0% ★ | 100% | [Read](writing-nl03.md#next--unscored) | [Read](writing-nl03.md#current--unscored) |
-| [CSV import help article · NL](writing-nl05.md) | 14% ★ | 100% | [Read](writing-nl05.md#next--unscored) | [Read](writing-nl05.md#current--unscored) |
-| [Drawing comparison product page · NL](writing-nl07.md) | 0% ★ | 100% | [Read](writing-nl07.md#next--unscored) | [Read](writing-nl07.md#current--unscored) |
-| [Class transfer support reply · NL](writing-nl09.md) | 0% | 100% | [Read](writing-nl09.md#next--unscored) | [Read](writing-nl09.md#current--unscored) ★ |
-| [Course feedback newsletter · NL](writing-nl11.md) | 17% | 100% | [Read](writing-nl11.md#next--unscored) | [Read](writing-nl11.md#current--unscored) ★ |
+| [Bookshop support reply · EN](writing-en01.md) | 0% | 0% ★ | 100% | 0% |
+| [Onboarding LinkedIn post · EN](writing-en02.md) | 0% ★ | 100% | 76% | 68% |
+| [Recording help article · EN](writing-en03.md) | 10% ★ | 33% | 100% | 100% |
+| [Floor plan product page · EN](writing-en04.md) | 11% ★ | 100% | 99% | 100% |
+| [Repair café email · EN](writing-en05.md) | 0% | 30% | 100% | 29% ★ |
+| [Chapter release note · EN](writing-en06.md) | 0% ★ | 100% | 100% | 50% |
+| [Bike repair email · NL](writing-nl01.md) | 0% | 75% | 83% | 100% ★ |
+| [Podcast LinkedIn post · NL](writing-nl03.md) | 0% ★ | 100% | 100% | 100% |
+| [CSV import help article · NL](writing-nl05.md) | 14% ★ | 100% | 100% | 42% |
+| [Drawing comparison product page · NL](writing-nl07.md) | 0% ★ | 100% | 100% | 0% |
+| [Class transfer support reply · NL](writing-nl09.md) | 0% | 100% | 100% | 100% ★ |
+| [Course feedback newsletter · NL](writing-nl11.md) | 17% | 100% | 100% | 100% ★ |
 
 [All 48 records and text hashes](languages.csv) · [The 2,000 openings](#what-we-counted) · [Earlier tests](iterations.md)
 
@@ -48,7 +48,7 @@ The rest of the reply matters. Only the owner can send the free correction. An e
 
 The [recording guide](writing-en03.md) went from 10% in the draft to 100% in the candidate. A possible future comment became something a client had already done. That’s a reason to keep the “if”, regardless of the score.
 
-We asked Claude Opus 5.6 which version it would send. It saw the brief and four shuffled texts, with the scores and version names hidden. It chose the draft seven times, the early edit once and the current edit four times.
+Pangram labelled 6 of the 12 current edits 100% Human Written. Which would you send? We gave Claude Opus 5.6 the briefs and shuffled texts without scores or version names. It chose seven drafts, one early edit and four current edits.
 
 That’s one AI editor making a forced choice for each brief, even when the pick still needed work. It judged accuracy and instructions first, followed by usefulness and naturalness. It had no access to the private examples. [See the order, picks and editing notes](four-way-reading.csv).
 
@@ -58,9 +58,11 @@ There’s still editing to do. The [bookshop reply](writing-en01.md) now says �
 
 ## How to read the numbers
 
-We have Pangram 4.1 results for 30 of the 48 texts. Each measured text went through once. We reused 12 Dutch scans from 21 December (Draft and Early) and 18 English scans from 22 December (Draft, Early and Next). The detector also showed ranges of 80–100% AI on the first recording guide and 80–90% AI on the first CSV guide. Each CSV row contains a SHA-256 of the UTF-8 text with no final newline.
+We ran each of the 48 texts through Pangram 4.1 once. We reused 12 Dutch scans from 21 December (Draft and Early) and 18 English scans from 22 December (Draft, Early and Next). We then scanned the six Dutch candidate edits and all twelve current edits in shuffled order. We used the same saved texts for the blind read. Where Pangram showed a range as well as a point estimate, the CSV records it in the notice column.
 
-One writer, one model and one set of edits make this a development test. The model wrote all versions, even those labelled 100% Human Written. We haven’t measured how often an author recognises their own voice.
+Pangram labelled none of the 12 drafts, eight early edits, nine candidate edits and six current edits 100% Human Written. For the current skill that breaks down to two of six English texts and four of six Dutch ones. We used different topics in each language, so this tells us little about language performance. The latest edit of the bookshop reply scored 0%, even though the previous candidate scored 100%. Each CSV row contains a SHA-256 of the UTF-8 text with no final newline.
+
+One writer, one model and one set of edits make this a development test. The model wrote all versions, including those labelled 100% Human Written. We haven’t measured how often an author recognises their own voice.
 
 ## What we counted
 

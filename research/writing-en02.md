@@ -57,7 +57,7 @@ So in June we're leaving the example project out. We'll pick half the new compan
 
 What would you have tried first?
 
-## Current · Unscored
+## Current · 68% Human
 
 I’d love to know how much of a difference a 15-minute walkthrough actually made to our onboarding.
 

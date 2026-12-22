@@ -61,7 +61,7 @@ If your client owns the project, ask them to restore the chapter. Only the proje
 
 Check the chapter order in your draft.
 
-## Current · Unscored
+## Current · 50% Human
 
 Restore a chapter and its comments
 

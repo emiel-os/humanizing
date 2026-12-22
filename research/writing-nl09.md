@@ -44,7 +44,7 @@ Je krijgt als docent geen automatische mail als de vijf zijn overgezet. De behee
 
 Kun je de cursusbeheerder vragen dit voor je te doen?
 
-## Next · Unscored
+## Next · 100% Human
 
 Hoi,
 
@@ -62,7 +62,7 @@ Je krijgt als docent geen automatische mail als de leerlingen zijn overgezet. De
 
 Kun je de cursusbeheerder vragen dit voor je te doen?
 
-## Current · Unscored
+## Current · 100% Human
 
 Hoi,
 

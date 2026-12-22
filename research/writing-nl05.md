@@ -48,7 +48,7 @@ Ben je zelf de beheerder?
 
 Controleer het aantal artikelen voor je bevestigt.
 
-## Next · Unscored
+## Next · 100% Human
 
 Hoeveel artikelen mag je in één CSV-bestand zetten?
 
@@ -66,7 +66,7 @@ Pas als de beheerder de import van een bestand bevestigt, verandert de voorraad 
 
 Controleer het aantal artikelen voor je bevestigt.
 
-## Current · Unscored
+## Current · 42% Human
 
 Hoe verdeel je 43 artikelen over twee CSV-bestanden?
 

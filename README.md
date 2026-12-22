@@ -59,24 +59,24 @@ We gave GPT 6.3 Astra six English briefs and six Dutch ones. It wrote emails, Li
 
 Early edits used the writer’s examples. Next, we asked the AI to find examples that fit the situation. The current skill also checks for claims the brief can’t support and leaves good sentences alone.
 
-AI wrote every version. The numbers show the share Pangram 4.1 labelled human. ★ marks Claude Opus 5.6’s blind pick. “Read” links to a version we haven’t scored. Open a row to read the brief and all four versions.
+AI wrote every version. The numbers show the share Pangram 4.1 labelled human. ★ marks Claude Opus 5.6’s blind pick. Open a row to read the brief and all four versions.
 
 | Text · language | Draft | Early | Next | Current |
 | --- | ---: | ---: | ---: | ---: |
-| [Bookshop support reply · EN](research/writing-en01.md) | 0% | 0% ★ | 100% | [Read](research/writing-en01.md#current--unscored) |
-| [Onboarding LinkedIn post · EN](research/writing-en02.md) | 0% ★ | 100% | 76% | [Read](research/writing-en02.md#current--unscored) |
-| [Recording help article · EN](research/writing-en03.md) | 10% ★ | 33% | 100% | [Read](research/writing-en03.md#current--unscored) |
-| [Floor plan product page · EN](research/writing-en04.md) | 11% ★ | 100% | 99% | [Read](research/writing-en04.md#current--unscored) |
-| [Repair café email · EN](research/writing-en05.md) | 0% | 30% | 100% | [Read](research/writing-en05.md#current--unscored) ★ |
-| [Chapter release note · EN](research/writing-en06.md) | 0% ★ | 100% | 100% | [Read](research/writing-en06.md#current--unscored) |
-| [Bike repair email · NL](research/writing-nl01.md) | 0% | 75% | [Read](research/writing-nl01.md#next--unscored) | [Read](research/writing-nl01.md#current--unscored) ★ |
-| [Podcast LinkedIn post · NL](research/writing-nl03.md) | 0% ★ | 100% | [Read](research/writing-nl03.md#next--unscored) | [Read](research/writing-nl03.md#current--unscored) |
-| [CSV import help article · NL](research/writing-nl05.md) | 14% ★ | 100% | [Read](research/writing-nl05.md#next--unscored) | [Read](research/writing-nl05.md#current--unscored) |
-| [Drawing comparison product page · NL](research/writing-nl07.md) | 0% ★ | 100% | [Read](research/writing-nl07.md#next--unscored) | [Read](research/writing-nl07.md#current--unscored) |
-| [Class transfer support reply · NL](research/writing-nl09.md) | 0% | 100% | [Read](research/writing-nl09.md#next--unscored) | [Read](research/writing-nl09.md#current--unscored) ★ |
-| [Course feedback newsletter · NL](research/writing-nl11.md) | 17% | 100% | [Read](research/writing-nl11.md#next--unscored) | [Read](research/writing-nl11.md#current--unscored) ★ |
+| [Bookshop support reply · EN](research/writing-en01.md) | 0% | 0% ★ | 100% | 0% |
+| [Onboarding LinkedIn post · EN](research/writing-en02.md) | 0% ★ | 100% | 76% | 68% |
+| [Recording help article · EN](research/writing-en03.md) | 10% ★ | 33% | 100% | 100% |
+| [Floor plan product page · EN](research/writing-en04.md) | 11% ★ | 100% | 99% | 100% |
+| [Repair café email · EN](research/writing-en05.md) | 0% | 30% | 100% | 29% ★ |
+| [Chapter release note · EN](research/writing-en06.md) | 0% ★ | 100% | 100% | 50% |
+| [Bike repair email · NL](research/writing-nl01.md) | 0% | 75% | 83% | 100% ★ |
+| [Podcast LinkedIn post · NL](research/writing-nl03.md) | 0% ★ | 100% | 100% | 100% |
+| [CSV import help article · NL](research/writing-nl05.md) | 14% ★ | 100% | 100% | 42% |
+| [Drawing comparison product page · NL](research/writing-nl07.md) | 0% ★ | 100% | 100% | 0% |
+| [Class transfer support reply · NL](research/writing-nl09.md) | 0% | 100% | 100% | 100% ★ |
+| [Course feedback newsletter · NL](research/writing-nl11.md) | 17% | 100% | 100% | 100% ★ |
 
-We asked Claude Opus 5.6 which version it would send. It saw the brief and four shuffled texts, with the scores and version names hidden. It chose the draft seven times, the early edit once and the current edit four times.
+Pangram labelled 6 of the 12 current edits 100% Human Written. Which would you send? We gave Claude Opus 5.6 the briefs and shuffled texts without scores or version names. It chose seven drafts, one early edit and four current edits.
 
 [Read the research notes](research/languages.md) · [Download the data](research/languages.csv) · [Explore earlier rounds](research/iterations.md)
 

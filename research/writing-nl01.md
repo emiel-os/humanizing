@@ -52,7 +52,7 @@ Ik heb dit in alle abonnementen gezet.
 
 Wat zou jij je klant vooraf willen laten zien?
 
-## Next · Unscored
+## Next · 83% Human
 
 Onderwerp: Vanaf dinsdag kun je je klant een prijsopgave mailen
 
@@ -76,7 +76,7 @@ Dit zit in alle abonnementen.
 
 Wat zou jij je klant vooraf willen laten zien?
 
-## Current · Unscored
+## Current · 100% Human
 
 Onderwerp: Vanaf dinsdag kun je bij een reparatie een prijsopgave mailen
 

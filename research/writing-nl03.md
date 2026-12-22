@@ -40,7 +40,7 @@ Zeven dagen na het versturen vervalt de link. Al na een middag klaar met overleg
 
 Wat laat jij een gast vooraf horen?
 
-## Next · Unscored
+## Next · 100% Human
 
 Je gast wil nog even horen wat je van dat verhaal over die eerste werkdag hebt gemaakt.
 
@@ -60,7 +60,7 @@ De reacties blijven gewoon staan. Wel zo handig als je straks weer verdergaat me
 
 Wat laat jij een gast vooraf horen?
 
-## Current · Unscored
+## Current · 100% Human
 
 Stel, je hebt een uur zitten kletsen met je gast. Het verhaal over die eerste werkdag heb je teruggebracht tot twee minuten.
 

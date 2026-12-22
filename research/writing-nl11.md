@@ -44,7 +44,7 @@ De gemiddelde scores krijg je pas te zien bij minimaal vier reacties. Heb je maa
 
 Welke vraag stel jij na de laatste les?
 
-## Next · Unscored
+## Next · 100% Human
 
 Op donderdag je laatste les. Wanneer stuur je de evaluatie?
 
@@ -64,7 +64,7 @@ Heb je drie mensen in je training en vullen ze alle drie de evaluatie in? Dan zi
 
 Welke vraag stel jij na de laatste les?
 
-## Current · Unscored
+## Current · 100% Human
 
 Wanneer stuur je de evaluatie na je laatste les?
 
