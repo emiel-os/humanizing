@@ -1,0 +1,37 @@
+Onesec PMM · Free v1
+Humanize-Writer Skill -
+make your AI sound like you,
+or anyone else for that matter.
+Give your AI a collection of emails, posts and call transcripts. It can write about a completely new subject the way you or your team would explain it.
+100% Human Written
+9 of 12 edits in our 21 December test · Pangram 4.1
+Get Humanize Writer
+Choose the AI app you already use.
+Try it on your next text
+“Can you give this post another go with Humanize Writer? I’m quite happy with what it says. I just don’t think I’ve ever explained it like that. I’ve added some emails and the transcript of a demo I did. Can you use my side of those conversations and keep the facts as they are?”
+I’d keep the examples you like in a private project with your voice profile. Next time you can just ask your AI to use them again.
+Which would you send?
+What use is a LinkedIn post of mine to a photographer trying to upload 32 photos? I had AI write the help article. Then I gave it Humanize Writer, a few lines from the post and some things I’d dictated about marketing.
+First draft
+“You can upload up to 15 photos at a time. If you have 32 photos for a client, you can keep them all in one album by uploading them in three batches.”
+With my examples and the skill
+“You can add up to 15 photos in one upload. So how many albums do you actually need for 32 photos? One. You can do multiple uploads to the same album. For these 32 photos you’ll need three.”
+My pick
+I’d send the longer one.
+Which is quite funny considering I called the method Lift-and-Trim. Have another look at the question halfway through. How many albums do I actually need? That’s the bit I recognise from the way I talk things through. That’s what I mean by ‘lift’. As for the trim bit, try giving a shorter answer than ‘One’.
+How did I get to nine?
+I basically wrote the LinkedIn post announcing this skill three times. Or well, I had three different models write it for me. On 15 December, after two rounds of edits, all three got 100% Human Written in Pangram 4.1. Which is quite nice if all you ever want to write is that one LinkedIn post. So the next day I tried eight different briefs.
+On 21 December I tried twelve. Here’s how much of each full text Pangram labelled human in three of those tests.
+Text
+What I’d keep or change
+Before → After
+Photo guide
+I’ve uploaded 15 photos. Now what? I’d keep the question about the albums.
+29% → 100%
+Design tool
+Apparently I can see how much room I’ve got left to walk past my dining table. Where do I click to get that in centimetres?
+0% → 100%
+Glossary page
+“You can send them the same link.” I’d said the client could open it. Can their editor open it as well?
+0% → 3%
+I’d change the second one. All I’d put in the brief was that you could compare two drawings side by side. It got exactly the same score as the photo guide. GPT 6.3 Astra wrote all twelve pieces, six in Dutch and six in English, then edited them once with my examples and Humanize Writer. Pangram marked nine of the edits and none of the originals as 100% Human Written.

@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: emiel-os
   organization: Onesec PMM (fngood Labs)
-  version: "1.1.0"
+  version: "1.2.0"
   methodology: lift-and-trim
 ---
 
@@ -42,6 +42,14 @@ Ask before drafting only when the task would otherwise require guessing a materi
 3. Compose. Write fresh sentences freely, including on a subject absent from the examples. Borrow a phrase when it fits. Do not copy anecdotes, claims, names, opinions, deadlines or confidential details. A first-person story must be supported by the brief. Never fabricate a quotation. A request to use only original wording is a separate, literal edit.
 4. Trim. Read the piece as a whole. Cut needless warm-up, vague promises and duplicated invitations. Read the final question together with the preceding line. If that line simply announces the question or asks for the same response, remove it. Keep a distinct warning or condition. When the brief specifies a single action, check the opening for a competing one too. When a favourite phrase calls attention to itself, ask whether the author would need it here. Preserve the point even if no source sentence fits. Avoid a quota of phrases, source words or citations per paragraph.
 5. Check every material fact, number, exception, actor, date and qualification against the brief. Follow the reader through the example. For each action, ask who can do it, who sees the result and whether “you” still means the same person. Correct any switch between sender and recipient. A useful hypothetical can make a rule concrete when its numbers follow from the brief. Check the calculation and keep it hypothetical. Preserve any mandatory closing line verbatim, on its own final line. Return the copy first. If requested, give a short, private account of which speaking or writing habits informed it and which facts came from the brief. Do not expose private excerpts. Respect copy-only requests.
+
+## When the copy reports results
+
+For results, research or comparisons, read [Writing about results](references/evidence.md). Find a passage where the author explains a comparable choice. Look for the same kind of explanation, even on a different subject. A debate, a product page and a table can call for different ways of explaining the same number. Never mix a general writing corpus into the chosen voice.
+
+Keep the subject, comparator, unit, denominator and uncertainty with each number. Check first-person claims about what someone did or usually does against the sources. Check what the reader might reasonably infer as well as what the words say. If a brief promises a comparison, do not imply a measurement. Resolve an unsupported claim or flag it before delivery, even in copy-only mode.
+
+On a page, let the table carry the numbers. Use the prose to explain one decision or limitation the reader would otherwise miss. Keep required facts, quotations, links and layout. Never add filler, remove evidence or change a claim for a detector score. No extra intake or external check is needed.
 
 ## Remember the human examples
 

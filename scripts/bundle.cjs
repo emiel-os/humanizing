@@ -13,6 +13,7 @@ try {
     'SKILL.md',
     'references/library.md',
     'references/checks.md',
+    'references/evidence.md',
     'references/lift-and-trim-methodology.md',
     'bin/human-span-check.cjs',
     'bin/feedback.cjs',

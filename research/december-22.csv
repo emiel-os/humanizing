@@ -1,0 +1,13 @@
+input,language,model,words_scanned,displayed_result,short_text_notice,rewrite_notice,sha256
+1A,EN,Pangram 4.1,109,100% possibly AI,yes,no,bd5bd45d36af8f93aa16f32e03005e31e71b6203c52918d05802f5eef8adab7a
+1B,EN,Pangram 4.1,131,100% possibly AI,yes,no,884e364f4b5c162ec3174b15c4be20e8571c082034214293f66f4ad69fbe8ca8
+2A,NL,Pangram 4.1,113,100% possibly human,yes,no,90a22aef8dc7af30ef6cae94a8c38e67e383c345c9e1f7cf3981263bf2d710ea
+2B,NL,Pangram 4.1,127,66% Human / 34% AI,yes,no,171ab72fae158345285c2c16c7bdf96631544c2ae8b6f36b20814a7d21e8c630
+3A,EN,Pangram 4.1,109,100% possibly human,yes,no,8ef18369584424be0e0a40a9c325aa1172765cb6b05302efd097b77a4a463677
+3B,EN,Pangram 4.1,137,100% possibly AI,yes,no,63b873223b98794bc41e1376b75d19cb1e8cc39767e1a0a95dbf02d1eb185939
+4A,NL,Pangram 4.1,100,100% possibly AI,yes,no,2ff31b243ca9de034b8d65033c700c5d3ae9855556ad3b6263c4da4db319b3d2
+4B,NL,Pangram 4.1,124,100% possibly AI,yes,no,ffcaa6385d241341781c10f8ec0a6b3fb0a3234e304b14a7a2f88813d5d52a51
+page1,EN,Pangram 4.1,606,87% Human,no,yes,2478387a5a071d157778681cc4349c4d4dbe09a2a7ff46293780e59850916150
+page2,EN,Pangram 4.1,636,69% Human,no,no,0760ef721cbe544f967869c967a2ce30a6e482c424ca083cb6f56ed004f705f3
+page3,EN,Pangram 4.1,626,72% Human,no,no,431eae2e430be79b61f76136573cb4e0aacd1ec67aa135ef41fb43c10bc9842b
+page4,EN,Pangram 4.1,634,69% Human,no,yes,5eb9526c6d7d54bb7bef0fe757d2dad3d32f3d05acbc6553245e9e0888972d76

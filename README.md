@@ -4,7 +4,7 @@
 
 Give your AI posts, support replies, voice notes or transcripts of your team explaining things. Humanize Writer helps you build a private voice bank from real passages. Start with a brief or an AI draft. The AI can work out a new example even if you've never written about the subject before.
 
-**Pangram 4.1 marked 9 of 12 edits as 100% Human Written.** The glossary page scored 3%. [Read all twelve results](research/twelve-edits.md).
+**In our 21 December test, Pangram 4.1 marked 9 of 12 edits as 100% Human Written.** The glossary page scored 3%. On 22 December the highest of four landing page edits scored 87% Human. [See every round, including the short texts that scored worse](research/iterations.md).
 
 <p align="left">
   <a href="https://github.com/emiel-os/humanizing/releases/latest/download/humanize-writer.zip">
@@ -42,6 +42,14 @@ Imagine your product now lets a studio move a class to a different room. Your AI
 
 [Read all three versions of this email](research/05.md). Someone goes for coffee in every one of them.
 
+## Would you publish the one that scored 100%?
+
+A Dutch product page in our test lets you compare two floor plans. The edit says you can see how much room is left to walk past the dining table. Could you click to get that in centimetres? The brief never said so.
+
+We kept the dining table in the example and changed the advice. Describe what the customer can compare. Leave the measuring tool out. The original edit still has its 100% Pangram label in the [test record](research/twelve-edits.md).
+
+Humanize Writer now checks what a reader could infer from a result. It looks for an example of how you explain a similar choice and keeps the numbers with the right test. [See how the skill changed](research/iterations.md).
+
 ## Try it on your next text
 
 Add a few examples you trust to a private project. Decide which passages you want to keep. Use only material you're allowed to share. Leave out confidential details, AI drafts, summaries and other speakers. Choose either your own voice or your team's.
@@ -50,7 +58,11 @@ Add a few examples you trust to a private project. Decide which passages you wan
 
 Already have your examples in a project? Try [the short prompt](research/prompts.md) too.
 
-## Earlier experiment with eight briefs
+## Pangram results
+
+[See the December test log](research/iterations.md) · [Read all twelve results](research/twelve-edits.md) · [Read the scored page text](research/page-text.txt)
+
+### Earlier experiment with eight briefs
 
 GPT 6.3 Astra wrote separate first drafts for eight briefs in Dutch and English. A received the brief alone. B added a short prompt and the writer's examples. C added the skill to B. Each percentage is the share of the entire draft Pangram 4.1 marked Human Written.
 
