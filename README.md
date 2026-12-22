@@ -57,7 +57,7 @@ The language, publisher and purpose all varied. We can’t say which explains th
 
 ### 12 drafts, before and after.
 
-GPT 6.3 Astra wrote six drafts in English and six in Dutch. We tried emails, LinkedIn posts, help articles, product pages, support replies, a release note and a newsletter. We asked the same model to edit each draft with Humanize Writer v1.2.1. The scores below apply to those exact edits. We haven’t scored v1.2.2 in Pangram.
+GPT 6.3 Astra wrote six drafts in English and six in Dutch. We tried emails, LinkedIn posts, help articles, product pages, support replies, a release note and a newsletter. We asked the same model to edit each draft with Humanize Writer v1.2.1. The scores below apply to those exact edits. We later ran the same 12 drafts through v1.2.2. Its six English edits scored between 0% and 10%. In Dutch, three edits reached 100% and the others scored 75%, 17% and 0%.
 
 **On 10 of 12 texts, the edit scored higher than the draft in Pangram 4.1. Six edits reached 100% Human Written. The bookshop reply and the drawing comparison stayed at 0%.**
 
