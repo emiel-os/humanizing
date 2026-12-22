@@ -1,0 +1,47 @@
+README.md
+  s_e8f1b081c36e6b::t_e9ad2ee7df0625 62,66-79
+research/languages.csv
+  s_e8f1b081c36e6b::t_4873cedd677c9a 5,9,13,17,21,25,28-29,32-33,36-37,40-41,44-45,48-49
+research/languages.md
+  s_e8f1b081c36e6b::t_9b00b923ad26d0 9,13-24,51,61,63-65
+research/writing-en01.md
+  s_e8f1b081c36e6b::t_a3f261d25455a0 58
+research/writing-en02.md
+  s_e8f1b081c36e6b::t_ccf4a586cbca2b 60
+research/writing-en03.md
+  s_e8f1b081c36e6b::t_1b445c13d985a1 62
+research/writing-en04.md
+  s_e8f1b081c36e6b::t_a0fd717fdfc752 68
+research/writing-en05.md
+  s_e8f1b081c36e6b::t_d218d17c31208c 68
+research/writing-en06.md
+  s_e8f1b081c36e6b::t_37aaec4473d8ff 64
+research/writing-nl01.md
+  s_e8f1b081c36e6b::t_f0eea97cccd391 55,79
+research/writing-nl03.md
+  s_e8f1b081c36e6b::t_6c8ef6d5026a6d 43,63
+research/writing-nl05.md
+  s_e8f1b081c36e6b::t_95662a1f79fcae 51,69
+research/writing-nl07.md
+  s_e8f1b081c36e6b::t_82826d87fe4906 49,67
+research/writing-nl09.md
+  s_e8f1b081c36e6b::t_5c98a16e7dca7c 47,65
+research/writing-nl11.md
+  s_e8f1b081c36e6b::t_31371707f764c8 47,67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f7058999b63bd5426543f53570ad57edc920f97f",
+  "prompts": {},
+  "sessions": {
+    "s_e8f1b081c36e6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c1d-215f-7571-9f77-04cec7b3c06c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
