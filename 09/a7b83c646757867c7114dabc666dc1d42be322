@@ -1,0 +1,19 @@
+README.md
+  s_07d584c1bb6f23::t_4a84a47df5b048 60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "09a7b83c646757867c7114dabc666dc1d42be322",
+  "prompts": {},
+  "sessions": {
+    "s_07d584c1bb6f23": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "975d18b0-139b-4160-9843-8b76161a43bd",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
