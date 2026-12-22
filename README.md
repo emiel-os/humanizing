@@ -26,6 +26,14 @@ Give your AI posts, support replies, voice notes or transcripts of your team exp
 
 **[Download the free skill ZIP](https://github.com/emiel-os/humanizing/releases/latest/download/humanize-writer.zip)** · [Installation](#installation) · [Pangram results](#pangram-results)
 
+## Can I write in another language?
+
+Yes. Ask for the language you want. If you ask in Dutch for a shorter version of an English email, the email stays in English. If you ask for Dutch, the skill writes in Dutch. It looks for a similar email you actually wrote in that language first.
+
+Only have examples in another language? It can still pick up how you handle a problem. Say you usually tell a customer whether they’ll be charged before explaining why. That decision travels better than a literal translation of your favourite expression.
+
+We tested English and Dutch. In our [six new English tests](research/languages.md), Pangram marked four candidate edits as 100% Human Written. A blind AI reviewer preferred all six first drafts. We added an instruction to keep a good line and edited all twelve English and Dutch drafts again. Those final edits have no Pangram score and weren’t part of the blind review.
+
 ## How Lift-and-Trim works
 
 Imagine your product now lets a studio move a class to a different room. Your AI gets the product facts from the brief. It gets ideas about how to explain them from examples of how you or your team write and talk.

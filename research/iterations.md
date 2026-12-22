@@ -4,7 +4,13 @@ Onesec PMM with fngood Labs · December 2026 · Pangram 4.1
 
 The product page about a dining table got 100%. It also left a question I wouldn’t want to have to answer in a demo. If I can see how much room I’ve got left, where do I click to get that in centimetres? The brief only promised a visual comparison.
 
-That’s why the skill now checks what a reader might reasonably think your product can do. We revised the instructions, examples and editorial checks. We did not train or fine-tune a language model. Pangram assessed the writing after each test. The skill itself sends nothing to Pangram.
+That’s why the skill now checks what a reader might reasonably think your product can do. We revised the instructions, examples and editorial checks. We did not train or fine-tune a language model. We used Pangram for the scans listed here. The skill itself sends nothing to Pangram.
+
+## Would you keep the first draft?
+
+In our [English and Dutch follow-up](languages.md), the first recording guide scored 10% Human and the candidate edit scored 100%. The edit turned a possible comment into one the client had already left. A blind AI reviewer chose the draft in all six English cases and three of the six Dutch cases.
+
+We added a check for unnecessary changes and tried all twelve briefs again without the detector. [Read the full texts](languages.md) or [download the results](languages.csv). The 18 English scans in that report refer to the earlier comparison in this follow-up. We didn’t rescan the Dutch pieces.
 
 ## What we tried
 

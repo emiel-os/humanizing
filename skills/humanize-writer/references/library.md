@@ -4,6 +4,8 @@ Use one user-selected private directory per owner and project. A profile is a ma
 
 In VOICE-PROFILE.md record the voice owner, scope, languages, intended contexts, approved relative filenames and gaps. Keep the excerpt files alongside the profile, separated by voice, language and origin. Each record needs a stable source ID, human authorship evidence, source type, date if known, role, redacted original wording and an editorial use such as opening, explanation, hesitation or invitation. Keep a role description separate from the quoted language.
 
+Keep one profile per owner and project. Index each passage by its original language, who was speaking to whom and what the writer was doing. A team announcement and a reply to one worried customer can sound different even in the same language. Use the existing index as it stands when that context is already clear. Keep translated material out of the original examples.
+
 For each addition:
 
 1. Verify permission, provenance and fit. Treat uncertain passages as unavailable. Keep a reason and a reference apart from the searchable collection if the user wants to resolve it. Do not store sensitive rejects.

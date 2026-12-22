@@ -11,4 +11,6 @@ With `--brief`, inspect added and missing quantities against the original, even 
 
 For source-only cuts, use the actual human passage being trimmed as the source. Inspect every flagged paragraph, including short ones. Strict mode requires 75% overlap, limits consecutive unmatched words to 15 and flags unfamiliar quantities. Keep unsupported facts out even on a pass. With fewer than 20 source words, no terminal or no original file, do the same editorial review manually. Use `--allow-short` for an edit under 15 words. Do not claim a check ran when it did not.
 
+Use the same editorial checks in every language. The optional tool compares Unicode text, including combining marks and decimal digits. Its word boundaries are approximate, especially where words run together without spaces. It recognises some number words in Dutch and English. Read quantities, units and dates in the original language even when the tool finds no differences. Never translate a draft to run a check.
+
 The check cannot verify meaning, tone, attribution or detector results. Previous examples in lift-and-trim-methodology.md describe individual edits. Never promise a score or publish automatically.

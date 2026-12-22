@@ -1,0 +1,13 @@
+case,K,M,T,opus_pick,version_picked
+EN01,First draft,Candidate,Previous skill,K,First draft
+EN02,Previous skill,Candidate,First draft,T,First draft
+EN03,Previous skill,First draft,Candidate,M,First draft
+EN04,First draft,Previous skill,Candidate,K,First draft
+EN05,Candidate,Previous skill,First draft,T,First draft
+EN06,First draft,Candidate,Previous skill,K,First draft
+NL01,First draft,Candidate,,M,Candidate
+NL03,Candidate,First draft,,M,First draft
+NL05,Candidate,First draft,,M,First draft
+NL07,Candidate,First draft,,M,First draft
+NL09,First draft,Candidate,,M,Candidate
+NL11,First draft,Candidate,,M,Candidate

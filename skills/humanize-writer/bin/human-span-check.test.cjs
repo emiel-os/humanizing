@@ -631,8 +631,15 @@ test('sources-dir automatically skips README.md, VOICE-PROFILE.md, and profile.j
   }
 });
 
+test('canonical equivalents compare equally without shifting the original offsets', () => {
+  const decomposed = 'cafe\u0301, ideee\u0308n voor de soire\u0301e';
+  const tokens = span.tokenizeWithOffsets(decomposed);
+  assert.deepEqual(tokens.map(t => t.norm), ['café', 'ideeën', 'voor', 'de', 'soirée']);
+  for (const token of tokens) assert.equal(decomposed.slice(token.start, token.end), token.raw);
+});
+
 test('strict mode flags new quantities even with nearly exact wording', () => {
-  for (const [before, after] of [['six', 'twenty'], ['zes', 'twintig'], ['9.2%', '9.3%'], ['12', '12%'], ['6k', '20k'], ['6M', '20M'], ['zes', 'eenentwintig'], ['zes', 'tweeëntwintig'], ['€25', '€35']]) {
+  for (const [before, after] of [['six', 'twenty'], ['zes', 'twintig'], ['9.2%', '9.3%'], ['12', '12%'], ['6k', '20k'], ['6M', '20M'], ['zes', 'eenentwintig'], ['zes', 'tweeëntwintig'], ['€25', '€35'], ['٣٫٢٪', '٣٫٥٪'], ['７％', '８％'], ['¥20', '¥30']]) {
     const raw = 'We asked everybody around the kitchen table to describe our typical buyer and got ' + before + ' different answers before anyone finished eating lunch.';
     const index = span.buildSourceIndex([{ source: 'notes.txt', raw }]);
     const edit = raw.replace(before, after);

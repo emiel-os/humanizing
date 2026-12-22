@@ -182,9 +182,7 @@ const HESITATION_TOKENS = new Set([
   'uh', 'uhh', 'um', 'umm', 'uhm', 'erm', 'eh', 'ehm', 'mm', 'hmm', 'mhm',
 ]);
 
-// Unicode-aware word tokenizer covering English, Dutch diacritics/apostrophes ('s, zo'n), and numbers.
-// Hyphens split into separate tokens so "follow-up" matches "follow up" and "B2B-markt" matches "B2B markt".
-const WORD_RE = /(?:'[\p{L}\p{N}]+|[\p{L}\p{N}]+(?:'[\p{L}\p{N}]+)*)/gu;
+const WORD_RE = /'?[\p{L}\p{N}][\p{L}\p{M}\p{N}]*(?:'[\p{L}\p{N}][\p{L}\p{M}\p{N}]*)*/gu;
 
 function sha256Hex(text) {
   return crypto.createHash('sha256').update(String(text || ''), 'utf8').digest('hex');
@@ -259,7 +257,7 @@ function tokenizeWithOffsets(text) {
   let match;
   while ((match = WORD_RE.exec(normalized)) !== null) {
     tokens.push({
-      norm: match[0].toLowerCase(),
+      norm: match[0].toLowerCase().normalize('NFC'),
       raw: match[0],
       start: match.index,
       end: match.index + match[0].length,
@@ -272,8 +270,8 @@ const EN_NUMBER = 'zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|
 const NL_UNITS = 'een|twee|drie|vier|vijf|zes|zeven|acht|negen';
 const NL_TENS = 'twintig|dertig|veertig|vijftig|zestig|zeventig|tachtig|negentig';
 const NL_NUMBER = `nul|één|twee|drie|vier|vijf|zes|zeven|acht|negen|tien|elf|twaalf|dertien|veertien|vijftien|zestien|zeventien|achttien|negentien|(?:(?:${NL_UNITS})[eë]n)?(?:${NL_TENS})|honderd|duizend|miljoen`;
-const AMOUNT = /[+−-]?[€£$]?\d+(?:[.,]\d+)*(?:[ \t]?%|k|m|bn|mln|kg|km|ms|gb|mb|eur|usd)?/;
-const QUANTITY = new RegExp(String.raw`(?<![\p{L}\p{N}])(?:${AMOUNT.source}|${EN_NUMBER}|${NL_NUMBER})(?![\p{L}\p{N}])`, 'gu');
+const AMOUNT = /[+−-]?\p{Sc}?\p{Nd}+(?:[.,٫٬]\p{Nd}+)*(?:[ \t\u00a0\u202f]?[％%٪]|k|m|bn|mln|kg|km|ms|gb|mb|eur|usd)?/u;
+const QUANTITY = new RegExp(String.raw`(?<![\p{L}\p{M}\p{N}])(?:${AMOUNT.source}|${EN_NUMBER}|${NL_NUMBER})(?![\p{L}\p{M}\p{N}])`, 'gu');
 
 // Flag unfamiliar quantities for review. A matching number does not verify its meaning.
 function quantities(text) {
@@ -1209,7 +1207,7 @@ function usageText() {
     'Usage: node skills/humanize-writer/bin/human-span-check.cjs <check|audit> [options]',
     '',
     'Zero-cost ($0) deterministic human-span retention gate for Lift-and-Trim workflows.',
-    'Works across English, Dutch, and other Unicode scripts without calling any external API.',
+    'Local Unicode text comparison. Number words are limited to common English and Dutch forms.',
     '',
     'Subcommands:',
     '  check   Verify one draft file (or stdin) against raw human source files.',
