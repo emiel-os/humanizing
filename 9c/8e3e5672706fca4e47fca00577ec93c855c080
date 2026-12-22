@@ -1,0 +1,21 @@
+skills/humanize-writer/SKILL.md
+  s_e8f1b081c36e6b::t_06d3466af14160 36,44,69-71
+skills/humanize-writer/references/checks.md
+  s_e8f1b081c36e6b::t_a87ee03a91b595 3,20-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9c8e3e5672706fca4e47fca00577ec93c855c080",
+  "prompts": {},
+  "sessions": {
+    "s_e8f1b081c36e6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c1d-215f-7571-9f77-04cec7b3c06c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
