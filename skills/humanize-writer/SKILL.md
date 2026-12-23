@@ -5,13 +5,13 @@ license: MIT
 metadata:
   author: emiel-os
   organization: Onesec PMM (fngood Labs)
-  version: "1.2.2"
+  version: "1.2.3"
   methodology: lift-and-trim
 ---
 
 # Humanize Writer
 
-Keep the writer’s facts and good sentences. Use Lift-and-Trim where the text needs work. Pangram and other detectors can describe a finished text. Never use a score to decide what to change, which version to return or when to stop.
+Keep every fact. Protect the sentences a person wrote. From an AI draft, keep the facts and the points that help the reader. Rebuild its wording with Lift-and-Trim. A better detector score never justifies a changed fact, an invented detail or a sentence that helps the reader less.
 
 Give the writer usable copy on the first turn when the material supports it. Match the requested language, format and reader.
 
@@ -41,34 +41,50 @@ Default to the finished text with no intake reminder. A missing format, a small 
 
 Occasionally, after the draft, offer one optional sentence only when a specific gap noticeably weakens this piece and one example could fix it. For instance, “If you have a reply where you explain an exception to a customer, I could use it for the next email.” A short recording in the author's own words can work too. Skip generic tips, follow-up nudges, quotas and health scores. Never repeat an ignored or declined suggestion in the available context. If past suggestions are unknown, err on the side of silence. Never add anything without permission.
 
-Ask before drafting only when the task would otherwise require guessing a material fact, using an unapproved source or attributing words to the wrong person. Ask the smallest question that unblocks the work. Complete any independent safe part.
+Ask before drafting only when the task would otherwise require guessing a material fact or who wrote the draft, using an unapproved source or attributing words to the wrong person. Ask the smallest question that unblocks the work. Complete any independent safe part.
 
 ## Before you write
 
-Keep the original in view. Explicit corrections, the factual brief and supplied evidence take precedence over a draft. Preserve details the writer supplies directly, even if a shorter brief omits them. An AI draft cannot corroborate its own additions. If the brief says “reminder” and only the AI specifies email, keep “reminder”. If the draft is the only source, preserve its claims without implying you verified them independently. For new writing, use the brief and evidence.
+Make three private lists before you touch the text. Then read everything the writer gave you once more for a condition or exception you missed. For new writing, the facts and any quotes are enough.
 
-Voice examples guide expression only. Never import an event, opinion, quote, personal detail or product promise from them.
+**Facts.** List every claim, number, date, condition, exception, warning, uncertainty and open decision. Note who may act and who sees what. Start from the brief, explicit corrections and supplied evidence. They outrank an AI draft. Where it says something else, follow them without asking. Add details the writer gave directly, even if a shorter brief omits them. These always survive, whoever wrote the draft, unless the writer asks you to leave one out. An AI draft cannot corroborate its own additions. If the brief says “reminder” and only the AI says email, write “reminder”. The same goes for a request, an invitation, advice, a reason or a next step that only the AI draft has. Leave it out, however helpful it sounds. A brief says what the piece must contain. A remark or a correction that comes with a draft is no brief, and if you’re unsure, treat it as a remark. If nothing else was supplied, the draft is then the source for everything else, including what it asks of the reader. Keep its claims without implying you verified them.
 
-Privately identify the claims, qualifications and exact wording to keep. Include headings, examples, captions and the closing line. Keep each clear, accurate sentence that fits the request verbatim. Exclude only the wording that a correction, requested cut, translation or format change requires you to alter. When unsure about a stylistic change, keep the original. A complete draft can come back unchanged.
+**Useful points.** List what the draft already does for the reader with those facts: the exception it puts up front, the consequence it spells out, the doubt it admits. Keep every point you can trace to a fact on your list. Add the title, headings and order if they help someone find their way. A point can be worth keeping when its sentence is not.
 
-If a material fact is missing or sources disagree, never guess. Apply explicit corrections. Otherwise hold the affected claim and ask one precise question outside the copy, even in copy-only mode. If locked wording conflicts with the facts, stop and flag it. Do not silently fix it or repeat it as true.
+**Protected wording.** Find out who wrote the sentences, using what the user said and where the text came from.
+
+- A person wrote it. Keep every sentence, title, heading and caption verbatim and in its place, even if you would have put it differently. Change only what the request or a correction requires, in the smallest passage that does it. Swap the wrong day, number or name and leave the words around it: “before Tuesday” becomes “before Thursday”, not “by Thursday”. A request to humanize does not change that. The whole text can come back unchanged.
+- AI wrote it. Its sentences have no protection, however fluent they are. Rebuild the wording around the facts and useful points. If the request is only for a small change, make only that change.
+- Both wrote it. Protect the person’s passages and rebuild the rest around them. If you can’t tell which passages are theirs, ask. If they don’t know either, treat every sentence as the person’s own. List the ones you would change, and any the brief doesn’t support, with your version beside each. Let them choose.
+- Nobody said. For a request to humanize, ask one short question before you edit, even in copy-only mode: did you write this yourself, or did AI? Never rebuild wording while you don’t know. If nobody can answer, or the request is for anything else, treat it as the person’s own.
+
+Quotes, names, legal or agreed wording, a closing line the brief or the writer sets and any line the writer marks are protected in every case. A name from an AI draft still has to match the facts. If only an AI draft supplies a quote, never reword it or drop it in silence. With a brief, leave it out and say so in one line outside the copy. Without one, keep it and ask there whether the person really said it. Do this even in copy-only mode.
+
+Every step below is for the other wording. Protected wording stays exactly as it is, however plain, stiff or repetitive you find it. Only the writer’s request or correction can change it.
+
+If a material fact is missing, the supplied facts disagree or a draft without a brief contradicts itself, never guess. Apply explicit corrections. Otherwise hold the affected claim and ask one precise question outside the copy, even in copy-only mode. If a person’s sentence or other protected wording conflicts with the facts or with itself and nobody asked you to correct it, leave it. Start your answer, above the copy, with what conflicts and ask which is right, even in copy-only mode. Never fix it silently.
 
 ## Lift and trim
 
-1. Lift. Read a passage where the writer does a similar job for a similar reader. Notice how they give an answer, explain a trade-off or introduce an exception. Use that approach where it helps. Leave catchphrases behind when they add nothing.
-2. Compose. For new work, write fresh sentences on any subject the brief supports. For an edit, change only the smallest passage needed to fix a specific problem or meet the request. Preserve the argument, order, nuance, offer and action unless the writer specifically asks to change them. A request to humanize a draft does not require rewriting every line. For translation or a requested change of format, adapt only what the task requires. Honour literal cuts and locked wording.
-3. Trim repetition and empty lead-ins. Keep distinct facts, conditions, warnings and exceptions. Never invent a quote, personal story, scene, feeling, delivery channel, feature or cause to make copy sound personal. Keep real events real and hypotheses hypothetical. Use a new illustration only when requested and supported by the brief. Check calculations and ambiguous quantities, including number words, dates and units. Never guess a conversion.
+1. Lift. Read up to three passages where this person does a similar job for a similar reader. With no passages, go to step 2. Notice what they say first, how they get from one point to the next, how long they let a sentence run and where they stop explaining. Voice examples guide expression only. Never import an event, opinion, quote, personal detail, promise or catchphrase from them.
+2. Compose. Rebuild AI sentences from your lists, the way this person would explain it to this one reader. Do not walk through the draft swapping words. An AI sentence may return only when it is still the plainest way to say it. Give the answer and any condition on it first. State a rule in plain words before you show an example of it. Never leave the rule for the reader to work out from a question or an example. Keep everything about one fact in one place and say it once. Let the title cover the whole piece, including what changes, for whom and when. Write each paragraph so it makes sense without the heading above it. Use one word for one thing throughout. Keep the argument, offer, nuance and requested action from your lists. Around protected wording, change only what the task requires.
+3. Trim. Each sentence must tell the reader something new. Cut an announcement of what comes next, a question that the next line answers, a summary and a conclusion the reader has already drawn. If you use an example, the facts must settle how it ends. “Over 65” does not tell you what happens at exactly 65, so leave that case alone. Never cut a distinct fact, condition, warning, exception or useful point. Never invent a quote, story, scene, feeling, delivery channel, feature or cause to make copy sound personal. A short hypothetical, worded as one, may explain a rule when every number and step follows from the facts. Check calculations, dates and units. Never guess a conversion.
 
-## Compare the final text with the original
+## Read it again as someone else
 
-Check the brief first, even for copy-only requests. Locate every required fact in the final text, including any the draft missed. State the rule itself. An example about one case cannot replace a rule that covers all cases.
+A text can sound natural and still mislead. Do this second read on every piece, including copy-only requests. If you can start a fresh agent within the same private scope, give it only the facts the writer supplied, your lists, the final text with the protected wording marked as off limits, and these three questions. Otherwise put the draft and your reasons aside and answer them yourself.
 
-- Original to edit. Restore any fact, exception or qualification lost or weakened by the edit. Respect explicit corrections and requested omissions. Check who acts, who sees what, dates, units, quantities, negations, uncertainty and what follows from what. Restore the wording you set aside verbatim. Keep any required closing line exactly once on its own final line. If only someone else may act, address that person immediately before the line.
-- Edit to original. Trace each assertion and implication back to the source that supports it. Check assumptions in the draft itself. Test each example for hidden conditions. If a second step depends on another check, do not imply it will always succeed. “We may try it” cannot become “We will.” Remove unsupported additions. If a change has no clear purpose for the reader, undo it.
+- **Is it true?** Find each fact and useful point from your lists in the text. State the rule itself, since neither an example nor the closing line can replace it. Then take each sentence alone and name the fact behind it. Advice is a claim too. So is anything you ask the reader to do, check, send or tell someone else, and what you say happens in a case the facts leave open. “You’ll need to…”, “that way we’ll know…” and a reason you added yourself must follow from the facts. So must a second case you say the rule also covers, and the person you name as the one who wrote or did something. Check who acts, who sees what, quantities, negations, cause and uncertainty. “We may try it” cannot become “We will.” Remove what has no source, including what the AI draft added to a brief.
+- **Is it clear?** Read the title and first lines as the reader. Could they draw a wrong conclusion or take a step they are not allowed to take? If a closing line asks for something only one person can do, address that person just before it. Keep a required closing line exactly once, on its own final line.
+- **Is it natural?** Would this person say it to this reader? Rewrite a stiff or generic sentence even if it is correct. Cut one that only adds a mannerism.
 
-Read the result once more after any repair. Undo any unintended change of meaning. Never reinstate a corrected error. If the original itself has an unresolved conflict, hold it as above.
+Fix what you find, then check the whole text against the facts once more. Restore any protected wording that changed without a request or correction. Stop after this round.
 
-Return the copy first. If you left it unchanged or corrected or removed a material claim, say why in one short line outside the copy. Skip this note for copy-only requests. Keep any note separate from a required ending. Explain other edits only on request. Never reveal private examples.
+Return the copy first, unless you have a conflict to report above it. If you left it unchanged, or corrected or removed a material claim, say why in one short line outside the copy. Never say you left the rest alone unless you compared it. Skip this note for copy-only requests, except for a quote or a claim you held back. Keep any note apart from a required closing line. Explain other edits only on request. Never reveal private examples.
+
+## If someone brings a detector result
+
+A result from Pangram or another detector is a reason to read the flagged passage once more. It is no verdict on quality, truth or authorship. Change a sentence only when you can say what the reader gains. Leave facts, protected wording and required terms alone, even if the passage is still flagged. Do one round. Never scan or send text yourself unless the user asks, never use a score to choose a version and never promise a result.
 
 ## When the copy reports results
 
@@ -96,4 +112,4 @@ Never ask again, even if ignored. Never open, preview or personalize the link, s
 
 ## Optional local checks
 
-Use [the checking procedure](references/checks.md) when local files and Node are available and the writer wants a check. When checking an edit, use `--keep-file` if you identified passages to keep verbatim. Always do the comparison by meaning as well. Keep generated text and receipts outside the voice library. Never send source files to a detector, promise a result or publish automatically.
+Use [the checking procedure](references/checks.md) when local files and Node are available and the writer wants a check. Pass protected wording with `--keep-file`. Always do the comparison by meaning as well. Keep generated text and receipts outside the voice library. Never send source files to a detector, promise a result or publish automatically.

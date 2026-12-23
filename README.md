@@ -36,7 +36,7 @@ Save the examples you like in a private project. Next time, just ask for Humaniz
 
 **Pick examples that fit the job.** For a support email, the skill looks at replies you’ve actually sent. It can borrow a turn of phrase or the order you explain things in. Then it writes a new reply from the facts in your brief and cuts what gets in the way.
 
-**Keep what already works.** Humanize Writer asks your AI to leave good sentences alone and compare the edit with your original. If the draft says “We may try it in August”, the edit can’t promise an August launch. A detector score is never a reason to change a line. Review the result before you send it.
+**Keep what you wrote.** Your own sentences stay as they are unless you ask for a change. If you don’t say who wrote a draft, the skill asks first. From an AI draft, it keeps the facts and the points that help your reader. Then it writes new sentences around them. If the draft says “We may try it in August”, the edit can’t promise an August launch. A better detector score is never a reason to change a fact or make something up. Review the result before you send it.
 
 In a test of v1.2.1, a bookshop had to move a reading. Would sending the new date cost another 70 credits? The draft had the answer. The edit cut the opening sentence from 21 words to seven and moved the dates further down.
 
@@ -57,7 +57,7 @@ The language, publisher and purpose all varied. We can’t say which explains th
 
 ### 12 drafts, before and after.
 
-GPT 6.3 Astra wrote six drafts in English and six in Dutch. We tried emails, LinkedIn posts, help articles, product pages, support replies, a release note and a newsletter. We asked the same model to edit each draft with Humanize Writer v1.2.1. The scores below apply to those exact edits. We later ran the same 12 drafts through v1.2.2. Its six English edits scored between 0% and 10%. In Dutch, three edits reached 100% and the others scored 75%, 17% and 0%.
+GPT 6.3 Astra wrote six drafts in English and six in Dutch. We tried emails, LinkedIn posts, help articles, product pages, support replies, a release note and a newsletter. We asked the same model to edit each draft with Humanize Writer v1.2.1. The scores below apply to those exact edits. We later ran the same 12 drafts through v1.2.2. Its six English edits scored between 0% and 10%. In Dutch, three edits reached 100% and the others scored 75%, 17% and 0%. We haven’t scored the released v1.2.3.
 
 **On 10 of 12 texts, the edit scored higher than the draft in Pangram 4.1. Six edits reached 100% Human Written. The bookshop reply and the drawing comparison stayed at 0%.**
 

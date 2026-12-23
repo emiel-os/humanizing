@@ -12,7 +12,7 @@ Use the writer's way of making a point. Leave out personal habits, reactions, an
 
 Silently match every result to its subject, source, denominator, unit, period and comparison, where given. Keep who did what, any exceptions and the limits on what changed. Count two edits of one draft as two attempts on one example. A score for a full article belongs to that article. A selected quote from it has no separate score.
 
-If two things changed together, say which two. If a reader could mistake an illustration for a feature, try the next practical question. Could they click that button, share that link or get that measurement? Remove the unsupported step. For a gap unrelated to the decision, remove the unsupported detail and move on. If the gap could change the decision, say what the reader should verify. Put any unresolved editorial query outside the public copy. Hold the affected claim when the format cannot carry the warning. Do not invent a spokesperson or assume who can answer.
+If two things changed together, say which two. If a reader could mistake an illustration for a feature, try the next practical question. Could they click that button, share that link or get that measurement? Remove the unsupported step. For a gap unrelated to the decision, remove the unsupported detail and move on. In a sentence a person wrote, ask instead. If the gap could change the decision, say what the reader should verify. Put any unresolved editorial query outside the public copy. Hold the affected claim when the format cannot carry the warning. Do not invent a spokesperson or assume who can answer.
 
 ## Two fictional edits
 
