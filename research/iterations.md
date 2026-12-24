@@ -41,7 +41,7 @@ The excerpt from the earlier page begins with the headline area and ends after t
 
 We used feedback from previous scans while editing and selected the highest score among the four versions. Pangram also displayed a paraphrase or rewrite notice on versions 1 and 4. These are development results. They cannot predict what the skill will score on your next draft.
 
-A previous, different page went through three scans of 838, 914 and 1,024 words. It scored 20%, 40% and 100% Human respectively. Those inputs included the app instructions and expanded FAQ. The 100% belonged to a page we subsequently rewrote.
+A previous, different page went through three scans of 838, 914 and 1,024 words. It scored 20%, 40% and 100% Human respectively. Those inputs included the app instructions and expanded FAQ. The 100% belonged to a page we subsequently rewrote. In Pangram 4.2 the same three texts scored 2%, 2% and 0% Human.
 
 Pangram’s [4.1 model card](https://www.pangram.com/research/model-card/pangram-4-1) describes limits for instructions and tables. The scores reflect detector labels for the text submitted. They cannot establish who wrote it, whether the facts are right or whether a reader recognises your voice.
 

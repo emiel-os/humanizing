@@ -47,7 +47,7 @@ Six of the twelve v1.2.1 edits scored 100% human in 4.1. The texts are the same 
 
 So we can’t say the skill gets a text past a detector. Judge an edit by the facts and by whether it sounds like the writer.
 
-[Download the 4.2 scores and text hashes](pangram-4-2.csv)
+[Download the 4.2 scores and text hashes](pangram-4-2.csv). The file also lists three texts of an [earlier Labs page](iterations.md#how-did-an-earlier-labs-page-score).
 
 ## What changed between the versions?
 
