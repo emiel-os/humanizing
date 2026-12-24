@@ -1,0 +1,47 @@
+.claude-plugin/marketplace.json
+  s_2c90f43809da48::t_131abd822d0dac 12
+.claude-plugin/plugin.json
+  s_2c90f43809da48::t_329fe3e7e6416b 3-4
+README.md
+  s_2c90f43809da48::t_1c5790199e6c7a 5,37,39-41,60,62,64,66-75,77,79,81,85,87-88,95
+package.json
+  s_2c90f43809da48::t_47c4967843e4c1 3-4
+research/dry-runs.md
+  s_2c90f43809da48::t_dab59e1db9e216 39-44,53
+research/iterations.md
+  s_2c90f43809da48::t_6eb244b7b17a74 27
+research/languages.md
+  s_6725eda693905a::t_2479d3f1e7a823 5,49,129
+research/own-words.csv
+  s_2c90f43809da48::t_7a23b9018c643e 1-189
+research/own-words.md
+  s_2c90f43809da48::t_64bfbb878adf24 1-91
+skills/humanize-writer/SKILL.md
+  s_2c90f43809da48::t_b8870c35b5cfb3 3,8,14,42,44,69-96,116
+skills/humanize-writer/references/lift-and-trim-methodology.md
+  s_2c90f43809da48::t_8137fb8d4d9c4c 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "26910c7f70f400a37a0149e9916b58fadf0e1c4c",
+  "prompts": {},
+  "sessions": {
+    "s_2c90f43809da48": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2731a250-7398-418c-b862-a2a4dbc5c2d2",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    },
+    "s_6725eda693905a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e9ec6c9c-f4ba-4ce1-bd91-94a392fe1352",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
