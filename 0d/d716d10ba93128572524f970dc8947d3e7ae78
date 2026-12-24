@@ -1,0 +1,49 @@
+.claude-plugin/plugin.json
+  s_5c1e27c2345eac::t_d374a0defe2891 3
+README.md
+  s_2c90f43809da48::t_635baebb7be40e 39,68,91-100
+package.json
+  s_5c1e27c2345eac::t_e5a0d03917f81d 3
+research/dry-runs.md
+  s_2c90f43809da48::t_aaf8b32e55cad5 1-49
+research/iterations.md
+  s_2c90f43809da48::t_c6a6c56d4403bf 26
+research/languages.md
+  s_2c90f43809da48::t_a5e12fe920bd5b 36,45,47
+research/pangram-4-2.csv
+  s_f7a3c176977fd6::t_de46e0194f0907 62-73
+skills/humanize-writer/SKILL.md
+  s_5c1e27c2345eac::t_4c3804b8c85fc4 3,8,18-19,44,46,58-59,61,71,79-81,85,89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0dd716d10ba93128572524f970dc8947d3e7ae78",
+  "prompts": {},
+  "sessions": {
+    "s_2c90f43809da48": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2731a250-7398-418c-b862-a2a4dbc5c2d2",
+        "model": "unknown"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    },
+    "s_5c1e27c2345eac": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eb0b1a44-9d10-4b56-8fc2-dd5896275072",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    },
+    "s_f7a3c176977fd6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1777d41b-89fd-43ac-9f61-2edb70c884b4",
+        "model": "unknown"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
