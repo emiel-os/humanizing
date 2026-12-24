@@ -2,7 +2,9 @@
 
 Onesec PMM with fngood Labs · December 2026
 
-**The release scored lower than the prototype on six texts, the same on four and higher on two.** Against the earlier skill it scored lower on five, tied on five and scored higher on two. Compared with the original AI draft, it scored higher on ten texts. The other two stayed at 0%.
+**Update, 24 December 2026.** Pangram released version 4.2 a day after we published these scores. In 4.2 all 12 drafts and all 12 release edits below come back as 100% AI. [See what changed](#what-changed-with-pangram-42). The other scores on this page come from Pangram 4.1.
+
+**In 4.1, the release scored lower than the prototype on six texts, the same on four and higher on two.** Against the earlier skill it scored lower on five, tied on five and scored higher on two. Compared with the original AI draft, it scored higher on ten texts. The other two stayed at 0%.
 
 GPT 6.3 Astra wrote 12 drafts from fictional product briefs. We gave the model the same original drafts to edit with three versions of Humanize Writer. Every edit started from the draft, with the same writer’s approved examples in the target language. Each column shows a separate attempt.
 
@@ -29,7 +31,25 @@ Pangram gave 100% Human Written to **0 of 12** original drafts, **8 of 12** edit
 
 [Download the scores and text hashes](languages.csv) · [Read the blind review](four-way-reading.csv) · [Earlier tests](iterations.md)
 
-## What changed?
+## What changed with Pangram 4.2
+
+Pangram released [version 4.2](https://www.pangram.com/research/model-card/pangram-4-2) on 23 December 2026. On the morning of 24 December we scanned 60 texts with it, once each. We fixed the list and the SHA-256 of every text before the first scan.
+
+| Texts | Scanned | 100% Human | Partly human | 0% Human |
+| --- | ---: | ---: | ---: | ---: |
+| AI drafts in the table above | 12 | 0 | 0 | 12 |
+| v1.2.1 edits in the table above, by GPT 6.3 Astra | 12 | 0 | 0 | 12 |
+| AI drafts from 12 newer briefs | 12 | 0 | 1 (8%) | 11 |
+| v1.2.3 edits of those drafts, by GPT 6.3 Astra | 12 | 1 | 2 (54% and 18%) | 9 |
+| v1.2.3 edits of those drafts, by Claude Opus 5.6 | 12 | 0 | 0 | 12 |
+
+Six of the twelve v1.2.1 edits scored 100% human in 4.1. The texts are the same to the letter, so the detector is what changed. AI wrote all 60 texts, and Pangram 4.2 labelled 56 of them 100% AI. We don’t have 4.1 scores for the newer briefs. Those briefs are fictional and we haven’t published them.
+
+So we can’t say the skill gets a text past a detector. Judge an edit by the facts and by whether it sounds like the writer.
+
+[Download the 4.2 scores and text hashes](pangram-4-2.csv)
+
+## What changed between the versions?
 
 - **AI draft.** GPT 6.3 Astra worked from the brief alone.
 - **Earlier skill.** The model also had examples of one writer’s speech and writing. We used the [21 December build for Dutch](twelve-edits.md) and [v1.2.0 for English](https://github.com/emiel-os/humanizing/tree/v1.2.0). The two languages used different builds in this column.

@@ -1,0 +1,61 @@
+case,text,version,edited_or_written_by,pangram_4_2_words,human_pct_pangram_4_1,human_pct_pangram_4_2,label_pangram_4_2,sha256_utf8_no_final_newline
+EN01,Bookshop support reply,AI draft,GPT 6.3 Astra,160,0,0,AI Generated,ac97218f3a07e7d7af9598d6c2917419d6d4c33a81e3c3d25b26335def9b50e0
+EN01,Bookshop support reply,Humanize Writer v1.2.1,GPT 6.3 Astra,164,0,0,AI Generated,55a28635836d44a82fca364fdc63be21bd699f23294ccb088f325dfcfeb8f016
+EN02,Onboarding LinkedIn post,AI draft,GPT 6.3 Astra,164,0,0,AI Generated,11922d6e83bdd9f75c6317195c747b5026109a4c629046e5989662ff108fa651
+EN02,Onboarding LinkedIn post,Humanize Writer v1.2.1,GPT 6.3 Astra,162,68,0,AI Generated,c021f2508b4e945f42e7bd8a77fa899e7636a9b885efc50aedbe963497642b0c
+EN03,Recording help article,AI draft,GPT 6.3 Astra,167,10,0,AI Generated,e20c7fb280661453e7d0785497368513a92a8eb0ca1aa224154123d3da84008b
+EN03,Recording help article,Humanize Writer v1.2.1,GPT 6.3 Astra,182,100,0,AI Generated,6c7beb07a65bfd858736a6192c6d464d91c159739db81a32d3418f9f64520192
+EN04,Floor plan product page,AI draft,GPT 6.3 Astra,163,11,0,AI Generated,75b44123704ef03089d2ddbf0e2fd5ccc20fdcb05e79be3549f7eccec385a094
+EN04,Floor plan product page,Humanize Writer v1.2.1,GPT 6.3 Astra,170,100,0,AI Generated,5ac5e08153f8a2f020f83726adef8df47a706b5a0ae8f953ca8a1d1388384cda
+EN05,Repair café email,AI draft,GPT 6.3 Astra,164,0,0,AI Generated,b93aec1f32da80851915b9ae324902f3ee5b8d7a15de494376038a347a7cf0d4
+EN05,Repair café email,Humanize Writer v1.2.1,GPT 6.3 Astra,169,29,0,AI Generated,199862019a90c0505b8790031dabb933a863e1e14daf40071f5945974d9837b7
+EN06,Chapter release note,AI draft,GPT 6.3 Astra,161,0,0,AI Generated,58791e22bcec4f2cc94af2632e0c662be56245c966298c14b85dfc656db791b6
+EN06,Chapter release note,Humanize Writer v1.2.1,GPT 6.3 Astra,185,50,0,AI Generated,4606ae1c5b8563027b6a075c28e0c9a306f1e89516b4cd6f48bba08221684f0d
+NL01,Bike repair email,AI draft,GPT 6.3 Astra,168,0,0,AI Generated,80c6d5dda5b1c0433ca9094adb00fbb60509773308d939ea2298b313a603ece6
+NL01,Bike repair email,Humanize Writer v1.2.1,GPT 6.3 Astra,169,100,0,AI Generated,ec00ab57c22cf8853ac87ec236d6d3cddf5888c5fe889fe5f7f371d627bd8ce0
+NL03,Podcast LinkedIn post,AI draft,GPT 6.3 Astra,169,0,0,AI Generated,8115b95d1a0d1664fcd213000202276f33c5d28274479199dbf69df3e198fd71
+NL03,Podcast LinkedIn post,Humanize Writer v1.2.1,GPT 6.3 Astra,164,100,0,AI Generated,2c90122ada2dcb17a50185ed3ab83b6e2a5250173ab0c92f4f03e7bea0f6e6cd
+NL05,CSV import help article,AI draft,GPT 6.3 Astra,172,14,0,AI Generated,f645baca0f7da3dbd6ff7456dc90a6ba3bef62940fe84de03f393cd4c1b1a716
+NL05,CSV import help article,Humanize Writer v1.2.1,GPT 6.3 Astra,172,42,0,AI Generated,95d6fcac923637fe2307faf7f32e2098319cb4dcaa88a55bcba3a4ca3fe82914
+NL07,Drawing comparison product page,AI draft,GPT 6.3 Astra,166,0,0,AI Generated,778706a40f1641cf0d500f149f6eaea99d732ae10a9de95b4277489aca30c314
+NL07,Drawing comparison product page,Humanize Writer v1.2.1,GPT 6.3 Astra,168,0,0,AI Generated,7d1d9f34134326e3db0de70027143d9133a5afb9524c6fc423140d769b1c61a9
+NL09,Class transfer support reply,AI draft,GPT 6.3 Astra,175,0,0,AI Generated,432d42b67711611cf750de9be38ed9f861f6cfdc4e8454e369d5a2d7ebed684e
+NL09,Class transfer support reply,Humanize Writer v1.2.1,GPT 6.3 Astra,162,100,0,AI Generated,63f89c0bb4798ae5249238897fe1d5943a3de795de64ca7579f319850906102b
+NL11,Course feedback newsletter,AI draft,GPT 6.3 Astra,163,17,0,AI Generated,cbe75e013e76208c4fcde8b9c3b2d9066dd9778f683cfe13d294729837b76ce0
+NL11,Course feedback newsletter,Humanize Writer v1.2.1,GPT 6.3 Astra,160,100,0,AI Generated,f649a13e1bc0e69f19ed687c41a0c0bee694d2c3fbcc2f78093a8452cabf2e74
+EN51,New brief (unpublished),AI draft,GPT 6.3 Astra,167,,0,AI Generated,32bd193b9a28b2714195e59a474e04823af924e4f8083c84750d1332027cf989
+EN51,New brief (unpublished),Humanize Writer v1.2.3,Claude Opus 5.6,167,,0,AI Generated,10851426bb36f25a0de1491fc8bcbd7867e2ac6ad96819613a7c40a0fece5706
+EN51,New brief (unpublished),Humanize Writer v1.2.3,GPT 6.3 Astra,177,,0,AI Generated,93cc7622e9f6bb085d7eff69ef55e71cede8dd96b5cb8ecee45eadb96e0c5a6d
+EN52,New brief (unpublished),AI draft,GPT 6.3 Astra,171,,0,AI Generated,1b1aa98e77f3c998288923e7fa02f6bc5530a10b3578d06dfc50c75619956b85
+EN52,New brief (unpublished),Humanize Writer v1.2.3,Claude Opus 5.6,178,,0,AI Generated,dd814a88a9ac5359ed255d31b68d81aaef5c5ed70e73c43e463fdda34922b00d
+EN52,New brief (unpublished),Humanize Writer v1.2.3,GPT 6.3 Astra,172,,0,AI Generated,1c439cc24763d73956185c771169e68f53a54a5ac9b90e123e714dc17b483574
+EN53,New brief (unpublished),AI draft,GPT 6.3 Astra,169,,0,AI Generated,ccd882527a59706636d0b20387a2fe082c956c197d64a7dcdb7d15e969d13074
+EN53,New brief (unpublished),Humanize Writer v1.2.3,Claude Opus 5.6,173,,0,AI Generated,4f0b904acf89f5df2277991d3a6fddaf8435ddcd63b8e4d6f80a0a49a692abeb
+EN53,New brief (unpublished),Humanize Writer v1.2.3,GPT 6.3 Astra,172,,0,AI Generated,75b24f016361be2a25b1bf6f5813bb5430c5031b23ff08e9ef71046869a2c713
+EN54,New brief (unpublished),AI draft,GPT 6.3 Astra,175,,0,AI Generated,eaf541d90ce5e790e250f691709afd046df80dec9e2bebd2690b19b6638b6f7e
+EN54,New brief (unpublished),Humanize Writer v1.2.3,Claude Opus 5.6,179,,0,AI Generated,2ea4fa7394d6dd6d231d9db00ec0d9b863d9d49bbf6eaf53e0ccd4cf44d2d6e5
+EN54,New brief (unpublished),Humanize Writer v1.2.3,GPT 6.3 Astra,179,,0,AI Generated,a1cf33e83a7164409f762d126ead79fe66fca0a03fda005c9660a1d9cf0c5c2c
+EN55,New brief (unpublished),AI draft,GPT 6.3 Astra,165,,0,AI Generated,90c842e513d520e621e2ae3a41a6eebe6fe034495ceb9d2217f6602db74a6868
+EN55,New brief (unpublished),Humanize Writer v1.2.3,Claude Opus 5.6,176,,0,AI Generated,cbd013014bd6426db0c079916ca675bd88d15d08a8544fb28216e6ec232f75e3
+EN55,New brief (unpublished),Humanize Writer v1.2.3,GPT 6.3 Astra,172,,0,AI Generated,2d8b22f769747acf0ccc89b0aaf4e7e5afb37b25970a1867070af25ae97fa8af
+EN56,New brief (unpublished),AI draft,GPT 6.3 Astra,162,,0,AI Generated,39d2c5403e8a681f8c4d42ff71749a25fbe4585253253bca976ca1f68da53ff2
+EN56,New brief (unpublished),Humanize Writer v1.2.3,Claude Opus 5.6,177,,0,AI Generated,0653b98d74f8f24275890aa05255a88819362ff4bd589ddc64b7749a7fab274a
+EN56,New brief (unpublished),Humanize Writer v1.2.3,GPT 6.3 Astra,176,,0,AI Generated,78c9f36d82ec6ea5829d765e0fd3114fca1c70fe890cafee7a91a450809666ab
+NL51,New brief (unpublished),AI draft,GPT 6.3 Astra,160,,0,AI Generated,1ddc351b39aaa6942a77f40d1f6fada16899dd683261b804cebaf0e1d553682a
+NL51,New brief (unpublished),Humanize Writer v1.2.3,Claude Opus 5.6,170,,0,AI Generated,896ecf83bbc3c0dd8884284d4fea22a1f2c5af63752e52fe249e085992b003d1
+NL51,New brief (unpublished),Humanize Writer v1.2.3,GPT 6.3 Astra,161,,0,AI Generated,93cfe99e52984b349c16209c82d34347b578a81cbd753d315b14d155c9577488
+NL52,New brief (unpublished),AI draft,GPT 6.3 Astra,162,,0,AI Generated,7a11bd8b1af94a6915d5dc035bba76e2ecf6978ea50f97ceff04ad9fa4099bdd
+NL52,New brief (unpublished),Humanize Writer v1.2.3,Claude Opus 5.6,161,,0,AI Generated,4ae141fb1019c44c7cc2bcadd3689b131b36ffdf0742d70f3f24bacb60441b37
+NL52,New brief (unpublished),Humanize Writer v1.2.3,GPT 6.3 Astra,168,,0,AI Generated,881c9394ce337579a7a607382b4e93a5a24910269d8ee0b7f1591627bb5f63fe
+NL53,New brief (unpublished),AI draft,GPT 6.3 Astra,169,,8,AI Detected,a0fae51e64474f61bf82a4c5e3218284ec2c5a71a70b18fef464ce0901d88842
+NL53,New brief (unpublished),Humanize Writer v1.2.3,Claude Opus 5.6,172,,0,AI Generated,90d4fee753bff96a9a10f93a4ace59cce2595dc1556d862a832373141331cdba
+NL53,New brief (unpublished),Humanize Writer v1.2.3,GPT 6.3 Astra,160,,100,Human Written,c2521d6461ba8cbec44728d5c5e76360b86aca18fecd1a81989deb127fcd7736
+NL54,New brief (unpublished),AI draft,GPT 6.3 Astra,173,,0,AI Generated,9ddcb3076aab193414c7a04b225c037eb808c94fdf9fa6a459caa82bff88779d
+NL54,New brief (unpublished),Humanize Writer v1.2.3,Claude Opus 5.6,172,,0,AI Generated,df9a8fbd606b9c695b0b8bb3bcc10a0c051b07da9f263fb4df35ed2aeeb5742b
+NL54,New brief (unpublished),Humanize Writer v1.2.3,GPT 6.3 Astra,169,,18,AI Detected,50c6ed74821dfc0edffaa927b35705db8d93f7839f62b005d17ecd3bfef36864
+NL55,New brief (unpublished),AI draft,GPT 6.3 Astra,161,,0,AI Generated,10e6079c56bea0e10f9dc73fb02582cc69593a6d1949220ef135b0c602909aac
+NL55,New brief (unpublished),Humanize Writer v1.2.3,Claude Opus 5.6,168,,0,AI Generated,452ef95188f5002efc9c4df85a80f4c66ecb259d835ca068de3ada69ccfb0e49
+NL55,New brief (unpublished),Humanize Writer v1.2.3,GPT 6.3 Astra,168,,54,AI Detected,987e5df33e51cb3db71a9223b44b98a101bf5a5552e67cf232d32f8ea4fb286d
+NL56,New brief (unpublished),AI draft,GPT 6.3 Astra,160,,0,AI Generated,e5e777460e27a32095c717f05706d483a69d083a82f41bf6ebf7ef3a56b38185
+NL56,New brief (unpublished),Humanize Writer v1.2.3,Claude Opus 5.6,170,,0,AI Generated,72f19452a87b78ebef39c757099d07fb11d8ea4360bf71273ed8b3eab55c0158
+NL56,New brief (unpublished),Humanize Writer v1.2.3,GPT 6.3 Astra,160,,0,AI Generated,9ddbace13d3442426abe4601222a8e9d07fa20504ca3ec86dcefd95f89eef66a

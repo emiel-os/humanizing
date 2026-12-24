@@ -55,15 +55,21 @@ The language, publisher and purpose all varied. We can’t say which explains th
 
 ## Pangram results
 
-### 12 drafts, before and after.
+### Pangram 4.2 labels all 12 edits as AI.
 
-GPT 6.3 Astra wrote six drafts in English and six in Dutch. We tried emails, LinkedIn posts, help articles, product pages, support replies, a release note and a newsletter. We asked the same model to edit each draft with Humanize Writer v1.2.1. The scores below apply to those exact edits. We later ran the same 12 drafts through v1.2.2. Its six English edits scored between 0% and 10%. In Dutch, three edits reached 100% and the others scored 75%, 17% and 0%. We haven’t scored the released v1.2.3.
+GPT 6.3 Astra wrote six drafts in English and six in Dutch. We tried emails, LinkedIn posts, help articles, product pages, support replies, a release note and a newsletter. We asked the same model to edit each draft with Humanize Writer v1.2.1.
 
-**On 10 of 12 texts, the edit scored higher than the draft in Pangram 4.1. Six edits reached 100% Human Written. The bookshop reply and the drawing comparison stayed at 0%.**
+Pangram 4.1 scored 10 of the 12 edits higher than the draft. Six edits got 100% Human Written. Pangram released version 4.2 on 23 December, so we scanned the same 24 texts again the next morning.
 
-AI wrote both versions. Each percentage shows the share of the text Pangram labelled human. Open a row to read the pair.
+**All 12 drafts and all 12 edits came back as 100% AI. That includes the six edits that scored 100% human in 4.1.**
 
-| Text · language | AI draft | With skill |
+AI wrote both versions, so Pangram 4.2 labelled every one of them correctly. Use Humanize Writer to make AI copy sound like you. Don’t count on it to get a text past a detector.
+
+We also scanned 24 edits made with v1.2.3 from 12 newer briefs. GPT 6.3 Astra made half of them and Claude Opus 5.6 the other half. One edit got 100% Human Written, two got 54% and 18%, and 21 got 0%. [See the 4.2 scores](research/languages.md#what-changed-with-pangram-42).
+
+The table below shows the 4.1 scores, as the share of each text Pangram labelled human. In 4.2 every text in it scored 0%. Open a row to read the pair.
+
+| Text · language | AI draft, 4.1 | With skill, 4.1 |
 | --- | ---: | ---: |
 | [Bookshop support reply · EN](research/writing-en01.md) | 0% | 0% |
 | [Onboarding LinkedIn post · EN](research/writing-en02.md) | 0% | 68% |
@@ -78,9 +84,9 @@ AI wrote both versions. Each percentage shows the share of the text Pangram labe
 | [Class transfer support reply · NL](research/writing-nl09.md) | 0% | 100% |
 | [Course feedback newsletter · NL](research/writing-nl11.md) | 17% | 100% |
 
-The earlier skill reached 100% on eight of these drafts and the prototype on nine. Version 1.2.1 reached it on six. Before that release, we added instructions to keep good sentences and check claims against the brief. We can’t tell from one run per draft whether that explains the difference.
+In Pangram 4.1, the earlier skill reached 100% on eight of these drafts and the prototype on nine. Version 1.2.1 reached it on six. Before that release, we added instructions to keep good sentences and check claims against the brief. We can’t tell from one run per draft whether that explains the difference. Later we ran the same 12 drafts through v1.2.2. In 4.1 its six English edits scored between 0% and 10%. In Dutch, three edits reached 100% and the others scored 75%, 17% and 0%.
 
-[Compare all 48 texts](research/languages.md) · [Download the scores](research/languages.csv) · [Test history](research/iterations.md)
+[Compare all 48 texts](research/languages.md) · [Download the 4.1 scores](research/languages.csv) · [Download the 4.2 scores](research/pangram-4-2.csv) · [Test history](research/iterations.md)
 
 ## Can I write in another language?
 
