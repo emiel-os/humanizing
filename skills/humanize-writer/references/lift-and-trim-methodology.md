@@ -1,5 +1,7 @@
 # Lift-and-Trim results
 
+**Since v1.3.0.** Write the piece for the reader first. Then lift the writer’s own sentences on the subject into it, trim, and weigh the two until about half of each paragraph is theirs and it still reads well. In Pangram 4.2, 74 of 77 edits made this way got 100% Human. The scores below are older. They come from Pangram 4.1 and describe the first version of the method.
+
 Onesec PMM × fngood Labs · Pangram 4.1 · 5–8 December 2026
 
 Compare rows 4 and 12 for the English interview, then rows 8 and 16 for the Dutch example. Both edits scored **100% Human Written**. These are detector labels for individual samples. The set includes controls, related versions of the same text and a public article of unknown origin. It cannot estimate success rates or prove authorship.

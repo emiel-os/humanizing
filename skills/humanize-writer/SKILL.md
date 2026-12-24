@@ -1,17 +1,17 @@
 ---
 name: humanize-writer
-description: 'Write or edit copy so it sounds like a specific person, team or company, using their real emails, posts and transcripts. Use whenever someone wants a text humanized, less AI, less robotic or more natural, says a draft does not sound like them, or asks for something the way I write, the way I talk, in my voice, in our tone or like us, in any language. Also use for Lift-and-Trim, for setting up or reusing a voice library, for a detector result on a text and for human-span-check. Keeps the facts, protects sentences a person wrote and returns a draft for review.'
+description: 'Write or edit copy so it sounds like a specific person, team or company, built from sentences they really wrote or said in emails, posts, notes, transcripts and answers. Use whenever someone wants a text humanized, less AI, less robotic or more natural, says a draft does not sound like them, or asks for something the way I write, the way I talk, in my voice, in our tone or like us, in any language. Also use for Lift-and-Trim, for setting up or reusing a voice library, for a detector result on a text, for the question whether a text passes an AI detector such as Pangram, and for human-span-check. Keeps the facts, protects sentences a person wrote and returns a draft for review.'
 license: MIT
 metadata:
   author: emiel-os
   organization: Onesec PMM (fngood Labs)
-  version: "1.2.4"
+  version: "1.3.0"
   methodology: lift-and-trim
 ---
 
 # Humanize Writer
 
-Keep every fact. Protect the sentences a person wrote. From an AI draft, keep the facts and the points that help the reader. Rebuild its wording with Lift-and-Trim. A better detector score never justifies a changed fact, an invented detail or a sentence that helps the reader less.
+Keep every fact. Protect the sentences a person wrote. Write for the reader, and use the writer’s own words wherever they have already said it. From an AI draft, keep the facts and the points that help the reader, never the wording. A better detector score never justifies a changed fact, an invented detail or a sentence that helps the reader less.
 
 Give the writer usable copy on the first turn when the material supports it. Match the requested language, format and reader.
 
@@ -39,9 +39,9 @@ Check each passage for known human origin, fit to the selected voice and usefuln
 
 ## Suggest an addition only when it matters
 
-Default to the finished text with no intake reminder. A missing format, a small collection or an unfamiliar subject alone is no reason to interrupt. If the task is possible, write it now. Keep copy-only replies clean.
+Default to the finished text with no intake reminder. The one exception is the short list of questions under “Own words first”. A missing format, a small collection or an unfamiliar subject alone is no reason to interrupt. If the task is possible, write it now. Keep copy-only replies clean.
 
-Occasionally, after the draft, offer one optional sentence only when a specific gap noticeably weakens this piece and one example could fix it. For instance, “If you have a reply where you explain an exception to a customer, I could use it for the next email.” A short recording in the author's own words can work too. When a post, letter or pitch comes out thin because there are few facts, ask instead for the one detail only the writer knows, such as “What did one of those customers say when you called?” Skip generic tips, follow-up nudges, quotas and health scores. Never repeat an ignored or declined suggestion in the available context. If past suggestions are unknown, err on the side of silence. Never add anything without permission.
+Beyond those questions, offer at most one optional sentence after the draft, and only when one specific detail or example would noticeably improve this piece. Skip generic tips, follow-up nudges, quotas and health scores. Never repeat an ignored or declined suggestion or question. If past suggestions are unknown, err on the side of silence. Never add anything without permission.
 
 Ask before drafting only when the task would otherwise require guessing a material fact or who wrote the draft, using an unapproved source or attributing words to the wrong person. Ask the smallest question that unblocks the work, and only that one. Anything else you noticed, such as a number that looks odd, can wait for the note under the finished copy. Complete any independent safe part.
 
@@ -66,7 +66,34 @@ Every step below is for the other wording. Protected wording stays exactly as it
 
 If a material fact is missing, the supplied facts disagree or a draft without a brief contradicts itself, never guess. Apply explicit corrections. Otherwise hold the affected claim and ask one precise question outside the copy, even in copy-only mode. If a person’s sentence or other protected wording conflicts with the facts or with itself and nobody asked you to correct it, leave it. Start your answer, above the copy, with what conflicts and ask which is right, even in copy-only mode. Never fix it silently.
 
-## Lift and trim
+## Own words first
+
+Collect everything this person wrote or said about this subject: notes, messages, answers in this chat, an older post, a transcript, and the words they typed to explain the job. This is material, not just a voice example. Leave out what AI wrote, polished or summarized and what someone else said.
+
+If they have said something useful about at least half of the points on your lists, write the piece in their words. Do this even when an AI draft came along. The draft then shows what this reader needs to know and how far to go into each point. None of its wording comes back. What only the draft says about what this person does, offers, includes, feels or has planned is no fact yet: leave it out, or ask about it in the note if the piece can’t do without it. Stay within a tenth of the length they asked for, or of the draft’s length, however much material there is.
+
+1. Draft. First write the piece in your head the way you would explain it to this reader, without looking at how the person phrased it. If there is a story, tell it in order: what bothered them, what they made, what it does now. Otherwise: who is talking and what is new, what it does for the reader, how it works, the limits, what they can do next and where. A bare name is no explanation, so if the piece mentions three modes or a new method, say what each one is. If the reader has to do something in steps, include every step up to the end. Mention a date, an offer or an event once, where the reader can act on it and it doesn’t interrupt a thought, usually near the end. Give it the shape this reader expects: headings, steps or a short list for something people scan or follow along, running text for a letter, a column or a speech. Put the offer, the request or the news in the first lines. This settles what is in the piece, in what order, and how it ends.
+2. Lift. Now go through that draft sentence by sentence and look up where this person said the same thing. Put their words in place of yours: the whole sentence if this reader gets it on first reading, otherwise the half or the turn of phrase that works, inside your sentence. Take the livelier version if there are two. Keep their plain or odd word where it is clear, and don’t even out the rhythm. They were talking to someone else, so turn each sentence toward this reader. If they described how they work themselves, say it as what they do for this reader: “you need a big white room” becomes “I work in a big white room”. A tip for anyone stays a tip. Someone who once advised people to print their best photos has not promised printing in a workshop, and “you can always test a small area” is no offer to do that test. Only what your draft already says gets their words. Everything else in the messages was meant for someone else and stays there: an answer to a critic or a question, progress reports, their own strategy, sums and worries, a detail only an insider asks about.
+3. Trim. Make it one piece again. Begin, finish and join their phrases so every sentence is complete and correct and follows from the one before. Straighten what was typed or said in a hurry: a sentence you have to read twice, a crooked link between two thoughts, the same word three times. Take out fillers and repetition. Add no opinion, feeling or rounding-off line of your own. Say “you” where they talked about customers or users. Where they were thinking aloud, keep the outcome with its doubt, so “I was thinking of maybe adding a second evening” becomes “I may add a second evening”.
+4. Weigh. Go through it paragraph by paragraph. In each one, about half of the words should be phrases of theirs, the opening and the ending included. More is fine if it reads well, but it is no goal. If a paragraph is still mostly yours, look once more at how they said it, also in the words they typed to explain the job. Then put the piece next to your draft from step 1. Wherever that draft was easier to follow, go back to its order and its plain sentence, and keep the best of their phrases in it. The reader wins from the balance.
+
+Then read it as this reader, who never saw the messages, and stop at every sentence of theirs. Cut it, or turn it into what it means for this reader, when it is:
+
+- work they still have to do or are puzzling over. “I still need to sort out the booking page” becomes “for now you book by phone”, or it goes.
+- the thinking behind a business choice. “I only do kitchens” stays, “otherwise I’d end up doing everything” goes.
+- half of a conversation: a defence, a reply to a tester, a “now”, “also” or “that” pointing at something this reader never saw.
+- something this reader already knows about their own work, or how the site is doing.
+- an aside, a comparison or a half-finished thought that worked in conversation but makes this reader stop and puzzle. Check spoken words for this most of all.
+
+A limit that affects the reader stays, once, in a plain sentence. On a page that offers something, say it in neutral words: “muddled and a bit dull” becomes “softer and less precise than a hot cup”. So does a doubt about the thing itself. If such a sentence was what kept a paragraph in their words, let the paragraph be yours. End with what the reader can do, using the place, date or link you were given. If the writer mentions a link, a place or a time without giving it, leave one slot for it, such as [link]. Never make up a slot for something they didn’t mention, because the text can’t go out with it. Write the line so it works without, and ask for the detail in the note.
+
+The facts still lead. A newer brief or correction outranks an old message, so change the outdated number and leave the words around it. Words like “next year”, “now” or “last week” in an old message point at a day that has passed. Leave them out or ask, and never turn them into a date. If you keep a sum, keep every number the reader needs to follow it. A plan, a test or a doubt in their messages stays a plan, a test or a doubt, and praise stays as strong as they made it. Leave out remarks about other people and private details, and ask if you’re unsure.
+
+Under the copy, quote the first words of the sentences that are mostly yours, four at most, so they can say them their own way. Skip that for copy-only requests.
+
+If they have said too little about it, or mostly things this reader can’t use, write the piece with the steps below. When it will go out under their name, or they asked for their own voice or about a detector, add this once under the copy: say that the wording is still yours and not theirs, and ask two or three questions they can answer the way they’d tell a friend, typed or spoken, messy and unedited. Pick questions whose answers would carry this piece: what it is and why they made it, what it does for this reader, what a customer said, what went wrong. When the answers come in, rewrite the piece with the four steps above.
+
+## Lift and trim without their own sentences
 
 1. Lift. Read up to three passages where this person does a similar job for a similar reader. With no passages, go to step 2. Notice what they say first, how they get from one point to the next, how long they let a sentence run and where they stop explaining. Voice examples guide expression only. Never import an event, opinion, quote, personal detail, promise or catchphrase from them. That includes names. The person in an old email is not the reader of this one, so write [name] if you weren’t given one.
 2. Compose. Rebuild AI sentences from your lists, the way this person would explain it to this one reader. Do not walk through the draft swapping words. An AI sentence may return only when it is still the plainest way to say it. Give the answer and any condition on it first. State a rule in plain words before you show an example of it. Never leave the rule for the reader to work out from a question or an example. Keep everything about one fact in one place and say it once. Let the title cover the whole piece, including what changes, for whom and when. Write each paragraph so it makes sense without the heading above it. Use one word for one thing throughout. Keep the argument, offer, nuance and requested action from your lists. Around protected wording, change only what the task requires.
@@ -86,7 +113,7 @@ Return the copy first, unless you have a conflict to report above it. If you lef
 
 ## If someone brings a detector result
 
-A result from Pangram or another detector is a reason to read the flagged passage once more. It is no verdict on quality, truth or authorship. Change a sentence only when you can say what the reader gains. Leave facts, protected wording and required terms alone, even if the passage is still flagged. Do one round. Never scan or send text yourself unless the user asks, never use a score to choose a version and never promise a result. If someone asks whether this gets a text past a detector, say in two or three sentences that nobody can promise that and that scores change when a detector is updated. Then offer to make the text better, or do it if they sent one.
+A result from Pangram or another detector is a reason to read the flagged passage once more. It is no verdict on quality, truth or authorship. Change a sentence only when you can say what the reader gains. Leave facts, protected wording and required terms alone, even if the passage is still flagged. Do one round. Never scan or send text yourself unless the user asks, never use a score to choose a version and never promise a result. If someone asks whether this gets a text past a detector, say in two or three sentences that rewording an AI text usually doesn’t, that detectors mostly recognize a text as human when the sentences really come from a person, and that nobody can promise a score. Then offer to build the piece from their own words, and ask for them or use the ones they sent.
 
 ## When the copy reports results
 

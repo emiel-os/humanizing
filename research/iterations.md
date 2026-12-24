@@ -24,6 +24,7 @@ After that review we tried all twelve briefs again with an instruction to keep g
 | 22 | Could we catch a misleading claim even when the words sound good? | On four deliberately flawed drafts, the edits removed or qualified all four planted claims. Two edits scored worse in Pangram. The texts were short. [Read the four pairs](four-edits.md). |
 | 24 | Would the scores hold in Pangram 4.2? | No. We scanned the [12 drafts and 12 release edits](languages.md#what-changed-with-pangram-42) again. All 24 came back as 100% AI, including six edits that got 100% Human in 4.1. Of 24 newer edits made with v1.2.3, one got 100% Human and 21 got 0%. |
 | 24 | Does it work for someone who just downloaded it? | We had Claude play [25 fictional people](dry-runs.md) in fresh chats. v1.2.3 often stayed out of the chat or asked too much. v1.2.4 fixes most of that. |
+| 24 | What if the sentences really come from the writer? | On [77 jobs in seven languages](own-words.md), 74 edits made with v1.3.0 got 100% Human in Pangram 4.2. The skill had the writer’s own text on the subject next to the AI draft. On the 27 new jobs, v1.3.0 got 26 and v1.2.4 got 17. |
 
 The task, length, model and material changed between experiments. Some briefs cover similar topics. Adding the rows up would count retries as new evidence.
 

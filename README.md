@@ -2,7 +2,7 @@
 
 **Make your AI sound like you.**
 
-Give it a pile of emails, posts and transcripts of you or your team talking. Humanize Writer uses those examples to write about something you’ve never covered before.
+Give it an AI draft and something you’ve written or said about the subject. An old email or a messy voice note will do. Humanize Writer builds the text around sentences you really wrote or said.
 
 <p align="left">
   <a href="https://github.com/emiel-os/humanizing/releases/latest/download/humanize-writer.zip">
@@ -34,9 +34,11 @@ Save the examples you like in a private project. Next time, just ask for Humaniz
 
 ### Lift-and-Trim
 
-**Pick examples that fit the job.** For a support email, the skill looks at replies you’ve actually sent. It can borrow a turn of phrase or the order you explain things in. Then it writes a new reply from the facts in your brief and cuts what gets in the way.
+**Start with what you’ve already said.** Have you written or said something about this subject before? The skill first works out what your reader needs to know. Then it looks up how you put it and uses your sentences wherever they fit. “I was thinking of maybe adding a second evening” becomes “I may add a second evening”. What doesn’t help the reader goes.
 
-**Keep what you wrote.** Your own sentences stay as they are unless you ask for a change. Name Humanize Writer when you ask for a shorter version. It takes out whole sentences and tells you which ones. If you don’t say who wrote a draft, the skill asks first. From an AI draft, it keeps the facts and the points that help your reader. Then it writes new sentences around them. If the draft says “We may try it in August”, the edit can’t promise an August launch. A better detector score is never a reason to change a fact or make something up. Review the result before you send it.
+**No words of your own yet?** The skill writes a first version from your brief and asks two or three questions. Answer them the way you’d tell a friend, typed or spoken. Your answers go into the text. For the tone, it looks at how you’ve handled a similar job, such as a support reply you really sent.
+
+**Did you write the draft yourself?** Then your sentences stay as they are unless you ask for a change. Name Humanize Writer when you ask for a shorter version. It takes out whole sentences and tells you which ones. If you don’t say who wrote a draft, the skill asks first. From an AI draft, it keeps the facts and the points that help your reader. Then it writes new sentences around them. If the draft says “We may try it in August”, the edit can’t promise an August launch. A better detector score is never a reason to change a fact or make something up. Review the result before you send it.
 
 In a test of v1.2.1, a bookshop had to move a reading. Would sending the new date cost another 70 credits? The draft had the answer. The edit cut the opening sentence from 21 words to seven and moved the dates further down.
 
@@ -55,52 +57,42 @@ The language, publisher and purpose all varied. We can’t say which explains th
 
 ## Pangram results
 
-### Pangram 4.2 labels all 12 edits as AI.
+### 74 of 77 edits came back 100% human in Pangram 4.2.
 
-GPT 6.3 Astra wrote six drafts in English and six in Dutch. We tried emails, LinkedIn posts, help articles, product pages, support replies, a release note and a newsletter. We asked the same model to edit each draft with Humanize Writer v1.2.1.
+Pangram released version 4.2 on 23 December. It labelled all 12 edits we’d published from v1.2.1 as 100% AI. That was fair, because AI had written every sentence. So we rebuilt the skill around sentences the writer already has.
 
-Pangram 4.1 scored 10 of the 12 edits higher than the draft. Six edits got 100% Human Written. Pangram released version 4.2 on 23 December, so we scanned the same 24 texts again the next morning.
+We took 77 texts that people really wrote or said, in seven languages. AI wrote a draft for a new job with the same facts, such as a speech, an FAQ page, a job ad or a complaint. Then Humanize Writer v1.3.0 edited that draft with the person’s own text next to it. We scanned the first answer, once. We used 50 of the 77 jobs while building the skill. The other 27 were new.
 
-**All 12 drafts and all 12 edits came back as 100% AI. That includes the six edits that scored 100% human in 4.1.**
+| What the skill got | Edited by | 100% human in Pangram 4.2 |
+| --- | --- | ---: |
+| Nothing. The AI draft itself, for 27 jobs | Nobody | 0 of 27 |
+| The writer’s own text, 77 jobs | Claude Opus 5.6 | **74 of 77** |
+| The 27 new jobs | Claude Opus 5.6 | 26 of 27 |
+| The same 27 | Claude Sonnet 5.6 | 25 of 27 |
+| The same 27 with the previous version, v1.2.4 | Claude Opus 5.6 | 17 of 27 |
+| 10 of those 27 | Gemini 4 | 10 of 10 |
+| Only an AI draft, 10 jobs | Claude Opus 5.6 | 0 of 10 |
+| The same 10 after three answers. AI played the writer and copied sentences from the original text | Claude Opus 5.6 | 9 of 10 |
 
-AI wrote both versions, so Pangram 4.2 labelled every one of them correctly. Use Humanize Writer to make AI copy sound like you. Don’t count on it to get a text past a detector.
+**You need something of your own.** An old email, a post or a voice note about the subject. If you only have an AI draft, the skill asks two or three questions and uses your answers. Skip those and the text will still read as AI. We tried that on 10 jobs. Seven got 0% human and the best got 50%.
 
-We also scanned 24 edits made with v1.2.3 from 12 newer briefs. GPT 6.3 Astra made half of them and Claude Opus 5.6 the other half. One edit got 100% Human Written, two got 54% and 18%, and 21 got 0%. Of 12 edits Claude Opus 5.6 made with v1.2.4, one got 20% and the rest 0%. The v1.2.4 edits were made without voice examples. [See the 4.2 scores](research/languages.md#what-changed-with-pangram-42).
+We did want a better score in Pangram 4.2. The skill gets there by using what you really wrote. In a typical edit, six in ten words sat in phrases the writer had really used. Nobody can promise you a score, and the next version of Pangram may judge differently. We haven’t tested v1.3.0 with GPT.
 
-The table below shows the 4.1 scores, as the share of each text Pangram labelled human. In 4.2 every text in it scored 0%. Open a row to read the pair.
-
-| Text · language | AI draft, 4.1 | With skill, 4.1 |
-| --- | ---: | ---: |
-| [Bookshop support reply · EN](research/writing-en01.md) | 0% | 0% |
-| [Onboarding LinkedIn post · EN](research/writing-en02.md) | 0% | 68% |
-| [Recording help article · EN](research/writing-en03.md) | 10% | 100% |
-| [Floor plan product page · EN](research/writing-en04.md) | 11% | 100% |
-| [Repair café email · EN](research/writing-en05.md) | 0% | 29% |
-| [Chapter release note · EN](research/writing-en06.md) | 0% | 50% |
-| [Bike repair email · NL](research/writing-nl01.md) | 0% | 100% |
-| [Podcast LinkedIn post · NL](research/writing-nl03.md) | 0% | 100% |
-| [CSV import help article · NL](research/writing-nl05.md) | 14% | 42% |
-| [Drawing comparison product page · NL](research/writing-nl07.md) | 0% | 0% |
-| [Class transfer support reply · NL](research/writing-nl09.md) | 0% | 100% |
-| [Course feedback newsletter · NL](research/writing-nl11.md) | 17% | 100% |
-
-In Pangram 4.1, the earlier skill reached 100% on eight of these drafts and the prototype on nine. Version 1.2.1 reached it on six. Before that release, we added instructions to keep good sentences and check claims against the brief. We can’t tell from one run per draft whether that explains the difference. Later we ran the same 12 drafts through v1.2.2. In 4.1 its six English edits scored between 0% and 10%. In Dutch, three edits reached 100% and the others scored 75%, 17% and 0%.
-
-[Compare all 48 texts](research/languages.md) · [Download the 4.1 scores](research/languages.csv) · [Download the 4.2 scores](research/pangram-4-2.csv) · [Test history](research/iterations.md)
+[Read how we tested, and where it goes wrong](research/own-words.md) · [Download the scores](research/own-words.csv) · [The older tests, with Pangram 4.1](research/languages.md) · [Test history](research/iterations.md)
 
 ## Does it work for someone who just downloaded it?
 
-Before v1.2.4 we had Claude play 25 fictional people in fresh chats. A founder on her phone at 11 pm. A volunteer of 67 with a newsletter. A pharmacist with a leaflet, and a student whose own thesis got flagged as AI.
+We had Claude play 25 fictional people in fresh chats, for v1.2.4 and again for v1.3.0. A founder on her phone at 11 pm. A volunteer of 67 with a newsletter. A pharmacist with a leaflet, and a student whose own thesis got flagged as AI.
 
-- **It joins in when you need it.** In 26 chats, someone wanted copy that sounds human or like them and didn’t name the skill. Claude used v1.2.3 in 18 of them and v1.2.4 in all 26.
-- **It asks less.** One question if it matters who wrote the draft. If nobody knows, you still get a version you can use.
+- **It joins in when you need it.** In 26 chats, someone wanted copy that sounds human or like them and didn’t name the skill. Claude used v1.2.3 in 18 of them and v1.2.4 in all 26. With v1.3.0 we ran 17 of those chats again and it joined in on every one.
+- **It asks when it has to.** One question if it matters who wrote the draft. If you have nothing of your own, two or three about the subject. Skip them and you still get a version you can use.
 - **It’s clear about detectors.** Ask whether it gets a text past one and you get a short answer. Nobody can promise that.
 
 [Read what went wrong and what still does](research/dry-runs.md).
 
 ## Can I write in another language?
 
-Ask for the language you want. Examples in that language work best. With examples in another language, the skill can still pick up habits like answering a customer’s question first. We tested English and Dutch. If you ask in Dutch to shorten an English email, the email stays in English unless you ask for a translation.
+Ask for the language you want. Examples in that language work best. With examples in another language, the skill can still pick up habits like answering a customer’s question first. We tested English and Dutch most, plus four texts each in German and French, three in Spanish and one each in Portuguese and Russian. If you ask in Dutch to shorten an English email, the email stays in English unless you ask for a translation.
 
 ## Installation
 

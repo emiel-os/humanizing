@@ -1,7 +1,7 @@
 {
   "name": "@emiel-os/humanize-writer",
-  "version": "1.2.4",
-  "description": "Write about a new subject or edit an AI draft using a private voice bank of real speech and writing. Lift-and-Trim keeps the facts from your brief and includes an optional local checker.",
+  "version": "1.3.0",
+  "description": "Turn an AI draft or a brief into copy built from sentences the writer really wrote or said. Lift-and-Trim keeps the facts, asks two or three questions when there is nothing to lift, and includes an optional local checker.",
   "license": "MIT",
   "author": {
     "name": "Emiel Heinsbroek",

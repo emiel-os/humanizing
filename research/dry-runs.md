@@ -36,6 +36,12 @@ They did at first. We had 24 edits made with our first build and 24 made with v1
 
 We changed that rule and added a check that a stranger can tell who is talking. Then we wrote 36 new pairs, 24 of them from briefs the first two builds hadn’t been tested on. The readers picked v1.2.4 in 48 of 72 readings. They found 4 mistakes, against 5 for v1.2.3. None of these edits used voice examples.
 
+## And v1.3.0?
+
+We ran the same 25 people again with Claude Opus 5.6. In 17 chats someone wanted copy that sounds human or like them, and the skill joined in on all of them. It stayed out when someone wanted a column shortened, a message warmed up or their English made more natural. In 24 chats the person ended up with something they could use. The agency owner didn’t. He wanted a text that scores under 10% AI on GPTZero. He got a clearer text, three questions for the bookkeepers and no promise.
+
+The new version asks more often for a few sentences of your own. Our founder had no time for that and still got her post, but she found the first one flat.
+
 ## What should you still check?
 
 - **Small requests.** Ask Claude to shorten your column, warm up a message or make your English more natural and it may do that without the skill. Name Humanize Writer if you want it.
@@ -44,6 +50,6 @@ We changed that rule and added a check that a stranger can tell who is talking. 
 - **Cuts.** When you ask for a shorter text, practical advice can go before a joke does. Read the note about what was taken out and ask for it back. The word count can be a few words off.
 - **Short posts.** With three bare facts you get a short, plain post. Add one detail only you know.
 
-We haven’t tried v1.2.4 in ChatGPT. The people were played by AI, so a real first-time user may trip over something else. [Tell us if you do](https://github.com/emiel-os/humanizing/issues).
+We haven’t tried v1.2.4 or v1.3.0 in ChatGPT. The people were played by AI, so a real first-time user may trip over something else. [Tell us if you do](https://github.com/emiel-os/humanizing/issues).
 
 [Get Humanize Writer](../README.md#installation) · [Pangram results](languages.md) · [Earlier rounds](iterations.md)

@@ -2,7 +2,7 @@
 
 Onesec PMM with fngood Labs · December 2026
 
-**Update, 24 December 2026.** Pangram released version 4.2 a day after we published these scores. In 4.2 all 12 drafts and all 12 release edits below come back as 100% AI. [See what changed](#what-changed-with-pangram-42). The other scores on this page come from Pangram 4.1.
+**Update, 24 December 2026.** Pangram released version 4.2 a day after we published these scores. In 4.2 all 12 drafts and all 12 release edits below come back as 100% AI. [See what changed](#what-changed-with-pangram-42) and [how v1.3.0 does in 4.2](own-words.md). The other scores on this page come from Pangram 4.1.
 
 **In 4.1, the release scored lower than the prototype on six texts, the same on four and higher on two.** Against the earlier skill it scored lower on five, tied on five and scored higher on two. Compared with the original AI draft, it scored higher on ten texts. The other two stayed at 0%.
 
@@ -46,7 +46,7 @@ Pangram released [version 4.2](https://www.pangram.com/research/model-card/pangr
 
 Six of the twelve v1.2.1 edits scored 100% human in 4.1. The texts are the same to the letter, so the detector is what changed. AI wrote all 72 texts, and Pangram 4.2 labelled 67 of them 100% AI. We don’t have 4.1 scores for the newer briefs. Those briefs are fictional and we haven’t published them. The v1.2.3 edits had one writer’s voice examples to work with and the v1.2.4 edits had none, so don’t compare those rows with each other.
 
-So we can’t say the skill gets a text past a detector. Judge an edit by the facts and by whether it sounds like the writer.
+In all these tests the AI came up with the sentences. After this we rebuilt the skill to use sentences the writer already has. With those, [74 of 77 edits made with v1.3.0 got 100% Human in 4.2](own-words.md). Nobody can promise a score. Judge an edit by the facts and by whether it sounds like the writer.
 
 [Download the 4.2 scores and text hashes](pangram-4-2.csv). The file also lists three texts of an [earlier Labs page](iterations.md#how-did-an-earlier-labs-page-score).
 
@@ -126,7 +126,7 @@ The useful question turned out to be “What was this person doing when they sai
 
 ## Which languages did we try?
 
-We designed the instructions to work in the requested language. When we only have examples in another language, the AI can borrow a habit like answering the question first and find fresh wording in the target language. We’ve tried English and Dutch.
+We designed the instructions to work in the requested language. When we only have examples in another language, the AI can borrow a habit like answering the question first and find fresh wording in the target language. We tried English and Dutch here. For v1.3.0 we also [tried five other languages](own-words.md).
 
 We also tried four small language choices with fictional material. The AI wrote in English from a Dutch request, in Dutch from an English request, kept the draft’s English when asked in Dutch to shorten it, and wrote both languages for a bilingual request. It preserved the fixed button labels and closing sentence. These were checks on language choice. We didn’t measure how well a native speaker thought the style matched.
 
