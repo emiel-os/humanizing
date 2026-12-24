@@ -23,6 +23,7 @@ After that review we tried all twelve briefs again with an instruction to keep g
 | 21 | How often would we keep the edit? | On [12 English and Dutch briefs](twelve-edits.md), nine edits and no originals got 100% Human. A separate AI reviewer saw the shuffled texts without scores. It would have published six edits and seven originals unchanged. The internal third set of edits on those same briefs got 7/12 at 100% and 2/12 unchanged. |
 | 22 | Could we catch a misleading claim even when the words sound good? | On four deliberately flawed drafts, the edits removed or qualified all four planted claims. Two edits scored worse in Pangram. The texts were short. [Read the four pairs](four-edits.md). |
 | 24 | Would the scores hold in Pangram 4.2? | No. We scanned the [12 drafts and 12 release edits](languages.md#what-changed-with-pangram-42) again. All 24 came back as 100% AI, including six edits that got 100% Human in 4.1. Of 24 newer edits made with v1.2.3, one got 100% Human and 21 got 0%. |
+| 24 | Does it work for someone who just downloaded it? | We had Claude play [25 fictional people](dry-runs.md) in fresh chats. v1.2.3 often stayed out of the chat or asked too much. v1.2.4 fixes most of that. |
 
 The task, length, model and material changed between experiments. Some briefs cover similar topics. Adding the rows up would count retries as new evidence.
 

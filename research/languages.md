@@ -33,7 +33,7 @@ Pangram gave 100% Human Written to **0 of 12** original drafts, **8 of 12** edit
 
 ## What changed with Pangram 4.2
 
-Pangram released [version 4.2](https://www.pangram.com/research/model-card/pangram-4-2) on 23 December 2026. On the morning of 24 December we scanned 60 texts with it, once each. We fixed the list and the SHA-256 of every text before the first scan.
+Pangram released [version 4.2](https://www.pangram.com/research/model-card/pangram-4-2) on 23 December 2026. On the morning of 24 December we scanned 72 texts with it, once each. We chose v1.2.4 before we scanned its edits.
 
 | Texts | Scanned | 100% Human | Partly human | 0% Human |
 | --- | ---: | ---: | ---: | ---: |
@@ -42,8 +42,9 @@ Pangram released [version 4.2](https://www.pangram.com/research/model-card/pangr
 | AI drafts from 12 newer briefs | 12 | 0 | 1 (8%) | 11 |
 | v1.2.3 edits of those drafts, by GPT 6.3 Astra | 12 | 1 | 2 (54% and 18%) | 9 |
 | v1.2.3 edits of those drafts, by Claude Opus 5.6 | 12 | 0 | 0 | 12 |
+| v1.2.4 edits of those drafts, by Claude Opus 5.6 | 12 | 0 | 1 (20%) | 11 |
 
-Six of the twelve v1.2.1 edits scored 100% human in 4.1. The texts are the same to the letter, so the detector is what changed. AI wrote all 60 texts, and Pangram 4.2 labelled 56 of them 100% AI. We don’t have 4.1 scores for the newer briefs. Those briefs are fictional and we haven’t published them.
+Six of the twelve v1.2.1 edits scored 100% human in 4.1. The texts are the same to the letter, so the detector is what changed. AI wrote all 72 texts, and Pangram 4.2 labelled 67 of them 100% AI. We don’t have 4.1 scores for the newer briefs. Those briefs are fictional and we haven’t published them. The v1.2.3 edits had one writer’s voice examples to work with and the v1.2.4 edits had none, so don’t compare those rows with each other.
 
 So we can’t say the skill gets a text past a detector. Judge an edit by the facts and by whether it sounds like the writer.
 

@@ -36,7 +36,7 @@ Save the examples you like in a private project. Next time, just ask for Humaniz
 
 **Pick examples that fit the job.** For a support email, the skill looks at replies you’ve actually sent. It can borrow a turn of phrase or the order you explain things in. Then it writes a new reply from the facts in your brief and cuts what gets in the way.
 
-**Keep what you wrote.** Your own sentences stay as they are unless you ask for a change. If you don’t say who wrote a draft, the skill asks first. From an AI draft, it keeps the facts and the points that help your reader. Then it writes new sentences around them. If the draft says “We may try it in August”, the edit can’t promise an August launch. A better detector score is never a reason to change a fact or make something up. Review the result before you send it.
+**Keep what you wrote.** Your own sentences stay as they are unless you ask for a change. Name Humanize Writer when you ask for a shorter version. It takes out whole sentences and tells you which ones. If you don’t say who wrote a draft, the skill asks first. From an AI draft, it keeps the facts and the points that help your reader. Then it writes new sentences around them. If the draft says “We may try it in August”, the edit can’t promise an August launch. A better detector score is never a reason to change a fact or make something up. Review the result before you send it.
 
 In a test of v1.2.1, a bookshop had to move a reading. Would sending the new date cost another 70 credits? The draft had the answer. The edit cut the opening sentence from 21 words to seven and moved the dates further down.
 
@@ -65,7 +65,7 @@ Pangram 4.1 scored 10 of the 12 edits higher than the draft. Six edits got 100% 
 
 AI wrote both versions, so Pangram 4.2 labelled every one of them correctly. Use Humanize Writer to make AI copy sound like you. Don’t count on it to get a text past a detector.
 
-We also scanned 24 edits made with v1.2.3 from 12 newer briefs. GPT 6.3 Astra made half of them and Claude Opus 5.6 the other half. One edit got 100% Human Written, two got 54% and 18%, and 21 got 0%. [See the 4.2 scores](research/languages.md#what-changed-with-pangram-42).
+We also scanned 24 edits made with v1.2.3 from 12 newer briefs. GPT 6.3 Astra made half of them and Claude Opus 5.6 the other half. One edit got 100% Human Written, two got 54% and 18%, and 21 got 0%. Of 12 edits Claude Opus 5.6 made with v1.2.4, one got 20% and the rest 0%. The v1.2.4 edits were made without voice examples. [See the 4.2 scores](research/languages.md#what-changed-with-pangram-42).
 
 The table below shows the 4.1 scores, as the share of each text Pangram labelled human. In 4.2 every text in it scored 0%. Open a row to read the pair.
 
@@ -87,6 +87,16 @@ The table below shows the 4.1 scores, as the share of each text Pangram labelled
 In Pangram 4.1, the earlier skill reached 100% on eight of these drafts and the prototype on nine. Version 1.2.1 reached it on six. Before that release, we added instructions to keep good sentences and check claims against the brief. We can’t tell from one run per draft whether that explains the difference. Later we ran the same 12 drafts through v1.2.2. In 4.1 its six English edits scored between 0% and 10%. In Dutch, three edits reached 100% and the others scored 75%, 17% and 0%.
 
 [Compare all 48 texts](research/languages.md) · [Download the 4.1 scores](research/languages.csv) · [Download the 4.2 scores](research/pangram-4-2.csv) · [Test history](research/iterations.md)
+
+## Does it work for someone who just downloaded it?
+
+Before v1.2.4 we had Claude play 25 fictional people in fresh chats. A founder on her phone at 11 pm. A volunteer of 67 with a newsletter. A pharmacist with a leaflet, and a student whose own thesis got flagged as AI.
+
+- **It joins in when you need it.** In 26 chats, someone wanted copy that sounds human or like them and didn’t name the skill. Claude used v1.2.3 in 18 of them and v1.2.4 in all 26.
+- **It asks less.** One question if it matters who wrote the draft. If nobody knows, you still get a version you can use.
+- **It’s clear about detectors.** Ask whether it gets a text past one and you get a short answer. Nobody can promise that.
+
+[Read what went wrong and what still does](research/dry-runs.md).
 
 ## Can I write in another language?
 
