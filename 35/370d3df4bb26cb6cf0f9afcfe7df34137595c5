@@ -1,0 +1,25 @@
+README.md
+  s_e602b2f8ba6d40::t_6ebe5047ce066e 58,60,62,64,66-72,87,89
+research/iterations.md
+  s_e602b2f8ba6d40::t_8a4e5127670d63 3,25
+research/languages.md
+  s_e602b2f8ba6d40::t_88352f3e4e18fc 5-7,34-52
+research/pangram-4-2.csv
+  s_e602b2f8ba6d40::t_d81daeb1f77026 1-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "35370d3df4bb26cb6cf0f9afcfe7df34137595c5",
+  "prompts": {},
+  "sessions": {
+    "s_e602b2f8ba6d40": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "037a7f42-b895-42a6-a399-4b8088fb1a42",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Emiel Heinsbroek <235062524+emiel-os@users.noreply.github.com>"
+    }
+  }
+}
