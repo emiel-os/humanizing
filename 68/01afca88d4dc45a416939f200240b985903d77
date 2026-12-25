@@ -1,0 +1,25 @@
+README.md
+  s_49cf6e6ea6faf4::t_d0dac6fd61985f 76-77,81-83
+research/iterations.md
+  s_49cf6e6ea6faf4::t_c775655d605a3e 28
+research/own-words.csv
+  s_49cf6e6ea6faf4::t_080da479d17971 190-211
+research/own-words.md
+  s_49cf6e6ea6faf4::t_28c9bf46dff397 3,5,67-104,126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6801afca88d4dc45a416939f200240b985903d77",
+  "prompts": {},
+  "sessions": {
+    "s_49cf6e6ea6faf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1d251552-d09d-4c70-b829-7a98a8604d41",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "emiel-os <emiel@onesecpmm.com>"
+    }
+  }
+}
