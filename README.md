@@ -73,10 +73,14 @@ We took 77 texts that people really wrote or said, in seven languages. AI wrote 
 | 10 of those 27 | Gemini 4 | 10 of 10 |
 | Only an AI draft, 10 jobs | Claude Opus 5.6 | 0 of 10 |
 | The same 10 after three answers. AI played the writer and copied sentences from the original text | Claude Opus 5.6 | 9 of 10 |
+| 16 new jobs with the skill, 10 of them from the 27 | Claude Opus 5.6 | 14 of 16 |
+| The same 16 **without the skill**, with the same draft and own text | Claude Opus 5.6 | 14 of 16 |
 
 **You need something of your own.** An old email, a post or a voice note about the subject. If you only have an AI draft, the skill asks two or three questions and uses your answers. Skip those and the text will still read as AI. We tried that on 10 jobs. Seven got 0% human and the best got 50%.
 
-We did want a better score in Pangram 4.2. The skill gets there by using what you really wrote. In a typical edit, six in ten words sat in phrases the writer had really used. Nobody can promise you a score, and the next version of Pangram may judge differently. We haven’t tested v1.3.0 with GPT.
+**The score comes from your words, not from the skill.** Claude Opus 5.6 without the skill, given the same texts, scored the same: 14 of 16 each. Two AI readers compared 27 pairs without knowing which was which, and picked the text without the skill 31 times out of 54. The difference was in the facts. Two AI checkers found a serious mistake in five of the 27 texts without the skill, such as a tip for somebody else that became something the writer had done. With the skill they found none. [See the comparison](research/own-words.md#what-happens-without-the-skill).
+
+In a typical edit, six in ten words sat in phrases the writer had really used. Nobody can promise you a score, and the next version of Pangram may judge differently. We haven’t tested v1.3.0 with GPT.
 
 [Read how we tested, and where it goes wrong](research/own-words.md) · [Download the scores](research/own-words.csv) · [The older tests, with Pangram 4.1](research/languages.md) · [Test history](research/iterations.md)
 

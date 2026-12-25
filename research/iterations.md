@@ -25,6 +25,7 @@ After that review we tried all twelve briefs again with an instruction to keep g
 | 24 | Would the scores hold in Pangram 4.2? | No. We scanned the [12 drafts and 12 release edits](languages.md#what-changed-with-pangram-42) again. All 24 came back as 100% AI, including six edits that got 100% Human in 4.1. Of 24 newer edits made with v1.2.3, one got 100% Human and 21 got 0%. |
 | 24 | Does it work for someone who just downloaded it? | We had Claude play [25 fictional people](dry-runs.md) in fresh chats. v1.2.3 often stayed out of the chat or asked too much. v1.2.4 fixes most of that. |
 | 24 | What if the sentences really come from the writer? | On [77 jobs in seven languages](own-words.md), 74 edits made with v1.3.0 got 100% Human in Pangram 4.2. The skill had the writer’s own text on the subject next to the AI draft. On the 27 new jobs, v1.3.0 got 26 and v1.2.4 got 17. |
+| 25 | Does it take the skill to get there? | No. Claude Opus 5.6 got 100% Human on [14 of 16 jobs](own-words.md#what-happens-without-the-skill) without the skill, and so did v1.3.0. AI checkers found a serious mistake in five of 27 texts without the skill and in none with it. |
 
 The task, length, model and material changed between experiments. Some briefs cover similar topics. Adding the rows up would count retries as new evidence.
 

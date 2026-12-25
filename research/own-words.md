@@ -1,8 +1,8 @@
 # What makes Pangram 4.2 see a person?
 
-Onesec PMM with fngood Labs · 24 December 2026
+Onesec PMM with fngood Labs · 24 December 2026, comparison without the skill added on 25 December
 
-**The writer’s own words on the subject. With those next to the AI draft, 74 of 77 edits came back 100% human in Pangram 4.2.**
+**The writer’s own words on the subject. With those next to the AI draft, 74 of 77 edits came back 100% human in Pangram 4.2.** Claude scored just as well without the skill on the [16 jobs where we tried both](#what-happens-without-the-skill).
 
 Pangram released version 4.2 on 23 December. It labelled all 12 edits we’d published from v1.2.1 as [100% AI](languages.md#what-changed-with-pangram-42). In those tests the AI edited an AI draft, with examples of how someone writes about other things. The sentences were still the AI’s.
 
@@ -64,6 +64,44 @@ The share of each text that Pangram 4.2 labelled human. Every text was scanned o
 | Social media post by a language teacher | Portuguese | 46% | 100% | 100% | 100% |
 | Newsletter item for beginning programmers | Russian | 0% | 100% | 100% | 100% |
 
+## What happens without the skill?
+
+We should have asked this before we published. So we gave Claude Opus 5.6 the same request, the same AI draft and the same own text, without the skill.
+
+Ten of the 16 jobs were drawn by lot from the 27 above. Six are extra jobs, from answers on Stack Exchange that we hadn’t used before. Every text is a first answer, scanned once.
+
+| Job | Language | v1.3.0, Opus | No skill, Opus |
+| --- | --- | ---: | ---: |
+| Page in internal design guidelines | English | 100% | 100% |
+| Explanation on a garage website | English | 100% | 100% |
+| Page in an onboarding handbook | English | 100% | 92% |
+| Email to a colleague who is moving abroad | English | 88% | 93% |
+| Intranet tip for team leads | English | 100% | 100% |
+| Open day flyer for a radio club | English | 100% | 100% |
+| About page of a web shop | Dutch | 100% | 100% |
+| LinkedIn post asking for opinions | Dutch | 100% | 100% |
+| Book review in a staff magazine | Dutch | 100% | 100% |
+| Social media post by a language teacher | Portuguese | 100% | 100% |
+| Blog post on a flight school’s website | English | 100% | 100% |
+| Blog article on a freelancer’s own site | English | 100% | 100% |
+| Page in a travel guide about night trains | English | 100% | 100% |
+| Piece in a newsletter for junior developers | English | 100% | 100% |
+| Page about coffee beans on a coffee shop’s site | English | 100% | 100% |
+| Buying advice on a camera shop’s site | English | 81% | 100% |
+
+Both got 100% human on 14 of 16. With the writer’s own text next to the draft and a request to sound like them, Claude gets there by itself. So the 74 of 77 tells you what your own words do. It doesn’t show that you need the skill for it.
+
+Then we compared the texts themselves, for all 27 new jobs.
+
+| 27 new jobs, Claude Opus 5.6 | v1.3.0 | No skill |
+| --- | ---: | ---: |
+| Picked by two AI readers who didn’t know which was which | 23 of 54 | 31 of 54 |
+| Texts where at least one of two AI checkers found a serious mistake | 0 of 27 | 5 of 27 |
+
+The readers liked the texts without the skill a bit better. Those were often longer and kept more of the writer’s jokes and asides. Most choices were close. The mistakes were things like advice to somebody else that became “a few things that helped me”, or shops where you could already see the clothes, when the writer had only said that two shops wanted to start selling them.
+
+We’d planned 12 extra jobs. The connection to Pangram’s site dropped after the first six, so the other six aren’t in the table.
+
 ## Is the text any good?
 
 A score says nothing about that, so we checked the 27 new jobs in two other ways.
@@ -85,6 +123,7 @@ An earlier build scored just as well, 56 of 60. We didn’t release it, because 
 
 - More than half of the originals came from Stack Exchange, where people explain things well. Your notes may be messier.
 - The original writers didn’t read the edits, so we don’t know if they’d recognise themselves. AI played the writer who answers the questions and could only copy sentences from the original text. Those answers were about 180 words together. We don’t know how it does with three short lines.
+- We compared with and without the skill on 16 jobs, only with Claude Opus 5.6. That’s too few to see a small difference.
 - We haven’t tested v1.3.0 with GPT.
 - We only used Pangram 4.2. Another detector can say something else, and so can the next version of this one. Nobody can promise you a score.
 
